@@ -50,8 +50,8 @@ Test
 * L1, L2
 * U5
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/905e6e28-bb60-4ced-8cd7-fdc25142fdf7" />
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/9101e1d8-b230-4f77-bbab-b54fcca29bf9" />
+![image](https://github.com/user-attachments/assets/905e6e28-bb60-4ced-8cd7-fdc25142fdf7)
+![image](https://github.com/user-attachments/assets/9101e1d8-b230-4f77-bbab-b54fcca29bf9)
 
 # Test 4: 3.3V and 5V Output
 
@@ -64,8 +64,8 @@ Test
 * Q5
 * U14
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/81253fc6-97ae-4504-af11-38262128f633" />
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/ccf8471c-866a-4a44-a212-fa85bab79d3b" />
+![image](https://github.com/user-attachments/assets/81253fc6-97ae-4504-af11-38262128f633)
+![image](https://github.com/user-attachments/assets/ccf8471c-866a-4a44-a212-fa85bab79d3b)
 
 
 # Test 5: Timeout Test
@@ -81,8 +81,8 @@ Test
 * R3, R4, R7, R10, R18, R25, R29
 * U10, U11, U12, U17
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/421862dd-f1ab-40bb-88c7-286292eb411a" />
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/e00ac50a-3026-4e85-9b80-e68d4f5dc857" />
+![image](https://github.com/user-attachments/assets/421862dd-f1ab-40bb-88c7-286292eb411a)
+![image](https://github.com/user-attachments/assets/e00ac50a-3026-4e85-9b80-e68d4f5dc857)
 
 # Test 6: Voltage Outputs
 
@@ -97,8 +97,8 @@ Test
 * R14, R19, R20, R30, R31, R34, R37, R42, R45, R46, R47, R48, R49, R50, R51, R52, R53, R54, R56, R57
 * U6, U7, U9
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/0e630e05-d554-4002-937b-e8cb7fa70f96" />
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/12beb665-3223-4a02-ae4d-9917e57e2177" />
+![image](https://github.com/user-attachments/assets/0e630e05-d554-4002-937b-e8cb7fa70f96)
+![image](https://github.com/user-attachments/assets/12beb665-3223-4a02-ae4d-9917e57e2177)
 
 # Test 7: Audio Test
 
@@ -106,8 +106,8 @@ Test
 
 # Step 8: CPU, RAM
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/85481361-8456-4a32-93f2-7f222e4e9ad2" />
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/5de6a5ea-79d9-436c-b751-02ccea3d7e3c" />
+![image](https://github.com/user-attachments/assets/85481361-8456-4a32-93f2-7f222e4e9ad2)
+![image](https://github.com/user-attachments/assets/5de6a5ea-79d9-436c-b751-02ccea3d7e3c)
 
 * C3, C4, C5, C6, C8, C15, C16, C34, C45, C46, C47, C48, C49, C50, C51, C52, C53
 * EM7
@@ -121,8 +121,8 @@ Test
 
 # Step 9: Display
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/48d6c3e2-0f14-40ba-9131-328db4b2154f" />
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/6727bf72-b613-491f-8ea5-534744cd3dbf" />
+![image](https://github.com/user-attachments/assets/48d6c3e2-0f14-40ba-9131-328db4b2154f)
+![image](https://github.com/user-attachments/assets/6727bf72-b613-491f-8ea5-534744cd3dbf)
 
 * C11, C13, C14
 * P2
