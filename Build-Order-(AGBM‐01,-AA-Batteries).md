@@ -1,5 +1,8 @@
 # Step 1: input voltage
 
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/05039542-5895-48db-bd88-79d73da125a8" />
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/c88311ca-015c-4b2a-b7e8-cae06c405fe9" />
+
 SW1
 U3
 R9
@@ -21,6 +24,10 @@ D1
 test
 
 # Step 2: 3.3V rail, set up for 5V
+
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/4a9c4f8d-1328-48ac-b129-93bad6d0923b" />
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/00e94ddc-7fb8-45e8-b343-f7fef66b2edd" />
+
 
 U5
 C42
