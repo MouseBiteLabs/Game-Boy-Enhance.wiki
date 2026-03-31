@@ -1,7 +1,7 @@
 # Step 1: input voltage
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/05039542-5895-48db-bd88-79d73da125a8" />
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/c88311ca-015c-4b2a-b7e8-cae06c405fe9" />
+![image](https://github.com/user-attachments/assets/05039542-5895-48db-bd88-79d73da125a8)
+![image](https://github.com/user-attachments/assets/c88311ca-015c-4b2a-b7e8-cae06c405fe9)
 
 SW1
 U3
@@ -25,9 +25,8 @@ test
 
 # Step 2: 3.3V rail, set up for 5V
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/4a9c4f8d-1328-48ac-b129-93bad6d0923b" />
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/00e94ddc-7fb8-45e8-b343-f7fef66b2edd" />
-
+![image](https://github.com/user-attachments/assets/4a9c4f8d-1328-48ac-b129-93bad6d0923b)
+![image](https://github.com/user-attachments/assets/00e94ddc-7fb8-45e8-b343-f7fef66b2edd)
 
 U5
 C42
@@ -51,6 +50,9 @@ Measure VOUT3 to GND
 
 # Step 3: 2.5V rail
 
+![image](https://github.com/user-attachments/assets/eae9d2ed-2540-4f46-8b2d-addebcb457b1)
+![image](https://github.com/user-attachments/assets/969c44ee-327e-47fb-9c57-320504ebdfcb)
+
 C2
 U8
 C60
@@ -67,6 +69,9 @@ Measure VDD3 to GND
 Measure VOUT5 to GND
 
 # Step 4: 5V rail
+
+![image](https://github.com/user-attachments/assets/3e7260f6-50fd-4bfd-8466-ee7e5656312b)
+![image](https://github.com/user-attachments/assets/c94da108-c4f8-4975-9cd7-46de95aa6b0a)
 
 U10
 R3
@@ -87,6 +92,9 @@ Short C1 to make sure power shuts off
 
 # Step 4b: blinking red LED
 
+![image](https://github.com/user-attachments/assets/93f4ade8-d506-4c4b-bad8-89ddc04b46dd)
+![image](https://github.com/user-attachments/assets/bb712bbf-d681-492e-9f53-df8d1aff72ab)
+
 R58
 R63
 C12
@@ -105,6 +113,9 @@ Blinking red light
 
 # Step 5: final power staging
 
+![image](https://github.com/user-attachments/assets/b4e2b058-afb7-42b2-bd19-b88cd4f04c15)
+![image](https://github.com/user-attachments/assets/23c694c0-2777-4394-8138-ef6cb00dcd1a)
+
 U11
 C61
 C65
@@ -120,10 +131,16 @@ Measure VDD5, VAUD
 
 # Step 6: LCD connector for ease of assembly
 
+![image](https://github.com/user-attachments/assets/4fcb567c-ddfb-48cd-8b77-c761323d29a1)
+![image](https://github.com/user-attachments/assets/35887cbf-5e07-4cb7-80a3-4c8a34b8b1f0)
+
 P2
-VSHD Pullup
+R67
 
 # Step 7: CPU and RAM
+
+![image](https://github.com/user-attachments/assets/997cd7c6-5078-42cd-bdec-918c0247f6fa)
+![image](https://github.com/user-attachments/assets/aae92e91-da3d-4a80-82c9-be3f7c74ac70)
 
 U1
 R5
@@ -157,8 +174,11 @@ Screen test!
 
 # Step 8: Audio
 
+![image](https://github.com/user-attachments/assets/e0c212b7-6470-4038-9e50-04988197243e)
+![image](https://github.com/user-attachments/assets/cf547da2-7efc-493f-b6dd-a1703999200b)
+
 U7
-R25
+C25
 R45
 R46
 R42
@@ -207,6 +227,9 @@ Listen for ding
 
 # Step 9: Cartridge connector components
 
+![image](https://github.com/user-attachments/assets/c4856050-03a3-4e9d-a5d8-db1adb574d7d)
+![image](https://github.com/user-attachments/assets/33d32388-1ef2-4942-91ab-ac087f30df6c)
+
 C7
 R38
 R39
@@ -221,6 +244,9 @@ Cart tests - test ROMS!
 
 # Step 10: the rest
 
+![image](https://github.com/user-attachments/assets/79404bef-873b-44e3-8678-02b182b26563)
+![image](https://github.com/user-attachments/assets/15cb351e-b6e6-4032-8a86-a250fb24e48f)
+
 C11
 C13
 C14
@@ -229,7 +255,7 @@ U12
 C69
 EM1
 EM2
-R17
+C17
 EM3
 C20
 C19
@@ -258,5 +284,6 @@ C57
 C58
 C70
 C71
+R68
 
 ## Test 10
