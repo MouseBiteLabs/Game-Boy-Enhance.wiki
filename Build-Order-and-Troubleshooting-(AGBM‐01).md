@@ -1,0 +1,347 @@
+This is the order I would recommend building the AGBM-01. I also *highly* suggest checking the circuit as you go. This will make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide." If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
+
+Recommended equipment:
+- Multimeter
+- Power source (greater than 2V... like 2x AA batteries)
+
+For the purposes of testing voltages, BT- is the same as GND, so you can use it as an easy test point for GND. Also... remember to disconnect the power from the board while you're soldering! You can blow a fuse if you don't.
+
+# Step 0: Protect the Button Contacts
+
+Before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.)
+
+# Step 1: Input Voltage Set-up
+
+First step is to get the input voltage and undervolt shutoff circuit set up.
+
+![image](https://github.com/user-attachments/assets/05039542-5895-48db-bd88-79d73da125a8)
+![image](https://github.com/user-attachments/assets/c88311ca-015c-4b2a-b7e8-cae06c405fe9)
+
+I recommend doing front side first, then back side parts.
+
+**Front side parts:**
+- C1
+- D1
+- F1
+- Q3
+- R9
+- R11
+- R12
+- R16
+- R17
+- U3
+
+**Back side parts:**
+- Q10
+- Q1
+- R15
+- R24
+- SW1
+
+## Test 1: Checking Undervolt Lockout
+
+If you have a multimeter, you might want to test this out just to make sure all the parts were correct (I have accidentally switched Q1 and Q3 more times than I care to admit)
+
+- Apply power to the BT terminals with SW1 off. Check these voltages:
+    - VCC to GND: input voltage
+    - SW to GND: 0V
+- Turn switch on, check this voltage:
+    - SW to GND: input voltage
+- Momentarily short circuit the terminals on C1 *without* turning the switch off. Check this voltage:
+    - SW to GND: 0V
+
+# Step 2: Main Converter
+
+This will generate the 3.3V supply, though it will be gated to the CPU until the 2.5V is generated afterwards. The converter is also responsible for the 5V generation, which is also turned on after the 2.5V rail is up.
+
+For soldering the main converter chip, U5, I usually use a hot plate, but hot air can also be used. *Do not attempt to hand solder this part - it will not work. This is not a challenge. You cannot do it and safely attach it to the board.* 
+
+**NOTE:** Reminder to tape off the button contacts with kapton tape if using a hot plate.
+
+![image](https://github.com/user-attachments/assets/00e94ddc-7fb8-45e8-b343-f7fef66b2edd)
+
+I recommend populating the backside parts first, then testing, then populating the front side parts.
+
+**Back side parts:**
+- C21
+- C37
+- C40
+- C41
+- C42
+- L1
+- L2
+- R13
+- R21
+- R22
+- R23
+- R55
+- U5
+
+## Test 2: VOUT3 Generation
+
+Turn the switch on and make sure VOUT3 to GND measures 3.3V. If it doesn't, then you PROBABLY have a problem with U5. It is a tricky part to solder correctly. Use lots of flux!
+
+## Step 2b: Finish Converter Part Assembly
+
+Populate these two parts after confirming VOUT3 voltage. They are not used for the VOUT3 generation!
+
+![image](https://github.com/user-attachments/assets/4a9c4f8d-1328-48ac-b129-93bad6d0923b)
+
+**Front side parts:**
+- C30
+- R29
+
+# Step 3: VDD2 Generation
+
+This step will make the 2.5V supply and allow the 3.3V to connect to the CPU. The 5V supply will also be generated.
+
+![image](https://github.com/user-attachments/assets/eae9d2ed-2540-4f46-8b2d-addebcb457b1)
+![image](https://github.com/user-attachments/assets/969c44ee-327e-47fb-9c57-320504ebdfcb)
+
+**Back side parts:**
+- C2
+- C60
+- C79
+- C80
+- C81
+- R8
+- U8
+- U18
+
+## Test 3: Power Rails
+
+Connect the power, turn the power switch on, and check the following voltages:
+- VDD2 to GND: 2.5V
+- VDD3 to GND: 3.3V
+- VOUT5 to GND: 5V
+
+# Step 4: Power LEDs
+
+Now we will add the power LEDs! If you haven't been checking the voltages with a multimeter, this step will serve as a check on your work so far. If the LEDs turn on, great! If they don't... good luck figuring out why.
+
+![image](https://github.com/user-attachments/assets/3e7260f6-50fd-4bfd-8466-ee7e5656312b)
+![image](https://github.com/user-attachments/assets/c94da108-c4f8-4975-9cd7-46de95aa6b0a)
+
+**Front side parts:**
+- DL1
+- DL2
+- Q9
+- R3
+- R4
+- R18
+- U10
+
+**Back side parts:**
+- C10
+- C68
+- R10
+- R25
+
+## Test 4: Power LEDs
+
+Connect power, turn on the power switch, and check the following voltage:
+- VDD5 to GND: 5V
+
+Also, check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes.
+
+As a final test, short C1 to make sure power/LEDs shut off until the power switch is cycled.
+
+# Step 4b: Adding a Blinking Red Light
+
+This step is optional. This circuit just makes the red LED blink when battery levels are getting critically low.
+
+![image](https://github.com/user-attachments/assets/93f4ade8-d506-4c4b-bad8-89ddc04b46dd)
+![image](https://github.com/user-attachments/assets/bb712bbf-d681-492e-9f53-df8d1aff72ab)
+
+- C12
+- C44
+- C72
+- Q5
+- R58
+- R63
+- R64
+- R65
+- R66
+- U14
+- U17
+
+## Test 4b: Blinking Light Win!
+
+Only really works if you can control the voltage. Make sure when it gets too low, the red LED blinks!
+
+# Step 5: final power staging
+
+![image](https://github.com/user-attachments/assets/b4e2b058-afb7-42b2-bd19-b88cd4f04c15)
+![image](https://github.com/user-attachments/assets/23c694c0-2777-4394-8138-ef6cb00dcd1a)
+
+U11
+C61
+C65
+C66
+C9
+U9
+C67
+R7
+
+## Test 5
+
+Measure VDD5, VAUD
+
+# Step 6: LCD connector for ease of assembly
+
+![image](https://github.com/user-attachments/assets/4fcb567c-ddfb-48cd-8b77-c761323d29a1)
+![image](https://github.com/user-attachments/assets/35887cbf-5e07-4cb7-80a3-4c8a34b8b1f0)
+
+P2
+R67
+
+# Step 7: CPU and RAM
+
+![image](https://github.com/user-attachments/assets/997cd7c6-5078-42cd-bdec-918c0247f6fa)
+![image](https://github.com/user-attachments/assets/aae92e91-da3d-4a80-82c9-be3f7c74ac70)
+
+U1
+R5
+C3
+C4
+R1
+R41
+X1
+EM7
+C45
+C47
+C52
+C53
+C46
+C48
+C15
+C16
+C51
+C6
+C34
+C50
+C49
+C5
+R36
+U2
+C8
+
+## Test 7
+
+Screen test!
+
+# Step 8: Audio
+
+![image](https://github.com/user-attachments/assets/e0c212b7-6470-4038-9e50-04988197243e)
+![image](https://github.com/user-attachments/assets/cf547da2-7efc-493f-b6dd-a1703999200b)
+
+U7
+C25
+R45
+R46
+R42
+R47
+C26
+C24
+R34
+R48
+C27
+C28
+C36
+C29
+R49
+R50
+R51
+R52
+C31
+C32
+R53
+R54
+C33
+C35
+C56
+C55
+R30
+R31
+R57
+R56
+C54
+C38
+R14
+R37
+Q6
+CP1
+CP2
+CP3
+R19
+R20
+SP1
+P3
+VR2
+
+## Test 8
+
+Listen for ding
+
+# Step 9: Cartridge connector components
+
+![image](https://github.com/user-attachments/assets/f8af38ac-b3ef-4f94-8cf5-c93f54b17ac2)
+![image](https://github.com/user-attachments/assets/cfa3ee99-7d23-4c5f-9744-53b68906d176)
+
+C7
+R38
+R39
+R40
+R2
+R6
+P1
+
+## Test 9
+
+Cart tests - test ROMS!
+
+# Step 10: the rest
+
+![image](https://github.com/user-attachments/assets/4d806c67-0e64-4f76-af94-2d7967134fae)
+![image](https://github.com/user-attachments/assets/110b0cbd-8dba-4421-a082-e15846fd9a52)
+
+C11
+C13
+C14
+Q8
+U12
+C69
+EM1
+EM2
+C17
+EM3
+C20
+C19
+C18
+RA1
+R35
+R43
+R44
+C63
+C64
+U15
+U16
+Q2
+Q7
+C43
+C39
+C62
+C76
+C74
+C75
+C78
+C77
+JP1
+P4
+C57
+C58
+C70
+C71
+R68
+
+## Test 10
