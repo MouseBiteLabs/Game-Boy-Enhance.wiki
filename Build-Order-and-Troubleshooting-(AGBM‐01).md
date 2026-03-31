@@ -4,7 +4,10 @@ Recommended equipment:
 - Multimeter
 - Power source (greater than 2V... like 2x AA batteries)
 
-For the purposes of testing voltages, BT- is the same as GND, so you can use it as an easy test point for GND. Also... remember to disconnect the power from the board while you're soldering! You can blow a fuse if you don't.
+Notes:
+- For the purposes of testing voltages, BT- is the same as GND, so you can use it as an easy test point for GND.
+- Remember to disconnect the power from the board while you're soldering! You can blow a fuse if you don't.
+- For each step, if you encounter problems, the very first troubleshooting things you should do is **check your soldering** and **check component orientations** (if it has an orientation). As such I won't be repeating those steps for every single troubleshooting section.
 
 # Step 0: Protect the Button Contacts
 
@@ -49,6 +52,8 @@ If you have a multimeter, you might want to test this out just to make sure all 
     - SW to GND: input voltage
 - Momentarily short circuit the terminals on C1 *without* turning the switch off. Check this voltage:
     - SW to GND: 0V
+
+If SW doesn't drop to 0V and stay there when you short C1, make sure you're actually shorting C1 with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then you it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
 
 # Step 2: Main Converter
 
