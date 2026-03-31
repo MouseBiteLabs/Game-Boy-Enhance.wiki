@@ -227,8 +227,8 @@ Listen for ding
 
 # Step 9: Cartridge connector components
 
-![image](https://github.com/user-attachments/assets/c4856050-03a3-4e9d-a5d8-db1adb574d7d)
-![image](https://github.com/user-attachments/assets/33d32388-1ef2-4942-91ab-ac087f30df6c)
+![image](https://github.com/user-attachments/assets/f8af38ac-b3ef-4f94-8cf5-c93f54b17ac2)
+![image](https://github.com/user-attachments/assets/cfa3ee99-7d23-4c5f-9744-53b68906d176)
 
 C7
 R38
@@ -244,8 +244,8 @@ Cart tests - test ROMS!
 
 # Step 10: the rest
 
-![image](https://github.com/user-attachments/assets/79404bef-873b-44e3-8678-02b182b26563)
-![image](https://github.com/user-attachments/assets/15cb351e-b6e6-4032-8a86-a250fb24e48f)
+![image](https://github.com/user-attachments/assets/4d806c67-0e64-4f76-af94-2d7967134fae)
+![image](https://github.com/user-attachments/assets/110b0cbd-8dba-4421-a082-e15846fd9a52)
 
 C11
 C13
