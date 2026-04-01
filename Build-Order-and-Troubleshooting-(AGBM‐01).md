@@ -122,7 +122,7 @@ Connect the power, turn the power switch on, and check the following voltages:
 - VDD3 to GND: 3.3V
 - VOUT5 to GND: 5V
 
-# Step 4: Power LEDs
+# Step 4a: Power LEDs
 
 Now we will add the power LEDs! If you haven't been checking the voltages with a multimeter, this step will serve as a check on your work so far. If the LEDs turn on, great! If they don't... good luck figuring out why.
 
@@ -144,7 +144,7 @@ Now we will add the power LEDs! If you haven't been checking the voltages with a
 - R10
 - R25
 
-## Test 4: Power LEDs
+## Test 4a: Power LEDs
 
 Check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes.
 
@@ -184,17 +184,17 @@ These parts manage the 5V supply going to the IPS screen, and the gating to the 
 
 **Top side parts:**
 
-C9
-C66
-C67
-U9
+- C9
+- C66
+- C67
+- U9
 
 **Bottom side parts:**
 
-C61
-C65
-R7
-U11
+- C61
+- C65
+- R7
+- U11
 
 ## Test 5
 
@@ -202,58 +202,78 @@ Apply power, turn on the power switch, and measure these voltages:
 - VDD5 to GND: 5V
 - VAUD to GND: 3.3V
 
-# Step 6: LCD Connector
+# Step 6a: LCD Connector
 
 This is just to make assembly easier. It won't be needed yet. As such, there's not really a test for it. Just put it on while the space is empty!
 
-![image](https://github.com/user-attachments/assets/4fcb567c-ddfb-48cd-8b77-c761323d29a1)
 ![image](https://github.com/user-attachments/assets/35887cbf-5e07-4cb7-80a3-4c8a34b8b1f0)
 
 **Back side parts:**
 
-P2
-R67
+- P2
+- R67
 
-# Step 7: CPU and RAM
+# Step 6b: CPU and RAM
 
 Alright, this is what it's all been leading up to. If you've made it this far, the CPU and RAM shouldn't be all too hard. Just be careful and take your time. 
 
-For this step, I would probably use a hot plate for all the components (might leave off the crystal for hand soldering later just for convenience), and then go over the CPU and RAM pins with a soldering iron using a drag soldering technique.
+For this step, I would probably use a hot plate for all the components (depending on the package style, I might leave off the crystal for hand soldering later just for convenience), and then go over the CPU and RAM pins with a soldering iron using a drag soldering technique.
 
-![image](https://github.com/user-attachments/assets/997cd7c6-5078-42cd-bdec-918c0247f6fa)
-![image](https://github.com/user-attachments/assets/aae92e91-da3d-4a80-82c9-be3f7c74ac70)
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/4481b1c4-fae3-44f9-855f-4acb391e5bc7" />
 
-U1
-R5
-C3
-C4
-R1
-R41
-X1
-EM7
-C45
-C47
-C52
-C53
-C46
-C48
-C15
-C16
-C51
-C6
-C34
-C50
-C49
-C5
-R36
-U2
-C8
+**Front side parts:**
 
-## Test 7
+- C3
+- C4
+- C5
+- C6
+- C8
+- C15
+- C16
+- C34
+- C45
+- C46
+- C47
+- C48
+- C49
+- C50
+- C51
+- C52
+- C53
+- EM7
+- R1
+- R36
+- R41
+- U1
+- U2
+- X1
 
-Screen test!
+## Test 6b
 
-# Step 8: Audio
+The biggest step so far - plugging in your screen kit and trying it out. It should boot to the GBC splash screen intro. Here are a few things to check if something goes wrong:
+
+- If your power LED turns off, that means something is tripping the undervoltage lockout. That might be because of a short circuit somewhere on the board. First thing to try would be taking your screen kit out and seeing if it still happens, to rule out any screen kit issues.
+   - Check the continuity of F1 to make sure you didn't blow the fuse!
+- Make sure to check the soldering on both the CPU *and* the FFC connector (P2). The connector is usually a point of failure for many (including me). Make sure you also clean out any flux in the connector with isopropyl alcohol, it might be causing poor connection on the ribbon cable.
+- Speaking of the ribbon cable, make sure you've put it in the connector the proper way, inserted it in fully, and secured it with the bale.
+- If the screen turns on but there's a failure to boot to the splash screen, or the animation looks weird, or the colors are off, then you may have an issue with the RAM connection. Check pins 44-83 on the CPU (the right side pins and the right half of the top pins on the CPU) and all the RAM pins. Even one pin missing solder here can screw it up. This is one of my personal common points of failure.
+- If the screen turns on, and the GBC splash screen animates as intended, but the *entire* color tint is off (not just part of the logo), then check out pins 84-107 on the CPU and pins on the FFC connector.
+- Make sure you have *all* the parts placed on the board up until this point. One example - if you forgot R36, then the screen will remain black when it's turned on.
+
+# Step 6c
+
+Now that you've confirmed the GBC mode works, adding this part forces the boot into GBA mode.
+
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/f69a2ecc-05e0-449e-bde6-18cc7b6d1751" />
+
+**Front side part:**
+- R5
+
+## Test 6c
+
+Same as last test, but this time it will boot into GBA mode. Unfortunately, not *all* errors will be able to be caught this way - a missing pin here or there might still give you the splash screen, but may not boot into a game properly. You will have to wait until the step where we add the cartridge connector to truly check everything is connected properly. But successfully testing GBC and GBA booting will get you the majority of the way there.
+
+# Step 7: Audio
 
 ![image](https://github.com/user-attachments/assets/e0c212b7-6470-4038-9e50-04988197243e)
 ![image](https://github.com/user-attachments/assets/cf547da2-7efc-493f-b6dd-a1703999200b)
@@ -302,11 +322,11 @@ SP1
 P3
 VR2
 
-## Test 8
+## Test 7
 
 Listen for ding
 
-# Step 9: Cartridge connector components
+# Step 8: Cartridge connector components
 
 ![image](https://github.com/user-attachments/assets/f8af38ac-b3ef-4f94-8cf5-c93f54b17ac2)
 ![image](https://github.com/user-attachments/assets/cfa3ee99-7d23-4c5f-9744-53b68906d176)
@@ -319,11 +339,11 @@ R2
 R6
 P1
 
-## Test 9
+## Test 8
 
 Cart tests - test ROMS!
 
-# Step 10: the rest
+# Step 9: the rest
 
 ![image](https://github.com/user-attachments/assets/4d806c67-0e64-4f76-af94-2d7967134fae)
 ![image](https://github.com/user-attachments/assets/110b0cbd-8dba-4421-a082-e15846fd9a52)
@@ -367,4 +387,4 @@ C70
 C71
 R68
 
-## Test 10
+## Test 9
