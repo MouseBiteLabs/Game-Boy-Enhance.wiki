@@ -146,10 +146,7 @@ Now we will add the power LEDs! If you haven't been checking the voltages with a
 
 ## Test 4: Power LEDs
 
-Connect power, turn on the power switch, and check the following voltage:
-- VDD5 to GND: 5V
-
-Also, check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes.
+Check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes.
 
 As a final test, short C1 to make sure power/LEDs shut off until the power switch is cycled.
 
@@ -159,6 +156,8 @@ This step is optional. This circuit just makes the red LED blink when battery le
 
 ![image](https://github.com/user-attachments/assets/93f4ade8-d506-4c4b-bad8-89ddc04b46dd)
 ![image](https://github.com/user-attachments/assets/bb712bbf-d681-492e-9f53-df8d1aff72ab)
+
+**Back side parts:**
 
 - C12
 - C44
@@ -176,33 +175,50 @@ This step is optional. This circuit just makes the red LED blink when battery le
 
 Only really works if you can control the voltage. Make sure when it gets too low, the red LED blinks!
 
-# Step 5: final power staging
+# Step 5: Final Power Staging
+
+These parts manage the 5V supply going to the IPS screen, and the gating to the audio supply voltage.
 
 ![image](https://github.com/user-attachments/assets/b4e2b058-afb7-42b2-bd19-b88cd4f04c15)
 ![image](https://github.com/user-attachments/assets/23c694c0-2777-4394-8138-ef6cb00dcd1a)
 
-U11
+**Top side parts:**
+
+C9
+C66
+C67
+U9
+
+**Bottom side parts:**
+
 C61
 C65
-C66
-C9
-U9
-C67
 R7
+U11
 
 ## Test 5
 
-Measure VDD5, VAUD
+Apply power, turn on the power switch, and measure these voltages:
+- VDD5 to GND: 5V
+- VAUD to GND: 3.3V
 
-# Step 6: LCD connector for ease of assembly
+# Step 6: LCD Connector
+
+This is just to make assembly easier. It won't be needed yet. As such, there's not really a test for it. Just put it on while the space is empty!
 
 ![image](https://github.com/user-attachments/assets/4fcb567c-ddfb-48cd-8b77-c761323d29a1)
 ![image](https://github.com/user-attachments/assets/35887cbf-5e07-4cb7-80a3-4c8a34b8b1f0)
+
+**Back side parts:**
 
 P2
 R67
 
 # Step 7: CPU and RAM
+
+Alright, this is what it's all been leading up to. If you've made it this far, the CPU and RAM shouldn't be all too hard. Just be careful and take your time. 
+
+For this step, I would probably use a hot plate for all the components (might leave off the crystal for hand soldering later just for convenience), and then go over the CPU and RAM pins with a soldering iron using a drag soldering technique.
 
 ![image](https://github.com/user-attachments/assets/997cd7c6-5078-42cd-bdec-918c0247f6fa)
 ![image](https://github.com/user-attachments/assets/aae92e91-da3d-4a80-82c9-be3f7c74ac70)
