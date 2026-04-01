@@ -102,7 +102,6 @@ Populate these two parts after confirming VOUT3 voltage. They are not used for t
 
 This step will make the 2.5V supply and allow the 3.3V to connect to the CPU. The 5V supply will also be generated.
 
-![image](https://github.com/user-attachments/assets/eae9d2ed-2540-4f46-8b2d-addebcb457b1)
 ![image](https://github.com/user-attachments/assets/969c44ee-327e-47fb-9c57-320504ebdfcb)
 
 **Back side parts:**
@@ -218,7 +217,7 @@ Alright, this is what it's all been leading up to. If you've made it this far, t
 
 For this step, I would probably use a hot plate for all the components (depending on the package style, I might leave off the crystal for hand soldering later just for convenience), and then go over the CPU and RAM pins with a soldering iron using a drag soldering technique.
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/4481b1c4-fae3-44f9-855f-4acb391e5bc7" />
+![image](https://github.com/user-attachments/assets/4481b1c4-fae3-44f9-855f-4acb391e5bc7)
 
 **Front side parts:**
 
@@ -263,7 +262,7 @@ The biggest step so far - plugging in your screen kit and trying it out. It shou
 
 Now that you've confirmed the GBC mode works, adding this part forces the boot into GBA mode.
 
-<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/f69a2ecc-05e0-449e-bde6-18cc7b6d1751" />
+![image](https://github.com/user-attachments/assets/f69a2ecc-05e0-449e-bde6-18cc7b6d1751)
 
 **Front side part:**
 - R5
