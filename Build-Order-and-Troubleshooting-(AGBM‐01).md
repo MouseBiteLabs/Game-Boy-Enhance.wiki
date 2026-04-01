@@ -1,13 +1,15 @@
 This is the order I would recommend building the AGBM-01. I also *highly* suggest checking the circuit as you go. This will make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide." If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
 
 Recommended equipment:
-- Multimeter
+- Multimeter 
 - Power source (greater than 2V... like 2x AA batteries)
+    - If you put the board in a GBA shell with the battery tabs soldered in, you can put the batteries in this way, though it might be difficult/not possible to do some tests.
 
 Notes:
 - For the purposes of testing voltages, BT- is the same as GND, so you can use it as an easy test point for GND.
 - Remember to disconnect the power from the board while you're soldering! You can blow a fuse if you don't.
-- For each step, if you encounter problems, the very first troubleshooting things you should do is **check your soldering** and **check component orientations** (if it has an orientation). As such I won't be repeating those steps for every single troubleshooting section.
+- For each step, if you encounter problems, the very first troubleshooting things you should do is **check your soldering** and **check component orientations** (if it has an orientation). Also, make sure you actually put all of the marked parts on the board.
+- If you have success on one step, but after the next step you encounter issues, then you can be fairly confident it was one of the new parts you put on (or failed to put on properly) that's the culprit.
 
 # Step 0: Protect the Button Contacts
 
