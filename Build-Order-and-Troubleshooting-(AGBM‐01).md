@@ -67,8 +67,6 @@ For soldering the main converter chip, U5, I usually use a hot plate, but hot ai
 
 ![image](https://github.com/user-attachments/assets/00e94ddc-7fb8-45e8-b343-f7fef66b2edd)
 
-I recommend populating the backside parts first, then testing, then populating the front side parts.
-
 **Back side parts:**
 - C21
 - C37
