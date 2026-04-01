@@ -154,7 +154,6 @@ As a final test, short C1 to make sure power/LEDs shut off until the power switc
 
 This step is optional. This circuit just makes the red LED blink when battery levels are getting critically low.
 
-![image](https://github.com/user-attachments/assets/93f4ade8-d506-4c4b-bad8-89ddc04b46dd)
 ![image](https://github.com/user-attachments/assets/bb712bbf-d681-492e-9f53-df8d1aff72ab)
 
 **Back side parts:**
