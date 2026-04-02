@@ -271,116 +271,136 @@ Same as last test, but this time it will boot into GBA mode. Unfortunately, not 
 
 # Step 7: Audio
 
-![image](https://github.com/user-attachments/assets/e0c212b7-6470-4038-9e50-04988197243e)
+I probably would populate the back side parts with a hotplate first, then hand solder the top side parts.
+
 ![image](https://github.com/user-attachments/assets/cf547da2-7efc-493f-b6dd-a1703999200b)
 
-U7
-C25
-R45
-R46
-R42
-R47
-C26
-C24
-R34
-R48
-C27
-C28
-C36
-C29
-R49
-R50
-R51
-R52
-C31
-C32
-R53
-R54
-C33
-C35
-C56
-C55
-R30
-R31
-R57
-R56
-C54
-C38
-R14
-R37
-Q6
-CP1
-CP2
-CP3
-R19
-R20
-SP1
-P3
-VR2
+![image](https://github.com/user-attachments/assets/e0c212b7-6470-4038-9e50-04988197243e)
+
+**Back side parts:**
+
+- C25
+- C26
+- C27
+- C28
+- C29
+- C31
+- C32
+- C33
+- C35
+- C36
+- C38
+- C54
+- C55
+- C56
+- P3
+- R14
+- R30
+- R31
+- R42
+- R45
+- R46
+- R47
+- R48
+- R49
+- R50
+- R51
+- R52
+- R54
+- R56
+- R57
+- U7
+- VR2
+
+**Front side parts:**
+
+- C24
+- CP1
+- CP2
+- CP3
+- Q6
+- R19
+- R20
+- R34
+- R37
+- R53
+- SP1
 
 ## Test 7
 
-Listen for ding
+Connect power, turn the switch on, and listen for the start-up noise! That's all there is to it. Test the speaker, then also probably should plug in headphones to make sure both the left and right audio channels are working.
 
 # Step 8: Cartridge connector components
 
+You should make sure everything is working up until this point! Once you put the cart connector on, some parts get hard to access. There are only parts to add to the top side, other than the cart connector on the back (not pictured, I don't have a 3D model for it).
+
 ![image](https://github.com/user-attachments/assets/f8af38ac-b3ef-4f94-8cf5-c93f54b17ac2)
-![image](https://github.com/user-attachments/assets/cfa3ee99-7d23-4c5f-9744-53b68906d176)
+
+**Front side parts:**
 
 C7
+R2
+R6
 R38
 R39
 R40
-R2
-R6
+
+**Back side parts:**
+
 P1
 
 ## Test 8
 
-Cart tests - test ROMS!
+Time for the moment of truth - a full cartridge test. If you have a flash cart, I recommend the [240p test suite ROM](https://github.com/pinobatch/240p-test-mini/releases) and/or Natalie the Nerd's [GBA test ROM](https://github.com/nataliethenerd/enhancedcontrolcheckerGBA/). 
 
-# Step 9: the rest
+# Step 9: The Rest
+
+Last step is to add all the remaining parts. This will add link port functionality, the button combination circuitry, and the sleep mode electronics.
 
 ![image](https://github.com/user-attachments/assets/4d806c67-0e64-4f76-af94-2d7967134fae)
-![image](https://github.com/user-attachments/assets/110b0cbd-8dba-4421-a082-e15846fd9a52)
+![image](https://github.com/user-attachments/assets/cd146e29-5e16-4448-a254-c6a7998cf1a7)
 
-C11
-C13
-C14
-Q8
-U12
-C69
-EM1
-EM2
-C17
-EM3
-C20
-C19
-C18
-RA1
-R35
-R43
-R44
-C63
-C64
-U15
-U16
-Q2
-Q7
-C43
-C39
-C62
-C76
-C74
-C75
-C78
-C77
-JP1
-P4
-C57
-C58
-C70
-C71
-R68
+**Front side parts**:
+
+- C43
+- C57
+- C58
+- C62
+- Q2
+- Q7
+- U16
+
+**Back side parts:**
+
+- C11
+- C13
+- C14
+- C17
+- C18
+- C19
+- C20
+- C39
+- C63
+- C64
+- C69
+- C70
+- C71
+- C74
+- C75
+- C76
+- C77
+- C78
+- EM1
+- EM2
+- EM3
+- P4
+- Q8
+- RA1
+- R35
+- R43
+- R44
+- R68
+- U12
+- U15
 
 ## Test 9
