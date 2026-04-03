@@ -147,7 +147,7 @@ Check to make sure the power LED turns on, either green or red. If you have the 
 
 As a final test, short C1 to make sure power/LEDs shut off until the power switch is cycled.
 
-# Step 4b: Adding a Blinking Red Light
+# Step 4b: Adding a Blinking Red Light (Optional)
 
 This step is optional. This circuit just makes the red LED blink when battery levels are getting critically low.
 
@@ -351,11 +351,21 @@ P1
 
 ## Test 8: Playing a Game
 
-Time for the moment of truth - a full cartridge test. If you have a flash cart, I recommend the [240p test suite ROM](https://github.com/pinobatch/240p-test-mini/releases) and/or Natalie the Nerd's [GBA test ROM](https://github.com/nataliethenerd/enhancedcontrolcheckerGBA/). 
+Time for the moment of truth - a full cartridge test. If you have a flash cart, I recommend the [240p test suite ROM](https://github.com/pinobatch/240p-test-mini/releases) and/or Natalie the Nerd's [GBA test ROM](https://github.com/nataliethenerd/enhancedcontrolcheckerGBA/). To test the buttons, you can remove the kapton tape and use a button membrane to go over each button contact! Or...
 
-# Step 9: The Rest
+# Step 8b: Adding Tactile Switches (Optional)
 
-Last step is to add all the remaining parts. This will add link port functionality, the button combination circuitry, and the sleep mode electronics.
+...you can add the tactile buttons. I personally don't like these, but you might.
+
+**Front side parts:**
+
+- SW4 (x2)
+- SW5 (x2)
+- SW6 (X4)
+
+# Step 9: The Rest (Partially Optional)
+
+Last step is to add all the remaining parts. This will add link port functionality, the sleep mode electronics, and the special button combination functionality (optional).
 
 ![image](https://github.com/user-attachments/assets/4d806c67-0e64-4f76-af94-2d7967134fae)
 ![image](https://github.com/user-attachments/assets/cd146e29-5e16-4448-a254-c6a7998cf1a7)
@@ -366,9 +376,6 @@ Last step is to add all the remaining parts. This will add link port functionali
 - C57
 - C58
 - C62
-- Q2
-- Q7
-- U16
 
 **Back side parts:**
 
@@ -379,7 +386,6 @@ Last step is to add all the remaining parts. This will add link port functionali
 - C18
 - C19
 - C20
-- C39
 - C63
 - C64
 - C69
@@ -399,8 +405,18 @@ Last step is to add all the remaining parts. This will add link port functionali
 - R35
 - R43
 - R44
-- R68
 - U12
+
+Here are the parts for the button combination circuitry that you might not want (but why not? it's cool):
+
+**Front side parts (optional):**
+- Q2
+- Q7
+- U16
+
+**Back side parts (optional):**
+- C39
+- R68
 - U15
 
 ## Test 9: The Rest
