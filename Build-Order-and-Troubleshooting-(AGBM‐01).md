@@ -57,7 +57,7 @@ If you have a multimeter, you might want to test this out just to make sure all 
 
 If SW doesn't drop to 0V and stay there when you short C1, make sure you're actually shorting C1 with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then you it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
 
-# Step 2: Main Converter
+# Step 2a: Main Converter
 
 This will generate the 3.3V supply, though it will be gated to the CPU until the 2.5V is generated afterwards. The converter is also responsible for the 5V generation, which is also turned on after the 2.5V rail is up.
 
@@ -119,7 +119,7 @@ Connect the power, turn the power switch on, and check the following voltages:
 - VDD3 to GND: 3.3V
 - VOUT5 to GND: 5V
 
-# Step 4: Power LEDs
+# Step 4a: Power LEDs
 
 Now we will add the power LEDs! If you haven't been checking the voltages with a multimeter, this step will serve as a check on your work so far. If the LEDs turn on, great! If they don't... good luck figuring out why.
 
@@ -141,7 +141,7 @@ Now we will add the power LEDs! If you haven't been checking the voltages with a
 - R10
 - R25
 
-## Test 4: Power LEDs
+## Test 4a: Power LEDs
 
 Check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes.
 
@@ -330,7 +330,7 @@ I probably would populate the back side parts with a hotplate first, then hand s
 
 Connect power, turn the switch on, and listen for the start-up noise! That's all there is to it. Test the speaker, then also probably should plug in headphones to make sure both the left and right audio channels are working.
 
-# Step 8: Cartridge connector components
+# Step 8a: Cartridge connector components
 
 You should make sure everything is working up until this point! Once you put the cart connector on, some parts get hard to access. There are only parts to add to the top side, other than the cart connector on the back (not pictured, I don't have a 3D model for it).
 
