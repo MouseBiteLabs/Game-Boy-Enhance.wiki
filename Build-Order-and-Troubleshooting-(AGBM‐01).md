@@ -192,7 +192,7 @@ These parts manage the 5V supply going to the IPS screen, and the gating to the 
 - R7
 - U11
 
-## Test 5
+## Test 5: Verify Gated 5V Supplies
 
 Apply power, turn on the power switch, and measure these voltages:
 - VDD5 to GND: 5V
@@ -244,7 +244,7 @@ For this step, I would probably use a hot plate for all the components (dependin
 - U2
 - X1
 
-## Test 6b
+## Test 6b: Screen Test (GBC Mode)
 
 The biggest step so far - plugging in your screen kit and trying it out. It should boot to the GBC splash screen intro. Here are a few things to check if something goes wrong:
 
@@ -265,7 +265,7 @@ Now that you've confirmed the GBC mode works, adding this part forces the boot i
 **Front side part:**
 - R5
 
-## Test 6c
+## Test 6c: Screen Test (GBA Mode)
 
 Same as last test, but this time it will boot into GBA mode. Unfortunately, not *all* errors will be able to be caught this way - a missing pin here or there might still give you the splash screen, but may not boot into a game properly. You will have to wait until the step where we add the cartridge connector to truly check everything is connected properly. But successfully testing GBC and GBA booting will get you the majority of the way there.
 
@@ -326,7 +326,7 @@ I probably would populate the back side parts with a hotplate first, then hand s
 - R53
 - SP1
 
-## Test 7
+## Test 7: Speaker and Headphone Check
 
 Connect power, turn the switch on, and listen for the start-up noise! That's all there is to it. Test the speaker, then also probably should plug in headphones to make sure both the left and right audio channels are working.
 
@@ -349,7 +349,7 @@ R40
 
 P1
 
-## Test 8
+## Test 8: Playing a Game
 
 Time for the moment of truth - a full cartridge test. If you have a flash cart, I recommend the [240p test suite ROM](https://github.com/pinobatch/240p-test-mini/releases) and/or Natalie the Nerd's [GBA test ROM](https://github.com/nataliethenerd/enhancedcontrolcheckerGBA/). 
 
@@ -403,4 +403,11 @@ Last step is to add all the remaining parts. This will add link port functionali
 - U12
 - U15
 
-## Test 9
+## Test 9: The Rest
+
+Now that you've finished assembly, you can verify:
+- Link cable compatibility
+- Special button combinations
+- Sleep mode
+
+Not many games use the sleep mode functionality; the one I use is the best and clearest-named game on the Game Boy Advance, Super Mario Bros. Advance 4: Super Mario Bros. 3. There's an option for it in the overworld menu.
