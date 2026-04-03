@@ -373,8 +373,6 @@ Last step is to add all the remaining parts. This will add link port functionali
 **Front side parts**:
 
 - C43
-- C57
-- C58
 - C62
 
 **Back side parts:**
@@ -389,8 +387,6 @@ Last step is to add all the remaining parts. This will add link port functionali
 - C63
 - C64
 - C69
-- C70
-- C71
 - C74
 - C75
 - C76
@@ -410,12 +406,16 @@ Last step is to add all the remaining parts. This will add link port functionali
 Here are the parts for the button combination circuitry that you might not want (but why not? it's cool):
 
 **Front side parts (optional):**
+- C57
+- C58
 - Q2
 - Q7
 - U16
 
 **Back side parts (optional):**
 - C39
+- C70
+- C71
 - R68
 - U15
 
