@@ -1,4 +1,19 @@
-# Step 1: Lithium Ion Battery Management
+This is the order I would recommend building the AGBM-01. I also *highly* suggest checking the circuit as you go. This will make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide." If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
+
+Recommended equipment:
+- Multimeter 
+- Power source (the USB port is convenient to use)
+
+Notes:
+- Remember to disconnect the power from the board while you're soldering! You can blow a fuse if you don't.
+- For each step, if you encounter problems, the very first troubleshooting things you should do is **check your soldering** and **check component orientations** (if it has an orientation). Also, make sure you actually put all of the marked parts on the board.
+- If you have success on one step, but after the next step you encounter issues, then you can be fairly confident it was one of the new parts you put on (or failed to put on properly) that's the culprit.
+
+# Step 0: Protect the Button Contacts
+
+Before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.)
+
+# Step 1: Lithium-Ion Battery Management
 * C22, C23, C59
 * D2, D3
 * DL3
