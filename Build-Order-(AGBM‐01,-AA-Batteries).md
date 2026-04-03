@@ -29,18 +29,12 @@ I recommend doing front side first, then back side parts.
 - D1
 - F1
 - Q3
-- R9
-- R11
-- R12
-- R16
-- R17
+- R9, R11, R12, R16, R17
 - U3
 
 **Back side parts:**
-- Q10
-- Q1
-- R15
-- R24
+- Q1, Q10
+- R15, R24
 - SW1
 
 ## Test 1: Checking Undervolt Lockout
@@ -68,18 +62,9 @@ For soldering the main converter chip, U5, I usually use a hot plate, but hot ai
 ![image](https://github.com/user-attachments/assets/00e94ddc-7fb8-45e8-b343-f7fef66b2edd)
 
 **Back side parts:**
-- C21
-- C37
-- C40
-- C41
-- C42
-- L1
-- L2
-- R13
-- R21
-- R22
-- R23
-- R55
+- C21, C37, C40, C41, C42
+- L1, L2
+- R13, R21, R22, R23, R55
 - U5
 
 ## Test 2: VOUT3 Generation
@@ -103,14 +88,9 @@ This step will make the 2.5V supply and allow the 3.3V to connect to the CPU. Th
 ![image](https://github.com/user-attachments/assets/969c44ee-327e-47fb-9c57-320504ebdfcb)
 
 **Back side parts:**
-- C2
-- C60
-- C79
-- C80
-- C81
+- C2, C60, C79, C80, C81
 - R8
-- U8
-- U18
+- U8, U18
 
 ## Test 3: Power Rails
 
@@ -127,19 +107,14 @@ Now we will add the power LEDs! If you haven't been checking the voltages with a
 ![image](https://github.com/user-attachments/assets/c94da108-c4f8-4975-9cd7-46de95aa6b0a)
 
 **Front side parts:**
-- DL1
-- DL2
+- DL1, DL2
 - Q9
-- R3
-- R4
-- R18
+- R3, R4, R18
 - U10
 
 **Back side parts:**
-- C10
-- C68
-- R10
-- R25
+- C10, C68
+- R10, R25
 
 ## Test 4a: Power LEDs
 
@@ -155,17 +130,10 @@ This step is optional. This circuit just makes the red LED blink when battery le
 
 **Back side parts:**
 
-- C12
-- C44
-- C72
+- C12, C44, C72
 - Q5
-- R58
-- R63
-- R64
-- R65
-- R66
-- U14
-- U17
+- R58, R63, R64, R65, R66
+- U14, U17
 
 ## Test 4b: Blinking Light Win!
 
@@ -180,15 +148,12 @@ These parts manage the 5V supply going to the IPS screen, and the gating to the 
 
 **Top side parts:**
 
-- C9
-- C66
-- C67
+- C9, C66, C67
 - U9
 
 **Bottom side parts:**
 
-- C61
-- C65
+- C61, C65
 - R7
 - U11
 
@@ -219,29 +184,10 @@ For this step, I would probably use a hot plate for all the components (dependin
 
 **Front side parts:**
 
-- C3
-- C4
-- C5
-- C6
-- C8
-- C15
-- C16
-- C34
-- C45
-- C46
-- C47
-- C48
-- C49
-- C50
-- C51
-- C52
-- C53
+- C3, C4, C5, C6, C8, C15, C16, C34, C45, C46, C47, C48, C49, C50, C51, C52, C53
 - EM7
-- R1
-- R36
-- R41
-- U1
-- U2
+- R1, R36, R41
+- U1, U2
 - X1
 
 ## Test 6b: Screen Test (GBC Mode)
@@ -279,51 +225,18 @@ I probably would populate the back side parts with a hotplate first, then hand s
 
 **Back side parts:**
 
-- C25
-- C26
-- C27
-- C28
-- C29
-- C31
-- C32
-- C33
-- C35
-- C36
-- C38
-- C54
-- C55
-- C56
+- C25, C26, C27, C28, C29, C31, C32, C33, C35, C36, C38, C54, C55, C56
 - P3
-- R14
-- R30
-- R31
-- R42
-- R45
-- R46
-- R47
-- R48
-- R49
-- R50
-- R51
-- R52
-- R54
-- R56
-- R57
+- R14, R30, R31, R42, R45, R46, R47, R48, R49, R50, R51, R52, R54, R56, R57
 - U7
 - VR2
 
 **Front side parts:**
 
 - C24
-- CP1
-- CP2
-- CP3
+- CP1, CP2, CP3
 - Q6
-- R19
-- R20
-- R34
-- R37
-- R53
+- R19, R20, R34, R37, R53
 - SP1
 
 ## Test 7: Speaker and Headphone Check
@@ -338,16 +251,12 @@ You should make sure everything is working up until this point! Once you put the
 
 **Front side parts:**
 
-C7
-R2
-R6
-R38
-R39
-R40
+- C7
+- R2, R6, R38, R39, R40
 
 **Back side parts:**
 
-P1
+- P1
 
 ## Test 8: Playing a Game
 
@@ -372,50 +281,27 @@ Last step is to add all the remaining parts. This will add link port functionali
 
 **Front side parts**:
 
-- C43
-- C62
+- C43, C62
 
 **Back side parts:**
 
-- C11
-- C13
-- C14
-- C17
-- C18
-- C19
-- C20
-- C63
-- C64
-- C69
-- C74
-- C75
-- C76
-- C77
-- C78
-- EM1
-- EM2
-- EM3
+- C11, C13, C14, C17, C18, C19, C20, C63, C64, C69, C74, C75, C76, C77, C78
+- EM1, EM2, EM3
 - P4
 - Q8
 - RA1
-- R35
-- R43
-- R44
+- R35, R43, R44
 - U12
 
 Here are the parts for the button combination circuitry that you might not want (but why not? it's cool):
 
 **Front side parts (optional):**
-- C57
-- C58
-- Q2
-- Q7
+- C57, C58
+- Q2, Q7
 - U16
 
 **Back side parts (optional):**
-- C39
-- C70
-- C71
+- C39, C70, C71
 - R68
 - U15
 
