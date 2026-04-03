@@ -119,7 +119,7 @@ Connect the power, turn the power switch on, and check the following voltages:
 - VDD3 to GND: 3.3V
 - VOUT5 to GND: 5V
 
-# Step 4a: Power LEDs
+# Step 4: Power LEDs
 
 Now we will add the power LEDs! If you haven't been checking the voltages with a multimeter, this step will serve as a check on your work so far. If the LEDs turn on, great! If they don't... good luck figuring out why.
 
@@ -141,7 +141,7 @@ Now we will add the power LEDs! If you haven't been checking the voltages with a
 - R10
 - R25
 
-## Test 4a: Power LEDs
+## Test 4: Power LEDs
 
 Check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes.
 
