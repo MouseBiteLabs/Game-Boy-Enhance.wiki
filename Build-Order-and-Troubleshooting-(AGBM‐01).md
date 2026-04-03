@@ -86,7 +86,7 @@ For soldering the main converter chip, U5, I usually use a hot plate, but hot ai
 
 Turn the switch on and make sure VOUT3 to GND measures 3.3V. If it doesn't, then you PROBABLY have a problem with U5. It is a tricky part to solder correctly. Use lots of flux!
 
-## Step 2b: Finish Converter Part Assembly
+# Step 2b: Finish Converter Part Assembly
 
 Populate these two parts after confirming VOUT3 voltage. They are not used for the VOUT3 generation!
 
@@ -256,7 +256,7 @@ The biggest step so far - plugging in your screen kit and trying it out. It shou
 - If the screen turns on, and the GBC splash screen animates as intended, but the *entire* color tint is off (not just part of the logo), then check out pins 84-107 on the CPU and pins on the FFC connector.
 - Make sure you have *all* the parts placed on the board up until this point. One example - if you forgot R36, then the screen will remain black when it's turned on.
 
-# Step 6c
+# Step 6c: Enable GBA Mode
 
 Now that you've confirmed the GBC mode works, adding this part forces the boot into GBA mode.
 
