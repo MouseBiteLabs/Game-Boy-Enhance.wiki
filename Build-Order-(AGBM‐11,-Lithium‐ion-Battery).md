@@ -1,6 +1,6 @@
-This is the order I would recommend building the AGBM-01. I also *highly* suggest checking the circuit as you go. This will make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide." If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
+This is the order I would recommend building the AGBM-11. Because Lithium-ion batteries are generally dangerous, **verifying you have built the board correctly is mandatory for safety purposes**. This will also make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide." If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
 
-Recommended equipment:
+Required equipment:
 - Multimeter 
 - Power source (the USB port is convenient to use)
 
@@ -14,6 +14,9 @@ Notes:
 Before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.)
 
 # Step 1: Lithium-Ion Battery Management
+
+The first and most important step for this board is making sure you've set up the lithium-ion battery management circuitry correctly.
+
 * C22, C23, C59
 * D2, D3
 * DL3
@@ -32,20 +35,33 @@ Before starting, I recommend taping off the eight contacts for the D-pad, A, B, 
 
 Test
 
-# Step 2: Power Switch
+# Step 2: Input Voltage Set-up
 * C1
 * R9, R11, R12, R15, R16, R17
 * Q1, Q3, Q10
+* SW1
 * U3
 
 ![image](https://github.com/user-attachments/assets/0eb93d0b-5918-40de-af73-4bef23d365e0)
 ![image](https://github.com/user-attachments/assets/dba9f85d-ac54-40f7-8ac4-5813ef69b3f9)
 
-# Test 2: Switch Output
+# Test 2: Checking Undervolt Lockout
 
-Test
+If you have a multimeter, you might want to test this out just to make sure all the parts were correct (I have accidentally switched Q1 and Q3 more times than I care to admit)
 
-# Step 3: 2.5V Regulator
+- Apply power to the BT terminals with SW1 off. Check these voltages:
+   - VCC to GND: input voltage
+   - SW to GND: 0V
+- Turn switch on, check this voltage:
+   - SW to GND: input voltage
+- Momentarily short circuit the terminals on C1 without turning the switch off. Check this voltage:
+   - SW to GND: 0V
+
+If SW doesn't drop to 0V and stay there when you short C1, make sure you're actually shorting C1 with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then you it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
+
+# Step 3: VDD2 Generation
+
+Once you've got the input voltage set up, it's time to start making the regulated supplies. The first one to generate is the 2.5V supply - without it, the CPU will get very angry at you. 
 
 * C2, C60
 * R8, R24
@@ -56,9 +72,11 @@ Test
 
 # Test 3: 2.5V Output
 
-Test
+Connect the power, turn the power switch on, and check that the voltage from VDD2 to GND measures 2.5V.
 
-# Step 4: 3.3V and 5V Regulator
+# Step 4: Main Converter
+
+This is another QFN part that's somewhat tricky to solder. For soldering this chip, I usually use a hot plate, but hot air can also be used. *Do not attempt to hand solder this part - it will not work. This is not a challenge. You cannot do it and safely attach it to the board.*
 
 * C21, C37, C40, C41, C42
 * R13, R21, R22, R23, R55
@@ -70,24 +88,14 @@ Test
 
 # Test 4: 3.3V and 5V Output
 
-Test
+Connect the power, turn the power switch on, and check the following voltages:
 
-# Step 5: Timeout
+- VDD3 to GND: 3.3V
+- VOUT5 to GND: 5V
 
-* C68
-* D1
-* Q5
-* U14
+# Step 5: Voltage Gates, Power LEDs
 
-![image](https://github.com/user-attachments/assets/81253fc6-97ae-4504-af11-38262128f633)
-![image](https://github.com/user-attachments/assets/ccf8471c-866a-4a44-a212-fa85bab79d3b)
-
-
-# Test 5: Timeout Test
-
-Test
-
-# Step 6: Voltage Gates, Power LEDs
+Now we will add the rest of the power management, and the power LEDs! At this point since you've been checking the voltages as you go, you should already have all the correct voltages for the power supplies! So if the LEDs don't turn on... good luck figuring out why.
 
 * C10, C30, C61, C65, C69, C72, C73
 * D5
@@ -99,7 +107,7 @@ Test
 ![image](https://github.com/user-attachments/assets/421862dd-f1ab-40bb-88c7-286292eb411a)
 ![image](https://github.com/user-attachments/assets/e00ac50a-3026-4e85-9b80-e68d4f5dc857)
 
-# Test 6: Voltage Outputs
+# Test 5: Voltage Outputs
 
 Test
 
