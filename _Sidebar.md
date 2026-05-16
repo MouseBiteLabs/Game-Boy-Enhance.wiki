@@ -1,0 +1,18 @@
+# General Information                                                                                                   
+[Discord Server](https://discord.gg/Y5aDvCcpbX)   
+
+# Assembly and Testing Guides
+[[AGBM-01 (AA) Build/Test Order]]                              
+[[AGBM-11 (LiPo) Build/Test Order]]                             
+[[Feature Configurations]]                                 
+[[Mod Compatibility]]                                 
+
+# Technical Information
+[[Audio Recordings]]
+[[Battery Curves]]                                 
+[[Schematic Explanation]]                                 
+
+# How to Order PCBs   
+[[Ordering from JLCPCB]]                              
+[[Ordering from PCBWay]]                             
+       
