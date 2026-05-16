@@ -8,7 +8,7 @@
 [[Mod Compatibility]]                                 
 
 # Technical Information
-[[Audio Recordings]]
+[[Audio Recordings]]                                 
 [[Battery Curves]]                                 
 [[Schematic Explanation]]                                 
 
