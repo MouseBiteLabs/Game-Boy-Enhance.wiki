@@ -1,5 +1,5 @@
 # General Information                                                                                                   
-[Discord Server](https://discord.gg/Y5aDvCcpbX)   
+
 
 # Assembly and Testing Guides
 [[AGBM-01 (AA) Build/Test Order]]                              
@@ -17,3 +17,6 @@
 [[Ordering from JLCPCB]]                              
 [[Ordering from PCBWay]]                             
        
+# External Links
+[Etsy](https://mousebitelabs.etsy.com/)                                    
+[Discord Server](https://discord.gg/Y5aDvCcpbX)   
