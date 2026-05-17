@@ -1,5 +1,6 @@
 # General Information                                                                                                   
-[[Overview]]
+[[Overview]]                              
+[[Recommended Equipment]]
 
 # Assembly and Testing Guides
 [[AGBM-01 (AA) Build/Test Order]]                              
