@@ -1,5 +1,5 @@
 # General Information                                                                                                   
-[[Overview]]                              
+[[How to Use this Wiki]]                              
 [[Recommended Equipment]]
 
 # Assembly and Testing Guides
