@@ -4,7 +4,7 @@
 - Fully charged Eneloop Pro AA batteries
 - Hispeedido Laminated IPS Screen Kit, max brightness
 - Max volume, speaker output
-- Pokemon Firered, looping on the intro
+- Genuine Pokemon Firered, looping on the intro
 
 ![image](https://github.com/user-attachments/assets/b630fa73-80fc-4103-b88c-e21018c369b0)
 
