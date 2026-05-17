@@ -1,4 +1,4 @@
-Here is a list of popular screen kits and mods, and notes about their compatibility with the AGBM. For some of the flex PCB piggyback mods, fitment might be in question as many parts are in different locations - however, I kept all the button test points in the exact same location as the original GBA so many add-on PCBs should be ok. At best, it might just be an awkward fit. 
+Here is a list of popular screen kits and mods, and notes about their compatibility with the AGBM. For some of the flex PCB piggyback mods, fitment might be in question as many parts are in different locations - however, I kept all the button test points in the exact same location as the original GBA so many add-on PCBs should be ok.
 
 I do not plan to test many of these myself - so if you try it and it works or doesn't work, let me know and I will credit you here.
 
