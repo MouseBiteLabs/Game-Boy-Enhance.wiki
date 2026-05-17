@@ -10,7 +10,7 @@ The AGBM includes the ability to assign "hotkey" button presses to whatever func
 
 At the top of the board, there are five pads - L, R, Sel, ZB, and ZA.
 
-<img width="1245" height="419" alt="image" src="https://github.com/user-attachments/assets/45bc43b5-62e8-4e0c-9019-1c6016d49741" />
+![image](https://github.com/user-attachments/assets/45bc43b5-62e8-4e0c-9019-1c6016d49741)
 
 
 - The L, R, and Sel pads are connected to their corresponding button inputs/test points (TP9, TP8, and TP2, respectively). These are common buttons used to interface with screen kits - solder a wire between these pads and the pads on the screen kit for more convenient wiring than using the test points.
