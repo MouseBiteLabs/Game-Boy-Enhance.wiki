@@ -18,5 +18,5 @@
 [[Ordering from PCBWay]]                             
        
 # External Links
-[Etsy](https://mousebitelabs.etsy.com/)                                    
+[Etsy Store](https://mousebitelabs.etsy.com/)                                    
 [Discord Server](https://discord.gg/Y5aDvCcpbX)   
