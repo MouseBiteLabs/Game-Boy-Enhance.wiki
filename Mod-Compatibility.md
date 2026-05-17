@@ -1,10 +1,17 @@
-Here is a list of mods *expected* to work with the AGBM, but fitment might be in question. At best, it might just be an awkward fit. I do not plan to test any of these myself - so if you try it and it works or doesn't work, let me know and I will credit you here.
+Here is a list of popular screen kits and mods, and notes about their compatibility with the AGBM. For some, fitment might be in question as many parts are in different locations - however, I kept all the button test points in the exact same location as the original GBA so many add-on PCBs should be ok. At best, it might just be an awkward fit. 
 
-# Confirmed Compatible:
+I do not plan to test many of these myself - so if you try it and it works or doesn't work, let me know and I will credit you here.
+
+# Confirmed Compatible Screen Kits:
+
+- [Hispeedido Game Boy Advance Laminated IPS Kit](https://retrogamerepairshop.com/collections/gba-displays/products/game-boy-advance-laminated-720x480-ips-backlight-with-osd)
+- [FunnyPlaying Laminated ITA Screen Kit](https://retrogamerepairshop.com/collections/gba-displays/products/game-boy-advance-laminated-ita-kit)
+
+# Confirmed Compatible Mods:
 
 None
 
-# Potentially Compatible:
+# Potentially Compatible Mods:
 
 ## ARC GBA (Nataliethenerd)
 
