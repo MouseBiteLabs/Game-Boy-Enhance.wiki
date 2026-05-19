@@ -19,8 +19,8 @@ Before starting, I recommend taping off the eight contacts for the D-pad, A, B, 
 
 First step is to get the input voltage and undervolt shutoff circuit set up.
 
-![image](https://github.com/user-attachments/assets/05039542-5895-48db-bd88-79d73da125a8)
-![image](https://github.com/user-attachments/assets/c88311ca-015c-4b2a-b7e8-cae06c405fe9)
+![image](https://github.com/user-attachments/assets/51451bb2-bac1-4a20-b3d2-2df86469ac2c)
+![image](https://github.com/user-attachments/assets/6e6dc41c-a6d9-4a45-ae96-37aef3959cfd)
 
 I recommend doing front side first, then back side parts.
 
@@ -28,11 +28,13 @@ I recommend doing front side first, then back side parts.
 - C1
 - D1
 - F1
+- PTC1
 - Q3
 - R9, R11, R12, R16, R17
 - U3
 
 **Back side parts:**
+- D2
 - Q1, Q10
 - R15, R24
 - SW1
@@ -51,7 +53,7 @@ If you have a multimeter, you might want to test this out just to make sure all 
 
 If SW doesn't drop to 0V and stay there when you short C1, make sure you're actually shorting C1 with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then you it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
 
-# Step 2a: Main Converter
+# Step 2: Main Converter
 
 This will generate the 3.3V supply, though it will be gated to the CPU until the 2.5V is generated afterwards. The converter is also responsible for the 5V generation, which is also turned on after the 2.5V rail is up.
 
@@ -59,7 +61,7 @@ For soldering the main converter chip, U5, I usually use a hot plate, but hot ai
 
 **NOTE:** Reminder to tape off the button contacts with kapton tape if using a hot plate.
 
-![image](https://github.com/user-attachments/assets/00e94ddc-7fb8-45e8-b343-f7fef66b2edd)
+![image](https://github.com/user-attachments/assets/4dfbbf7c-0583-4be0-8aaf-efa17e2a93e5)
 
 **Back side parts:**
 - C21, C37, C40, C41, C42
@@ -71,24 +73,14 @@ For soldering the main converter chip, U5, I usually use a hot plate, but hot ai
 
 Turn the switch on and make sure VOUT3 to GND measures 3.3V. If it doesn't, then you PROBABLY have a problem with U5. It is a tricky part to solder correctly. Use lots of flux!
 
-# Step 2b: Finish Converter Part Assembly
-
-Populate these two parts after confirming VOUT3 voltage. They are not used for the VOUT3 generation!
-
-![image](https://github.com/user-attachments/assets/4a9c4f8d-1328-48ac-b129-93bad6d0923b)
-
-**Front side parts:**
-- C30
-- R29
-
 # Step 3: VDD2 Generation
 
 This step will make the 2.5V supply and allow the 3.3V to connect to the CPU. The 5V supply will also be generated.
 
-![image](https://github.com/user-attachments/assets/969c44ee-327e-47fb-9c57-320504ebdfcb)
+![image](https://github.com/user-attachments/assets/06c9cd8d-1496-4c75-884f-c9cebe9b5d7e)
 
 **Back side parts:**
-- C2, C60, C79, C80, C81
+- C2, C22, C60, C80
 - R8
 - U8, U18
 
@@ -99,12 +91,12 @@ Connect the power, turn the power switch on, and check the following voltages:
 - VDD3 to GND: 3.3V
 - VOUT5 to GND: 5V
 
-# Step 4a: Power LEDs
+# Step 4: Power LEDs
 
 Now we will add the power LEDs! If you haven't been checking the voltages with a multimeter, this step will serve as a check on your work so far. If the LEDs turn on, great! If they don't... good luck figuring out why.
 
-![image](https://github.com/user-attachments/assets/3e7260f6-50fd-4bfd-8466-ee7e5656312b)
-![image](https://github.com/user-attachments/assets/c94da108-c4f8-4975-9cd7-46de95aa6b0a)
+![image](https://github.com/user-attachments/assets/1cf9476a-7f87-48f9-b5e1-cac46636ef21)
+![image](https://github.com/user-attachments/assets/cbd1e80b-84af-4aaf-b1d9-043a633380c4)
 
 **Front side parts:**
 - DL1, DL2
@@ -113,31 +105,16 @@ Now we will add the power LEDs! If you haven't been checking the voltages with a
 - U10
 
 **Back side parts:**
-- C10, C68
-- R10, R25
-
-## Test 4a: Power LEDs
-
-Check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes.
-
-As a final test, short C1 to make sure power/LEDs shut off until the power switch is cycled.
-
-# Step 4b: Adding a Blinking Red Light (Optional)
-
-This step is optional. This circuit just makes the red LED blink when battery levels are getting critically low.
-
-![image](https://github.com/user-attachments/assets/bb712bbf-d681-492e-9f53-df8d1aff72ab)
-
-**Back side parts:**
-
-- C12, C44, C72
+- C12, C10, C44, C68, C72
+- R10, R25, R58, R63, R64, R65, R66, 
 - Q5
-- R58, R63, R64, R65, R66
 - U14, U17
 
-## Test 4b: Blinking Light Win!
+## Test 4: Power LEDs
 
-Only really works if you can control the voltage. Make sure when it gets too low, the red LED blinks!
+Check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes. It should go from green to red at 2.3V (when voltage is dropping) and should start blinking once it gets below 2.1V.
+
+As a final test, short C1 to make sure power/LEDs shut off until the power switch is cycled.
 
 # Step 5: Final Power Staging
 
