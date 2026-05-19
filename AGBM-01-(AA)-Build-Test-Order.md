@@ -106,7 +106,7 @@ Now we will add the power LEDs! If you haven't been checking the voltages with a
 
 **Back side parts:**
 - C12, C10, C44, C68, C72
-- R10, R25, R58, R63, R64, R65, R66, 
+- R10, R25, R58, R63, R64, R65, R66
 - Q5
 - U14, U17
 
@@ -118,38 +118,41 @@ As a final test, short C1 to make sure power/LEDs shut off until the power switc
 
 # Step 5: Final Power Staging
 
-These parts manage the 5V supply going to the IPS screen, and the gating to the audio supply voltage.
+These parts manage the 5V supply going to the screen, and the gating to the audio supply voltage.
 
-![image](https://github.com/user-attachments/assets/b4e2b058-afb7-42b2-bd19-b88cd4f04c15)
-![image](https://github.com/user-attachments/assets/23c694c0-2777-4394-8138-ef6cb00dcd1a)
+![image](https://github.com/user-attachments/assets/d61ff5cc-b0c3-465c-9cbb-696e9538e49c)
+![image](https://github.com/user-attachments/assets/63a930c1-09a0-451d-b566-6ea070634cc4)
 
 **Top side parts:**
 
-- C9, C66, C67
-- U9
+- C23, C59
+- U4
 
 **Bottom side parts:**
 
-- C61, C65
-- R7
+- C61
 - U11
 
 ## Test 5: Verify Gated 5V Supplies
 
 Apply power, turn on the power switch, and measure these voltages:
 - VDD5 to GND: 5V
-- VAUD to GND: 3.3V
+- VAUD to GND: 2.5V
 
 # Step 6a: LCD Connector
 
 This is just to make assembly easier. It won't be needed yet. As such, there's not really a test for it. Just put it on while the space is empty!
 
-![image](https://github.com/user-attachments/assets/35887cbf-5e07-4cb7-80a3-4c8a34b8b1f0)
+![image](https://github.com/user-attachments/assets/4321db87-67d0-4a98-acb5-79e3d7c0e364)
+
+**Top side part:**
+- R26
 
 **Back side parts:**
 
 - P2
 - R67
+- VR1
 
 # Step 6b: CPU and RAM
 
@@ -157,13 +160,13 @@ Alright, this is what it's all been leading up to. If you've made it this far, t
 
 For this step, I would probably use a hot plate for all the components (depending on the package style, I might leave off the crystal for hand soldering later just for convenience), and then go over the CPU and RAM pins with a soldering iron using a drag soldering technique.
 
-![image](https://github.com/user-attachments/assets/4481b1c4-fae3-44f9-855f-4acb391e5bc7)
+![image](https://github.com/user-attachments/assets/2f42302b-e4b5-4f9f-a4d3-1e0c6a46e36d)
 
 **Front side parts:**
 
 - C3, C4, C5, C6, C8, C15, C16, C34, C45, C46, C47, C48, C49, C50, C51, C52, C53
 - EM7
-- R1, R36, R41
+- R1, R26, R36, R41
 - U1, U2
 - X1
 
@@ -183,7 +186,7 @@ The biggest step so far - plugging in your screen kit and trying it out. It shou
 
 Now that you've confirmed the GBC mode works, adding this part forces the boot into GBA mode.
 
-![image](https://github.com/user-attachments/assets/f69a2ecc-05e0-449e-bde6-18cc7b6d1751)
+![image](https://github.com/user-attachments/assets/36916931-31e9-47cd-bf65-b59e7000743e)
 
 **Front side part:**
 - R5
@@ -196,16 +199,16 @@ Same as last test, but this time it will boot into GBA mode. Unfortunately, not 
 
 I probably would populate the back side parts with a hotplate first, then hand solder the top side parts.
 
-![image](https://github.com/user-attachments/assets/cf547da2-7efc-493f-b6dd-a1703999200b)
+![image](https://github.com/user-attachments/assets/47b4a934-3f31-4be1-8920-6a7cd218bbce)
 
-![image](https://github.com/user-attachments/assets/e0c212b7-6470-4038-9e50-04988197243e)
+![image](https://github.com/user-attachments/assets/86414156-cfb7-4177-961e-fbb1137b8187)
 
 **Back side parts:**
 
-- C25, C26, C27, C28, C29, C31, C32, C33, C35, C36, C38, C54, C55, C56
+- C9, C25, C26, C27, C28, C29, C31, C32, C33, C35, C36, C38, C54, C55, C56
 - P3
 - R14, R30, R31, R42, R45, R46, R47, R48, R49, R50, R51, R52, R54, R56, R57
-- U7
+- U6, U7, U9
 - VR2
 
 **Front side parts:**
@@ -224,7 +227,7 @@ Connect power, turn the switch on, and listen for the start-up noise! That's all
 
 You should make sure everything is working up until this point! Once you put the cart connector on, some parts get hard to access. There are only parts to add to the top side, other than the cart connector on the back (not pictured, I don't have a 3D model for it).
 
-![image](https://github.com/user-attachments/assets/f8af38ac-b3ef-4f94-8cf5-c93f54b17ac2)
+![image](https://github.com/user-attachments/assets/9fbbb8d9-08fb-452b-864b-230fa162603f)
 
 **Front side parts:**
 
@@ -257,8 +260,8 @@ Once you've got a game booting, if you have a flash cart, I recommend the [240p 
 
 Last step is to add all the remaining parts. This will add link port functionality, the sleep mode electronics, and the special button combination functionality (optional).
 
-![image](https://github.com/user-attachments/assets/4d806c67-0e64-4f76-af94-2d7967134fae)
-![image](https://github.com/user-attachments/assets/cd146e29-5e16-4448-a254-c6a7998cf1a7)
+![image](https://github.com/user-attachments/assets/fb5e4d3c-7c3a-4bd1-9358-b0fa813c87d8)
+![image](https://github.com/user-attachments/assets/767d0294-cc4b-476c-8c26-13fe5dd5a9f3)
 
 **Front side parts**:
 
@@ -275,6 +278,9 @@ Last step is to add all the remaining parts. This will add link port functionali
 - U12
 
 Here are the parts for the button combination circuitry that you might not want (but why not? it's cool):
+
+![image](https://github.com/user-attachments/assets/b41c24be-168b-4b70-b09b-cbd0954094b0)
+![image](https://github.com/user-attachments/assets/72ccc730-2a8c-4c52-989c-909da26ef893)
 
 **Front side parts (optional):**
 - C57, C58
