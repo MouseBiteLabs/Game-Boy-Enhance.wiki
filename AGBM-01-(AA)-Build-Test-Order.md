@@ -256,26 +256,29 @@ Once you've got a game booting, if you have a flash cart, I recommend the [240p 
 - SW5 (x2)
 - SW6 (X4)
 
-# Step 9: The Rest (Partially Optional)
+# Step 9a: The Rest
 
-Last step is to add all the remaining parts. This will add link port functionality, the sleep mode electronics, and the special button combination functionality (optional).
+Last step is to add all the remaining parts. This will add the L/R buttons, link port functionality, and enable sleep mode capabilities (for the few games that use it).
 
 ![image](https://github.com/user-attachments/assets/fb5e4d3c-7c3a-4bd1-9358-b0fa813c87d8)
 ![image](https://github.com/user-attachments/assets/767d0294-cc4b-476c-8c26-13fe5dd5a9f3)
 
 **Front side parts**:
 
-- C43, C62
+- C17, C62
+- EM3
+- SW2, SW3
 
 **Back side parts:**
 
-- C11, C13, C14, C17, C18, C19, C20, C63, C64, C69, C74, C75, C76, C77, C78
-- EM1, EM2, EM3
-- P4
+- C11, C13, C14, C18, C19, C20, C63, C64, C69, C74, C75, C76, C77, C78
+- EM1, EM2
 - Q8
+- R7, R35, R43, R77
 - RA1
-- R35, R43, R44
 - U12
+
+# Step 9b: The Rest (Part II, Optional)
 
 Here are the parts for the button combination circuitry that you might not want (but why not? it's cool):
 
@@ -283,20 +286,26 @@ Here are the parts for the button combination circuitry that you might not want 
 ![image](https://github.com/user-attachments/assets/72ccc730-2a8c-4c52-989c-909da26ef893)
 
 **Front side parts (optional):**
-- C57, C58
+- C43
 - Q2, Q7
 - U16
+- Z57, Z58
 
 **Back side parts (optional):**
-- C39, C70, C71
+- C39
 - R68
 - U15
+- Z70, Z71
+
+### The Z Components
+
+If you want L+R+Start+A and L+R+Start+B to replace touch inputs on screen kits, populate the Z components with the designated capacitors. If you want them to act as a regular button input, use the resistors/jumpers specified. See the <a href="https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/Feature-Configurations">Feature Configurations</a> page for more info.
 
 ## Test 9: The Rest
 
 Now that you've finished assembly, you can verify:
 - Link cable compatibility
-- Special button combinations
+- Hotkeys
 - Sleep mode
 
-Not many games use the sleep mode functionality; the one I use is the best and clearest-named game on the Game Boy Advance, Super Mario Bros. Advance 4: Super Mario Bros. 3. There's an option for it in the overworld menu.
+As mentioned earlier, I recommend the [240p test suite ROM](https://github.com/pinobatch/240p-test-mini/releases) and/or Natalie the Nerd's [GBA test ROM](https://github.com/nataliethenerd/enhancedcontrolcheckerGBA/). Not many games use the sleep mode functionality; the one I use is the best and clearest-named game on the Game Boy Advance, Super Mario Bros. Advance 4: Super Mario Bros. 3. There's an option for it in the overworld menu.
