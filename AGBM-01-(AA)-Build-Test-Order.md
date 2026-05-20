@@ -145,9 +145,6 @@ This is just to make assembly easier. It won't be needed yet. As such, there's n
 
 ![image](https://github.com/user-attachments/assets/4321db87-67d0-4a98-acb5-79e3d7c0e364)
 
-**Top side part:**
-- R26
-
 **Back side parts:**
 
 - P2
