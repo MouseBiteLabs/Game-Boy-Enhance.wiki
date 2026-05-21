@@ -161,9 +161,9 @@ For this step, I would probably use a hot plate for all the components (dependin
 
 **Front side parts:**
 
-- C3, C4, C5, C6, C8, C15, C16, C34, C45, C46, C47, C48, C49, C50, C51, C52, C53
+- C3, C4, C5, C6, C8, C15, C16, C30, C34, C45, C46, C47, C48, C49, C50, C51, C52, C53
 - EM7
-- R1, R26, R36, R41
+- R1, R26, R29, R36, R41
 - U1, U2
 - X1
 
@@ -172,12 +172,12 @@ For this step, I would probably use a hot plate for all the components (dependin
 The biggest step so far - plugging in your screen kit and trying it out. It should boot to the GBC splash screen intro. Here are a few things to check if something goes wrong:
 
 - If your power LED turns off, that means something is tripping the undervoltage lockout. That might be because of a short circuit somewhere on the board. First thing to try would be taking your screen kit out and seeing if it still happens, to rule out any screen kit issues.
-   - Check the continuity of F1 to make sure you didn't blow the fuse!
 - Make sure to check the soldering on both the CPU *and* the FFC connector (P2). The connector is usually a point of failure for many (including me). Make sure you also clean out any flux in the connector with isopropyl alcohol, it might be causing poor connection on the ribbon cable.
 - Speaking of the ribbon cable, make sure you've put it in the connector the proper way, inserted it in fully, and secured it with the bale.
 - If the screen turns on but there's a failure to boot to the splash screen, or the animation looks weird, or the colors are off, then you may have an issue with the RAM connection. Check pins 44-83 on the CPU (the right side pins and the right half of the top pins on the CPU) and all the RAM pins. Even one pin missing solder here can screw it up. This is one of my personal common points of failure.
 - If the screen turns on, and the GBC splash screen animates as intended, but the *entire* color tint is off (not just part of the logo), then check out pins 84-107 on the CPU and pins on the FFC connector.
 - Make sure you have *all* the parts placed on the board up until this point. One example - if you forgot R36, then the screen will remain black when it's turned on.
+- If you're using an ITA kit, you'll need to adjust VR1 to make the screen look correct.
 
 # Step 6c: Enable GBA Mode
 
