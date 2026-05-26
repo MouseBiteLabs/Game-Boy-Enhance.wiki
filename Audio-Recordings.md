@@ -1,3 +1,5 @@
+Here are a handful of recordings of Game Boy Advance systems to compare with the Game Boy Enhance.
+
 # Stock GBA With IPS Mod
 
 https://github.com/user-attachments/assets/bac20c3d-8251-40bb-af77-f8200a1590f1
