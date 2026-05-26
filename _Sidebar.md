@@ -12,7 +12,7 @@
 
 # Technical Information
 [[Audio Recordings]]                                 
-[[Battery Curves]]                                 
+[[Power Draw and Battery Curves]]                                 
 [[Schematic Explanation]]                                 
 
 # How to Order PCBs   
