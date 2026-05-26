@@ -6,6 +6,7 @@
 [[AGBM-01 (AA) Build/Test Order]]                              
 [[AGBM-11 (LiPo) Build/Test Order]]                             
 [[Shell Cuts (for LiPo)]]                                 
+[[LiPo Wire Preparation]]                                 
 [[Feature Configurations]]                                 
 [[Mod Compatibility]]                                 
 
