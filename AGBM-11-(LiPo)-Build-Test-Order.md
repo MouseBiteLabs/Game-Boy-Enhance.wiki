@@ -18,7 +18,6 @@ Before starting, I recommend taping off the eight contacts for the D-pad, A, B, 
 The first and most important step for this board is making sure you've set up the lithium-ion battery management circuitry correctly.
 
 - C65, C66
-- F1
 - J1
 - Q4
 - R59, R60, R69
@@ -31,7 +30,7 @@ Check BAT-POS to GND for voltage
 # Step 2: Battery Management System
 
 - C22
-- F2
+- F1, F2
 - R28, R32, R33
 - U19
 
