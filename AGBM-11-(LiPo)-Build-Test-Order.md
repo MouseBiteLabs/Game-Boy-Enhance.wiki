@@ -18,10 +18,13 @@ Before starting, I recommend taping off the eight contacts for the D-pad, A, B, 
 The first and most important step for this board is making sure you've set up the lithium-ion battery management circuitry correctly.
 
 - C65, C66
+- D1
 - J1
 - Q4
 - R59, R60, R69
 - U13
+
+Solder Q4 and D1 after U13
 
 # Test 1: Battery Checks
 
@@ -90,6 +93,7 @@ Test LEDs if possible (short R4, short R63)
 
 - P2
 - R67
+- VR1
 
 # Step 6b: CPU and RAM
 
@@ -97,7 +101,6 @@ Test LEDs if possible (short R4, short R63)
 - EM7
 - R1, R26, R36, R41
 - U1, U2
-- VR1
 - X1
 
 # Test 6b: Screen test (GBC)
