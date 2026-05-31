@@ -175,17 +175,17 @@ The biggest step so far - plugging in your screen kit and trying it out. It shou
 - Make sure to check the soldering on both the CPU *and* the FFC connector (P2). The connector is usually a point of failure for many (including me). Make sure you also clean out any flux in the connector with isopropyl alcohol, it might be causing poor connection on the ribbon cable.
 - Speaking of the ribbon cable, make sure you've put it in the connector the proper way, inserted it in fully, and secured it with the bale.
 - If the screen turns on but there's a failure to boot to the splash screen, or the animation looks weird, or the colors are off, then you may have an issue with the RAM connection. Check pins 44-83 on the CPU (the right side pins and the right half of the top pins on the CPU) and all the RAM pins. Even one pin missing solder here can screw it up. This is one of my personal common points of failure.
-- If the screen turns on, and the GBA splash screen animates as intended, but the *entire* color tint is off, then check out pins 84-107 on the CPU and pins on the FFC connector.
+- If the screen turns on, and the GBA splash screen animates as intended, but the *entire* color tint is off (make sure it's not a touch-sensor-induced color palette swap with your screen kit), then check out pins 84-107 on the CPU and the pins on the FFC connector.
 - Make sure you have *all* the parts placed on the board up until this point. One example - if you forgot R36, then the screen will remain black when it's turned on.
 - If you're using an ITA kit, you'll need to adjust VR1 to make the screen look correct.
 
 ## Test 6c: Screen Test (GBC Mode)
 
-Same as last test, but this time it will boot into GBC mode. This mode has slightly different failure mechanisms than GBA mode, so it's worth running this now to help find errors earlier. In order to boot into GBC mode without the cartridge connector, you need to short circuit the C2 and S1 pins to apply 3.3V to IN35. This only needs to be done when the game first turns on. One thing I've done to activate GBC mode is to short the two points together with my conductive tweezers while I turn power on. Or, if you want to be a cooler person than me, you can solder a wire (just make sure to get all the solder out of the holes afterwards to make soldering the cartridge connector easier.
+Same as last test, but this time it will boot into GBC mode. This mode has slightly different failure mechanisms than GBA mode, so it's worth running this now to help find errors earlier. In order to boot into GBC mode without the cartridge connector, you need to short circuit the C2 and S1 pins to apply 3.3V to IN35. This only needs to be done when the game first turns on. One thing I've done to activate GBC mode is to short the two points together with my conductive tweezers while I turn power on. Or, if you want to be a cooler person than me, you can solder a short wire - just make sure to get all the solder out of the holes afterwards to make soldering the cartridge connector easier.
 
 ![image](https://github.com/user-attachments/assets/75965130-71fd-43d1-a319-9245b97c17fa)
 
-Unfortunately, not *all* errors can be screened for with these two tests - a missing pin here or there might still give you the splash screen, but may not boot into a game properly. You will have to wait until the step where we add the cartridge connector to truly check everything is connected. But successfully testing GBC and GBA booting will get you the majority of the way there.
+Unfortunately, not *all* errors can be screened for with these two tests - a missing pin here or there might still give you the splash screen, but may still not boot into a game properly. You will have to wait until the step where we add the cartridge connector to truly check if everything is properly soldered. But successfully testing GBC and GBA booting will get you the majority of the way there.
 
 # Step 7: Audio
 
