@@ -10,6 +10,7 @@ This mod requires a high amount of skill and soldering experience to pull off. Y
 
 - Safety first! A fume extractor and safety glasses are a minimum. I also wear gloves to prevent burns.
 - You will need basic tools, like a soldering iron, tweezers, etc. You'll also need to be proficient at drag soldering with the soldering iron - for this I recommend a wide soldering tip.
-- You *should* use flux to make soldering easier. There are hundreds and hundreds of solder joints on this project, and any one missing or bridged joint could prevent the Game Boy from working.
+- You *should* use [flux](https://www.digikey.com/en/products/detail/chip-quik-inc/NC191/11480391) to make soldering easier. There are hundreds and hundreds of solder joints on this project, and any one missing or bridged joint could prevent the Game Boy from working.
 - As mentioned, a hot air station is **required** to remove the GBA CPU and RAM. You can't only use a hot plate to do this, because the GBA board is double-sided. There are parts on the opposite side of the CPU that prevent you from using a hot plate without first removing those parts.
+  - That said, [a hot plate](https://retrogamerepairshop.com/products/miniware-mhp30m-mini-hot-plate-soldering-preheating-station-preheater-multi-intelligent-modes-with-built-in-oled-display-60w-30x30mm-power-supply?variant=40600235638956) is very handy for soldering parts *on* the AGBM board, and I've designed it so that you can use a hot plate for most steps.
 - If you're making a lithium-ion version of the AGBM, you'll need tools to cut a hole in the shell for the USB-C port. I use flush cutters and a file set, but you could be cool and get a fine drill set.
