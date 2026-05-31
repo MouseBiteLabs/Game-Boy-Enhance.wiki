@@ -4,6 +4,7 @@ Recommended equipment:
 - Multimeter 
 - Power source (greater than 2V... like 2x AA batteries)
     - If you put the board in a GBA shell with the battery tabs soldered in, you can put the batteries in this way, though it might be difficult/not possible to do some tests.
+    - Beware of the AA battery holders - the last one I purchased had a poor connection to the battery, and it was making testing work intermittently. You can certainly use them, just be wary they might have poor connections.
 
 Notes:
 - For the purposes of testing voltages, BT- is the same as GND, so you can use it as an easy test point for GND.
