@@ -99,15 +99,13 @@ Test LEDs if possible (short R4, short R63)
 
 - C3, C4, C5, C6, C8, C15, C16, C34, C45, C46, C47, C48, C49, C50, C51, C52, C53
 - EM7
-- R1, R26, R36, R41
+- R1, R5, R26, R36, R41
 - U1, U2
 - X1
 
 # Test 6b: Screen test (GBC)
 
 # Step 6c: GBA mode
-
-- R5
 
 # Test 6c: Screen test (GBA)
 
