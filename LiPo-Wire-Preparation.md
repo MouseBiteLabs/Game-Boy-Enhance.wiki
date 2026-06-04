@@ -16,11 +16,18 @@ Heatshrink: [V2-1.5-0-SP-SM](https://www.digikey.com/short/p5q77jq0)
 2) Strip back the insulation on the non-crimped ends a bit less than a half inch. You want it to be shorter than the heatshrink length, use that as a length guide.
 3) Twist the bare wires if there are stray strands.
 4) Remove the plastic sheathe from one of the leads, and strip the insulation back the same length. Leave the other lead covered with the plastic sheathe.
-5) Perform the Western Union splice:
 
-<img width="458" height="580" alt="image" src="https://github.com/user-attachments/assets/96e54462-57e6-4cb9-bbbd-8fc41356a75d" />
+![image](https://github.com/user-attachments/assets/da4b5cfd-daff-4d02-8d44-998026634343)
 
+5) Perform the Western Union splice.
 6) Apply a bit of flux to the splice, and apply solder to make a solid connection.
 7) Slide a piece of heatshrink over the crimped end of the wire to cover the splice, and apply heat to... shrink the heatshrink.
+
+![image](https://github.com/user-attachments/assets/ebb3b356-724b-47ba-a3d3-c5fb0b93e895)
+
 8) Repeat with the other battery lead.
 9) Place the crimped ends into the JST connector - DOUBLE CHECK FOR POLARITY!
+
+![image](https://github.com/user-attachments/assets/c40129ec-8f02-4606-9c80-4e09b65e95cb)
+
+![image](https://github.com/user-attachments/assets/d4810d28-2499-4e60-9430-8a641f446bab)
