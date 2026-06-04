@@ -27,7 +27,10 @@ Heatshrink: [V2-1.5-0-SP-SM](https://www.digikey.com/short/p5q77jq0)
 
 8) Repeat with the other battery lead.
 9) Place the crimped ends into the JST connector - DOUBLE CHECK FOR POLARITY!
+10) You may need to trim the shell to make the battery fit. Original shells and some aftermarket shells have a ridge in the middle for the AAs that needs to be removed. You'll also need to remove the AA battery springs.
 
 ![image](https://github.com/user-attachments/assets/c40129ec-8f02-4606-9c80-4e09b65e95cb)
 
 ![image](https://github.com/user-attachments/assets/d4810d28-2499-4e60-9430-8a641f446bab)
+
+![image](https://github.com/user-attachments/assets/ba58079e-12d2-44dd-bab9-d574d346d49e)
