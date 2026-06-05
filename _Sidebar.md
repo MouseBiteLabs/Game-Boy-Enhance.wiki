@@ -1,6 +1,7 @@
 # General Information                                                                                                   
 [[How to Use this Wiki]]                              
 [[Recommended Equipment]]
+[[Accessory Compatibility]]
 
 # Assembly and Testing Guides
 [[AGBM-01 (AA) Build/Test Order]]                              
@@ -8,6 +9,7 @@
 [[Shell Cuts (for LiPo)]]                                 
 [[LiPo Wire Preparation]]                                 
 [[Feature Configurations]]                                 
+[[Screen Kit Compatibility]]                                                   
 [[Mod Compatibility]]                                 
 
 # Technical Information
