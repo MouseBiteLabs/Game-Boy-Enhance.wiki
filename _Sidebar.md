@@ -9,7 +9,7 @@
 [[Shell Cuts (for LiPo)]]                                 
 [[LiPo Wire Preparation]]                                 
 [[Feature Configurations]]                                 
-[[Screen Kit Compatibility]]                                                   
+[[Screen Kit Information]]                                                   
 [[Mod Compatibility]]                                 
 
 # Technical Information
