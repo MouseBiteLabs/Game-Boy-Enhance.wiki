@@ -1,6 +1,6 @@
 # General Information                                                                                                   
 [[How to Use this Wiki]]                              
-[[Recommended Equipment]]
+[[Recommended Equipment]]                                                     
 [[Accessory Compatibility]]
 
 # Assembly and Testing Guides
