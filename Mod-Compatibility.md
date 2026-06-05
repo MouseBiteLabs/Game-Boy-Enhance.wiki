@@ -4,8 +4,7 @@ I do not plan to test many of these myself - so if you try it and it works or do
 
 # Confirmed Compatible Screen Kits:
 
-- [Hispeedido Game Boy Advance Laminated IPS Kit](https://retrogamerepairshop.com/collections/gba-displays/products/game-boy-advance-laminated-720x480-ips-backlight-with-osd)
-- [FunnyPlaying Laminated ITA Screen Kit](https://retrogamerepairshop.com/collections/gba-displays/products/game-boy-advance-laminated-ita-kit)
+Check out the [[Screen Kit Information]] page.
 
 # Confirmed Compatible Mods:
 
