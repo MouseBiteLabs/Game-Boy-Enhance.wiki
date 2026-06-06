@@ -6,6 +6,6 @@ While you're navigating this wiki, you should have the corresponding readme open
 
 **Step 3**: If you plan to add any mods, review the [[Mod Compatibility]] page to make sure you can use it.
 
-**Step 4**: For your given board, open the build instructions page on the side bar.
+**Step 4**: For your given board, open the build instructions page on the side bar. If you're making a build with a lithium-ion battery, check out the [[Shell Cuts (for LiPo)]] and [[LiPo Wire Preparation]] pages.
 
 **Step 5**: After you've assembled the circuit board, read the [[Feature Configurations]] page for configuring your board, and finish the assembly.
