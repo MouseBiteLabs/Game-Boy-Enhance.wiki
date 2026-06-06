@@ -1,6 +1,7 @@
 # General Information                                                                                                   
 [[How to Use this Wiki]]                              
-[[Recommended Equipment]]                                                     
+[[Recommended Equipment]]                                               
+[[Required Parts]]                                                                 
 [[Screen Kit Information]]                                                 
 
 # Assembly and Testing Guides
