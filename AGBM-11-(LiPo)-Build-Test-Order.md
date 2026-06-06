@@ -17,12 +17,22 @@ Before starting, I recommend taping off the eight contacts for the D-pad, A, B, 
 
 The first and most important step for this board is making sure you've set up the lithium-ion battery management circuitry correctly.
 
-- C65, C66
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/9cef802b-de0c-4823-b766-a1df8393c09d" />
+
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/3e6b6df7-fb4f-4e57-b89a-513a1826e728" />
+
+**Front side parts:**
+
+- C65
 - D1
-- J1
 - Q4
 - R59, R60, R69
 - U13
+
+**Back side parts:**
+
+- J1
+- C66
 
 Solder Q4 and D1 after U13
 
@@ -32,10 +42,20 @@ Check BAT-POS to GND for voltage
 
 # Step 2: Battery Management System
 
+Do the backside parts first.
+
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/1d41735c-66b5-4c6a-8ac2-5013abd508f3" />
+
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/f08840c1-5e62-431d-af67-26fba53dfa1a" />
+
+**Back side parts:**
 - C22
-- F1, F2
+- F2
 - R28, R32, R33
 - U19
+
+**Front side parts:**
+- F1
 
 # Test 2
 
@@ -43,10 +63,19 @@ Check VCC to GND for voltage
 
 # Step 3: Charge Circuit
 
-- D1, DL3
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/63c36107-f2af-454b-a10d-ba1969f86310" />
+
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/15a8dbcb-16ae-4040-a4b1-cc102301e296" />
+
+**Back side parts:**
+
 - P5
 - PTC1
 - R27, R61, R62
+
+**Front side parts:**
+
+- DL3
 
 # Test 3:
 
@@ -54,11 +83,22 @@ Charge, check VCC
 
 # Step 4: Undervolt lockout, VDD2 Generation
 
-- C1, C2, C60
-- Q1, Q3, Q10
-- R8, R9, R11, R12, R15, R16, R17, R24
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/65948ea3-da73-435c-a192-6fc6d0f50afc" />
+
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/73116120-ddc6-4778-8648-0af80c603e5c" />
+
+**Front side parts:**
+- C1
+- Q3
+- R9, R11, R12, R16, R17
+- U3
+
+**Back side parts:**
+- C2, C60
+- Q1, Q10
+- R8, R15, R24
 - SW1
-- U3, U8
+- U8
 
 # Test 4: 2.5V Output
 
@@ -70,14 +110,27 @@ Short C1, check EN, VDD2
 
 # Step 5: Main Converter
 
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/2a9b0c08-8496-49f2-bd97-11b52edeecbb" />
+
+<img width="2364" height="1308" alt="image" src="https://github.com/user-attachments/assets/c2016316-e66a-472b-90f4-d19cab4081e3" />
+
 This is another QFN part that's somewhat tricky to solder. For soldering this chip, I usually use a hot plate, but hot air can also be used. *Do not attempt to hand solder this part - it will not work. This is not a challenge. You cannot do it and safely attach it to the board.*
 
-- C10, C12, C21, C23, C30, C37, C40, C41, C42, C44, C59, C61, C68, C72
-- D2, DL1, DL2
+**Front side parts**:
+- C23, C30, C59
+- DL1, DL2
+- Q9
+- R3, R4, R18, R29
+- U4, U10
+
+**Back side parts:*
+
+- C10, C12, C21,C37, C40, C41, C42, C44, C61, C68, C72
+- D2
 - L1, L2
-- Q5, Q9
-- R3, R4, R7, R10, R13, R18, R21, R22, R23, R25, R29, R55, R58, R63, R64, R65, R66
-- U4, U10, U11, U14, U17
+- Q5
+- R7, R10, R13, R21, R22, R23, R25, R55, R58, R63, R64, R65, R66
+- U5, U11, U14, U17
 
 # Test 5: 3.3V and 5V Output
 
