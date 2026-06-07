@@ -1,5 +1,7 @@
 # AGBM-01
 
+The baseline power consumption for the AGBM-01 (no cartridge, no screen kit, audio muted) is ~165 mW (measured at 2.4V input).
+
 Battery life here is calculated using the estimated energy in two AA eneloop pro batteries (6.24 Wh). Times are rounded to the nearest 5 minute interval. I tested a handful of these configurations myself with brand new eneloop pro batteries (battery curves seen below) and the times roughly line up with the calculated values. I found that many settings yielded battery life a bit longer than calculated, so you can consider these estimations to be somewhat conservative (depending on how old your batteries are and how many cycles they've seen). I did one test with alkaline AA batteries (Energizer) and the battery life was cut by roughly 50%.
 
 The low battery LED turns on when the voltage passes 2.3V. This represents roughly 5 to 7% battery left. The LED begins blinking when the voltage passes 2.1V, which represents less than 1% battery life remaining.
@@ -57,6 +59,8 @@ Here's a handful of the measured battery voltages for various settings for the n
 ![image](https://github.com/user-attachments/assets/f57287d0-a2cc-4ed6-8581-7baeda3bbbe3)
 
 # AGBM-11
+
+The baseline power consumption for the AGBM-01 (no cartridge, no screen kit, audio muted) is xxx mW (measured at 3.7V input).
 
 ## Hispeedido IPS (Laminated)
 
