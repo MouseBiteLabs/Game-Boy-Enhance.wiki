@@ -24,6 +24,6 @@ My notes: Kit is en route.
 
 [Link](https://hispeedido.com/shop/ols/products/hispeedido-add-desaturation-v5-pre-laminated-720x480-retro-pixel-ips-backlight-lcd-screen-kitpre-cut-shell-case-for-gba-onlylcdkit-1acd)
 
-Power draw: ~325 mW to ~750 mW
+Power draw: ~325 mW to ~750 mW (pixel mode 1)
 
 My notes: These kits look nice, but the shells that come with it are honestly not great. They don't fit together very well. I've purchased two shells and both feel the same way, so I don't think it's a one-off thing. Also, the clear shell I purchased became a bit yellowed, somehow, it might have been my fault but I'm not sure how it could have happened.
