@@ -60,7 +60,7 @@ Here's a handful of the measured battery voltages for various settings for the n
 
 # AGBM-11
 
-The baseline power consumption for the AGBM-11 (no cartridge, no screen kit, audio muted) is 155 mW (measured at 3.7V input).
+The baseline power consumption for the AGBM-11 (no cartridge, no screen kit, audio muted) is ~155 mW (measured at 3.7V input).
 
 ## Hispeedido IPS (Laminated)
 
