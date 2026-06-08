@@ -1,5 +1,5 @@
 # General Information                                                                                                   
-[[How to Use this Wiki]]                              
+[[How to Make a Game Boy Enhance]]                              
 [[Recommended Equipment]]                                               
 [[Required Parts]]                                                                 
 [[Screen Kit Information]]                                                 
