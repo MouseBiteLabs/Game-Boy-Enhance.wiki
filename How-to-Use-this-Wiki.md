@@ -1,4 +1,21 @@
-While you're navigating this wiki, you should have the corresponding readme opened for your board: [AGBM-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)) or [AGBM-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)). This will give you mainly the BOM for each board to refer to.
+# Project Preparation
+
+Before you start, you need to have picked the board you want to make! That means mostly picking between AA and Li-ion batteries. The components required for each board vary slightly, so you should click through to the corresponding Readmes linked in the table below to get the parts list you'll need. You will have to order them from parts distributors - I link mostly Digikey, but other sites like Mouser work as well.
+
+Here's a breakdown of the differences between each board:
+
+| Board Number | Battery Type | Main Converter |
+| ------------ | ------------ | -------------- |
+| [AGBM-CPU-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)) | AA | LTC3527 | 
+| AGBM-CPU-02  | AA           | TPS63802       |
+| [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)) | Lithium-ion | LTC3527 |
+| AGBM-CPU-12  | Lithium-ion  | TPS63802       |
+
+My personal recommendation? Go with AAs. For the maximum battery size that fits in the GBA shell, the battery life you get out of it compared to AAs is roughly 1 to 2 hours less. You also need to cut the shell to use a Li-ion battery so you can put in a USB-C charging port. And, well, li-ion batteries can puff up and explode!
+
+The differences between the converters are minimal. The LTC chip is more convenient because you only need to solder one of them on (compared to two TPS chips), but the TPS chip is usually in stock more often. So you should check the parts website you're ordering from before picking a board to make sure your part is available.
+
+# Procedure
 
 **Step 1**: Before you start, you should review the [[Recommended Equipment]] page to make sure you have everything you'll need to complete this project.
 
@@ -6,6 +23,6 @@ While you're navigating this wiki, you should have the corresponding readme open
 
 **Step 3**: If you plan to add any mods, review the [[Mod Compatibility]] page to make sure you can use it.
 
-**Step 4**: For your given board, open the build instructions page on the side bar. If you're making a build with a lithium-ion battery, check out the [[Shell Cuts (for LiPo)]] and [[LiPo Wire Preparation]] pages as well.
+**Step 4**: For your given AGBM-xx board, open the corresponding build/test instructions page linked on the side bar. If you're making a build with a lithium-ion battery, check out the [[Shell Cuts (for LiPo)]] and [[LiPo Wire Preparation]] pages as well.
 
 **Step 5**: After you've assembled the circuit board, read the [[Feature Configurations]] page for configuring your board, and finish assembling the entire system.
