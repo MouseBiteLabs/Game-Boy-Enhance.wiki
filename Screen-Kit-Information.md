@@ -6,7 +6,7 @@ Here's a list of screen kits that have been tested with the AGBM. In general, if
 
 [Link](https://funnyplaying.com/products/ita-agb-tft-backlight-laminated-kit)
 
-Power draw: xxx mW to xxx mW
+Power draw: ~95 mW to ~415 mW
 
 My notes: There's some light bleed around the edge that can be seen through transparent or translucent shells, so you'll need to cover that if you're using one of those shells. This kit has really low power draw though so you can get really good battery life.
 
@@ -14,7 +14,7 @@ My notes: There's some light bleed around the edge that can be seen through tran
 
 [Link](https://funnyplaying.com/products/agb-ips-max-display-kit)
 
-Power draw: xxx mW to xxx mW
+Power draw: ~380 mW to ~620 mW
 
 My notes: Kit is en route.
 
@@ -24,6 +24,6 @@ My notes: Kit is en route.
 
 [Link](https://hispeedido.com/shop/ols/products/hispeedido-add-desaturation-v5-pre-laminated-720x480-retro-pixel-ips-backlight-lcd-screen-kitpre-cut-shell-case-for-gba-onlylcdkit-1acd)
 
-Power draw: ~325 mW to ~750 mW (pixel mode 1)
+Power draw: ~330 mW to ~740 mW (pixel mode 1)
 
 My notes: These kits look nice, but the shells that come with it are honestly not great. They don't fit together very well. I've purchased two shells and both feel the same way, so I don't think it's a one-off thing. Also, the clear shell I purchased became a bit yellowed, somehow, it might have been my fault but I'm not sure how it could have happened.
