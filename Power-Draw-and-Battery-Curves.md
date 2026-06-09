@@ -1,6 +1,6 @@
 # AGBM-01
 
-The baseline power consumption for the AGBM-01 (no cartridge, no screen kit, audio muted) is ~165 mW (measured at 2.4V input).
+The baseline power consumption for the AGBM-01 (no cartridge, no screen kit, audio muted) is ~170 mW (measured at 2.4V input).
 
 Battery life here is calculated using the estimated energy in two AA eneloop pro batteries (6.24 Wh). Times are rounded to the nearest 5 minute interval. I tested a handful of these configurations myself with brand new eneloop pro batteries (battery curves seen below) and the times roughly line up with the calculated values. I found that many settings yielded battery life a bit longer than calculated, so you can consider these estimations to be somewhat conservative (depending on how old your batteries are and how many cycles they've seen). I did one test with alkaline AA batteries (Energizer) and the battery life was cut by roughly 50%.
 
@@ -60,7 +60,7 @@ Here's a handful of the measured battery voltages for various settings for the n
 
 # AGBM-11
 
-The baseline power consumption for the AGBM-11 (no cartridge, no screen kit, audio muted) is ~155 mW (measured at 3.7V input).
+The baseline power consumption for the AGBM-11 (no cartridge, no screen kit, audio muted) is ~160 mW (measured at 3.7V input).
 
 ## Hispeedido IPS (Laminated)
 
