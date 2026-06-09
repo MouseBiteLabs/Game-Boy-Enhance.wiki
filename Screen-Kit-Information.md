@@ -4,6 +4,8 @@ Here's a list of screen kits that have been tested with the AGBM. In general, if
 
 ## ITA TFT
 
+<img width="470" height="470" alt="image" src="https://github.com/user-attachments/assets/b61d2f0b-0fce-42cd-9d2d-a55e4207fb76" />
+
 [Link](https://funnyplaying.com/products/ita-agb-tft-backlight-laminated-kit)
 
 Power draw: ~95 mW to ~415 mW
@@ -11,6 +13,8 @@ Power draw: ~95 mW to ~415 mW
 My notes: There's some light bleed around the edge that can be seen through transparent or translucent shells, so you'll need to cover that if you're using one of those shells. This kit has really low power draw though so you can get really good battery life.
 
 ## IPS MAX
+
+<img width="470" height="470" alt="image" src="https://github.com/user-attachments/assets/874efcf4-eae6-41b0-86c2-fc588d2ffb2a" />
 
 [Link](https://funnyplaying.com/products/agb-ips-max-display-kit)
 
@@ -21,6 +25,8 @@ My notes: I think this one is my favorite. It's not as power hungry as the Hispe
 # Hispeedido
 
 ## IPS V5
+
+<img width="470" height="470" alt="image" src="https://github.com/user-attachments/assets/1348f45e-f290-4677-be1d-8aa7d31fd869" />
 
 [Link](https://retrogamerepairshop.com/products/game-boy-advance-laminated-720x480-ips-backlight-with-osd)
 
