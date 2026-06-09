@@ -16,13 +16,13 @@ My notes: There's some light bleed around the edge that can be seen through tran
 
 Power draw: ~380 mW to ~620 mW
 
-My notes: Kit is en route.
+My notes: I think this one is my favorite. It's not as power hungry as the Hispeedido one, but still has a really vibrant screen. It also uses the higher quality FP shells. You can also customize the logo!
 
 # Hispeedido
 
 ## IPS V5
 
-[Link](https://hispeedido.com/shop/ols/products/hispeedido-add-desaturation-v5-pre-laminated-720x480-retro-pixel-ips-backlight-lcd-screen-kitpre-cut-shell-case-for-gba-onlylcdkit-1acd)
+[Link](https://retrogamerepairshop.com/products/game-boy-advance-laminated-720x480-ips-backlight-with-osd)
 
 Power draw: ~330 mW to ~740 mW (pixel mode 1)
 
