@@ -101,6 +101,8 @@ The low battery LED turns on when the voltage passes 3.5V. This represents rough
 
 ## Hispeedido IPS (Laminated)
 
+Battery life can range anywhere between ~4.5 hours and ~9.5 hours, depending on settings. The "medium" brightness test case below represents my preferred play settings, which yields 8 hours of gameplay.
+
 | Brightness | Cartridge Type | Volume | Headphones? | Power draw (mW) | Calculated Battery Life | Low Battery Threshold | Critical Battery Threshold |
 | ---------- | -------------- | ------ | ----------- | --------------- | ----------------------- | --------------------- | -------------------------- |
 | Max        | Everdrive      | Max    | No          | 1165            | 4h35m                   | 1h5m                  | 3m                         |
@@ -118,6 +120,8 @@ The low battery LED turns on when the voltage passes 3.5V. This represents rough
 | Min        | OEM            | Mute   | N/A         | 558             | 9h40m                   | 40m                   | 7m                         |
 
 ## Funnyplaying ITA (Laminated)
+
+Battery life can range anywhere between ~7 hours and ~13.5 hours, depending on settings. The "medium" brightness test case below represents my preferred play settings, which yields 11 hours of gameplay.
 
 | Brightness | Cartridge Type | Volume | Headphones? | Power draw (mW) | Calculated Battery Life | Low Battery Threshold | Critical Battery Threshold |
 | ---------- | -------------- | ------ | ----------- | --------------- | ----------------------- | --------------------- | -------------------------- |
