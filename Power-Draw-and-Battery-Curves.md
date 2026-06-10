@@ -1,4 +1,4 @@
-Battery life here is calculated using the estimated energy in two AA eneloop pro batteries (6.24 Wh). Times are rounded to the nearest 5 minute interval. The equation used to determine the battery life is:
+Battery life here is calculated using the estimated energy in two AA eneloop pro batteries (6.24 Wh) or this [Jauch Lithium-ion battery](https://www.digikey.com/en/products/detail/jauch-quartz/LP103048JU-PCM-2-WIRES-70MM/9560992?s=N4IgTCBcDaIIwAYDMCAsAOEBdAvkA) (5.37 Wh). Times are generally rounded to the nearest 5 minute interval. The equation used to determine the battery life is:
 
 Time = Battery Energy (mWh) / Power Consumption (mW)
 
