@@ -4,7 +4,7 @@ Recommended equipment:
 - Multimeter 
 - Power source (greater than 2V... like 2x AA batteries)
     - If you put the board in a GBA shell with the battery tabs soldered in, you can put the batteries in this way, though it might be difficult/not possible to do some tests.
-    - Beware of the AA battery holders - the last one I purchased had a poor connection to one side of one of the AA batteries, and it was making testing work intermittently. You can certainly use them, just be wary they might have poor connections.
+    - Beware of the AA battery holders - the last one I purchased had a poor connection to one side of one of the AA batteries, and it was making testing work intermittently. You can certainly use them, just be wary they might have poor connections. You should be ok for the early test steps, it generally only should be a potential issue later on when the screen kit is plugged in.
 
 Notes:
 - For the purposes of testing voltages, BT- is the same as GND, so you can use it as an easy test point for GND.
