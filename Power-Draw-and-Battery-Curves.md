@@ -1,10 +1,16 @@
+Battery life here is calculated using the estimated energy in two AA eneloop pro batteries (6.24 Wh). Times are rounded to the nearest 5 minute interval. The equation used to determine the battery life is:
+
+Time = Battery Energy (mWh) / Power Consumption (mW)
+
+If the mWh rating is not directly reported, you can find the battery energy by taking the nominal voltage and multiplying it by the mAh rating.
+
 # AGBM-01
 
 The baseline power consumption for the AGBM-01 (no cartridge, no screen kit, audio muted) is ~170 mW (measured at 2.4V input).
 
-Battery life here is calculated using the estimated energy in two AA eneloop pro batteries (6.24 Wh). Times are rounded to the nearest 5 minute interval. I tested a handful of these configurations myself with brand new eneloop pro batteries (battery curves seen below) and the times roughly line up with the calculated values. I found that many settings yielded battery life a bit longer than calculated, so you can consider these estimations to be somewhat conservative (depending on how old your batteries are and how many cycles they've seen). I did one test with alkaline AA batteries (Energizer) and the battery life was cut by roughly 50%.
+I tested a handful of these configurations myself with brand new eneloop pro batteries (battery curves seen below) and the times roughly line up with the calculated values. I found that many settings yielded battery life a bit longer than calculated, so you can consider these estimations to be somewhat conservative (depending on how old your batteries are and how many cycles they've seen). I did one test with alkaline AA batteries (Energizer) and the battery life was cut by roughly 50%.
 
-The low battery LED turns on when the voltage passes 2.3V. This represents roughly 5 to 7% battery left. The LED begins blinking when the voltage passes 2.1V, which represents less than 1% battery life remaining.
+The low battery LED turns on when the voltage passes 2.3V. This represents roughly 5 to 7% battery left. The LED begins blinking when the voltage passes 2.1V, which represents less than 1% battery life remaining. The Game Boy shuts off when the battery voltage hits 2.0V.
 
 ## Hispeedido IPS (Laminated)
 
@@ -50,7 +56,20 @@ Battery life can range anywhere between ~8 hours and ~15 hours, depending on set
 
 ## Funnyplaying IPS MAX (Laminated)
 
-TBD
+| Brightness | Cartridge Type | Volume | Headphones? | Power draw (mW) | Calculated Battery Life |
+| ---------- | -------------- | ------ | ----------- | --------------- | ----------------------- |
+| Max        | Everdrive      | Max    | No          | 1047            | 6h                      |
+| Max        | Everdrive      | Max    | Yes         | 930             | 6h40m                   |
+| Max        | Everdrive      | Mute   | N/A         | 922             | 6h45m                   |
+| Max        | OEM            | Max    | No          | 897             | 7h                      |
+| Max        | OEM            | Max    | Yes         | 852             | 7h20m                   |
+| Max        | OEM            | Mute   | N/A         | 845             | 7h25m                   |
+| Min        | Everdrive      | Max    | No          | 745             | 8h20m                   |
+| Min        | Everdrive      | Max    | Yes         | 683             | 9h10m                   |
+| Min        | Everdrive      | Mute   | N/A         | 675             | 9h15m                   |
+| Min        | OEM            | Max    | No          | 648             | 9h40m                   |
+| Min        | OEM            | Max    | Yes         | 613             | 10h10m                  |
+| Min        | OEM            | Mute   | N/A         | 608             | 10h15m                  |
 
 ## Battery Curves
 
@@ -62,13 +81,43 @@ Here's a handful of the measured battery voltages for various settings for the n
 
 The baseline power consumption for the AGBM-11 (no cartridge, no screen kit, audio muted) is ~160 mW (measured at 3.7V input).
 
+The low battery LED turns on when the voltage passes 3.5V. This represents roughly 20 to 5% battery left, depending on the load current. The LED begins blinking when the voltage passes 3.2V, which represents less than 1% battery life remaining. The Game Boy shuts off when the battery voltage hits 3.1V.
+
 ## Hispeedido IPS (Laminated)
 
-TBD
+| Brightness | Cartridge Type | Volume | Headphones? | Power draw (mW) | Calculated Battery Life | Low Battery Threshold | Critical Battery Threshold |
+| ---------- | -------------- | ------ | ----------- | --------------- | ----------------------- | --------------------- | -------------------------- |
+| Max        | Everdrive      | Max    | No          | 1165            | 4h35m                   | 1h5m                  | 3m                         |
+| Max        | Everdrive      | Max    | Yes         | 1048            | 5h5m                    | 1h5m                  | 4m                         |
+| Max        | Everdrive      | Mute   | N/A         | 1040            | 5h10m                   | 1h                    | 4m                         |
+| Max        | OEM            | Max    | No          | 1015            | 5h15m                   | 1h                    | 4m                         |
+| Max        | OEM            | Max    | Yes         | 970             | 5h30m                   | 1h                    | 4m                         |
+| Max        | OEM            | Mute   | N/A         | 963             | 5h35m                   | 1h                    | 4m                         |
+| Med        | OEM            | Max    | Yes         | 680             | 7h55m                   | 50m                   | 6m                         |
+| Min        | Everdrive      | Max    | No          | 695             | 7h45m                   | 50m                   | 6m                         |
+| Min        | Everdrive      | Max    | Yes         | 633             | 8h30m                   | 45m                   | 6m                         |
+| Min        | Everdrive      | Mute   | N/A         | 625             | 8h35m                   | 45m                   | 6m                         |
+| Min        | OEM            | Max    | No          | 598             | 9h                      | 40m                   | 7m                         |
+| Min        | OEM            | Max    | Yes         | 563             | 9h30m                   | 40m                   | 7m                         |
+| Min        | OEM            | Mute   | N/A         | 558             | 9h40m                   | 40m                   | 7m                         |
 
 ## Funnyplaying ITA (Laminated)
 
-TBD
+| Brightness | Cartridge Type | Volume | Headphones? | Power draw (mW) | Calculated Battery Life | Low Battery Threshold | Critical Battery Threshold |
+| ---------- | -------------- | ------ | ----------- | --------------- | ----------------------- | --------------------- | -------------------------- |
+| Max        | Everdrive      | Max    | No          | 782             | 6h50m                   | 55m                   | 5m                         |
+| Max        | Everdrive      | Max    | Yes         | 729             | 7h20m                   | 50m                   | 6m                         |
+| Max        | Everdrive      | Mute   | N/A         | 722             | 7h25m                   | 50m                   | 6m                         |
+| Max        | OEM            | Max    | No          | 710             | 7h35m                   | 50m                   | 6m                         |
+| Max        | OEM            | Max    | Yes         | 672             | 8h                      | 50m                   | 6m                         |
+| Max        | OEM            | Mute   | N/A         | 660             | 8h10m                   | 50m                   | 6m                         |
+| Med        | OEM            | Max    | Yes         | 492             | 10h55m                  | 45m                   | 8m                         |
+| Min        | Everdrive      | Max    | No          | 518             | 10h20m                  | 45m                   | 8m                         |
+| Min        | Everdrive      | Max    | Yes         | 465             | 11h30m                  | 45m                   | 9m                         |
+| Min        | Everdrive      | Mute   | N/A         | 456             | 11h45m                  | 45m                   | 9m                         |
+| Min        | OEM            | Max    | No          | 439             | 12h15m                  | 45m                   | 9m                         |
+| Min        | OEM            | Max    | Yes         | 405             | 13h15m                  | 40m                   | 10m                        |
+| Min        | OEM            | Mute   | N/A         | 400             | 13h25m                  | 40m                   | 10m                        |
 
 ## Funnyplaying IPS MAX (Laminated)
 
