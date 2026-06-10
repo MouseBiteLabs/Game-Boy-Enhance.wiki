@@ -3,6 +3,7 @@
 [[Recommended Equipment]]                                               
 [[Required Parts]]                                                                 
 [[Screen Kit Information]]                                                 
+[[Frequently Asked Questions]]
 
 # Assembly and Testing Guides
 [[AGBM-01 (AA) Build/Test Order]]                              
