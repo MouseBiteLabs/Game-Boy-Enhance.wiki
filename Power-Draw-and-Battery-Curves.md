@@ -6,6 +6,13 @@ If the mWh rating is not directly reported, you can find the battery energy by t
 
 # AGBM-01
 
+Summary Table:
+| Screen Kit     | Max Time | Min Time |
+| -------------- | -------- | -------- |
+| FP IPS Max     | 10h15m   | 6h       |
+| FP ITA         | 15h30m   | 8h       |
+| Hispeedido IPS | 11h      | 5h20m    |
+
 The baseline power consumption for the AGBM-01 (no cartridge, no screen kit, audio muted) is ~170 mW (measured at 2.4V input).
 
 I tested a handful of these configurations myself with brand new eneloop pro batteries (battery curves seen below) and the times roughly line up with the calculated values. I found that many settings yielded battery life a bit longer than calculated, so you can consider these estimations to be somewhat conservative (depending on how old your batteries are and how many cycles they've seen). I did one test with alkaline AA batteries (Energizer) and the battery life was cut by roughly 50%.
@@ -56,6 +63,8 @@ Battery life can range anywhere between ~8 hours and ~15 hours, depending on set
 
 ## Funnyplaying IPS MAX (Laminated)
 
+Battery life can range anywhere between ~6 hours and ~10 hours, depending on settings. I did not include low battery LED estimates because I did not collect battery curves for this kit, which is what I use to estimate the low power LED state and the blinking state.
+
 | Brightness | Cartridge Type | Volume | Headphones? | Power draw (mW) | Calculated Battery Life |
 | ---------- | -------------- | ------ | ----------- | --------------- | ----------------------- |
 | Max        | Everdrive      | Max    | No          | 1047            | 6h                      |
@@ -78,6 +87,13 @@ Here's a handful of the measured battery voltages for various settings for the n
 ![image](https://github.com/user-attachments/assets/f57287d0-a2cc-4ed6-8581-7baeda3bbbe3)
 
 # AGBM-11
+
+Summary Table:
+| Screen Kit     | Max Time | Min Time |
+| -------------- | -------- | -------- |
+| FP IPS Max     | 10h      | 5h       |
+| FP ITA         | 13.5h    | 7h       |
+| Hispeedido IPS | 10h      | 5h       |
 
 The baseline power consumption for the AGBM-11 (no cartridge, no screen kit, audio muted) is ~160 mW (measured at 3.7V input).
 
@@ -121,8 +137,23 @@ The low battery LED turns on when the voltage passes 3.5V. This represents rough
 
 ## Funnyplaying IPS MAX (Laminated)
 
-TBD
+Battery life can range anywhere between ~5 hours and ~9 hours, depending on settings. I did not include low battery LED estimates because I did not collect battery curves for this kit, which is what I use to estimate the low power LED state and the blinking state.
+
+| Brightness | Cartridge Type | Volume | Headphones? | Power draw (mW) | Calculated Battery Life |
+| ---------- | -------------- | ------ | ----------- | --------------- | ----------------------- |
+| Max        | Everdrive      | Max    | No          | 1047            | 5h10m                   |
+| Max        | Everdrive      | Max    | Yes         | 930             | 5h45m                   |
+| Max        | Everdrive      | Mute   | N/A         | 922             | 5h50m                   |
+| Max        | OEM            | Max    | No          | 897             | 6h                      |
+| Max        | OEM            | Max    | Yes         | 852             | 6h15m                   |
+| Max        | OEM            | Mute   | N/A         | 845             | 6h20m                   |
+| Min        | Everdrive      | Max    | No          | 745             | 7h10m                   |
+| Min        | Everdrive      | Max    | Yes         | 683             | 7h50m                   |
+| Min        | Everdrive      | Mute   | N/A         | 675             | 7h55m                   |
+| Min        | OEM            | Max    | No          | 648             | 8h20m                   |
+| Min        | OEM            | Max    | Yes         | 613             | 8h45m                   |
+| Min        | OEM            | Mute   | N/A         | 608             | 8h50m                   |
 
 ## Battery Curves
 
-TBD
+![image](https://github.com/user-attachments/assets/02bec885-075c-43b5-9ece-57627b44aada)
