@@ -1,4 +1,4 @@
-Here's a checklist of all the components and parts you will need to complete an AGBM build. (Note: at the time of writing, only AGBM-01 is completed. The other models listed are placeholder text)
+Here's a checklist of all the components and parts you will need to complete an AGBM build. (Note: at the time of writing, only AGBM-01 is completed. The other models listed are placeholder text for future use.)
 
 # 1. AGBM Circuit Board
 
