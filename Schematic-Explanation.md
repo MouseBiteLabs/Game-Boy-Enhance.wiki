@@ -1,3 +1,5 @@
+This page requires cleanup, but is mostly completed. At the time of writing, this only covers the AGBM-01 design.
+
 # Input Power and Bootloop Prevention
 
 ![image](https://github.com/user-attachments/assets/8b0cc97e-1bd7-4e12-8627-bb62cec1d6a4)
