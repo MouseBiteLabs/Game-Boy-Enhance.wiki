@@ -24,6 +24,8 @@ The *only* parts that are required from an original GBA are the CPU and RAM. You
 
 ![image](https://github.com/user-attachments/assets/04fc961c-2c3f-4a77-b514-93ac890ff363)
 
+*Image from [Game Boy Hardware Database](https://gbhwdb.gekkio.fi/) by gekkio.*
+
 You *may* use parts from an existing GBA board if you want, but new replacements or aftermarket options exist:
 
 - BT1 - Battery terminals
