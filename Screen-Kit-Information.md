@@ -2,7 +2,7 @@ Here's a list of screen kits that have been tested with the AGBM. In general, if
 
 # Funnyplaying
 
-## ITA TFT
+## ITA TFT (Laminated)
 
 <img width="470" height="470" alt="image" src="https://github.com/user-attachments/assets/b61d2f0b-0fce-42cd-9d2d-a55e4207fb76" />
 
@@ -12,7 +12,7 @@ Power draw: ~95 mW to ~415 mW
 
 My notes: There's some light bleed around the edge that can be seen through transparent or translucent shells, so you'll need to cover that if you're using one of those shells. This kit has really low power draw though so you can get really good battery life.
 
-## IPS MAX
+## IPS MAX (Laminated)
 
 <img width="470" height="470" alt="image" src="https://github.com/user-attachments/assets/874efcf4-eae6-41b0-86c2-fc588d2ffb2a" />
 
@@ -24,7 +24,7 @@ My notes: I think this one is my favorite. It's not as power hungry as the Hispe
 
 # Hispeedido
 
-## IPS V5
+## IPS V5 (Laminated)
 
 <img width="470" height="470" alt="image" src="https://github.com/user-attachments/assets/1348f45e-f290-4677-be1d-8aa7d31fd869" />
 
