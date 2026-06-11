@@ -1,4 +1,4 @@
-This is the order I would recommend building the AGBM-01. I also *highly* suggest checking the circuit as you go. This will make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide." If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
+This is the order I would recommend building the AGBM-01. I also *highly* suggest checking the circuit as you go. This will make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide?" If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
 
 Recommended equipment:
 - Multimeter 
@@ -49,10 +49,10 @@ If you have a multimeter, you might want to test this out just to make sure all 
     - SW to GND: 0V
 - Turn switch on, check this voltage:
     - SW to GND: input voltage
-- Momentarily short circuit the terminals on C1 *without* turning the switch off. Check this voltage:
-    - SW to GND: 0V
+- Momentarily short circuit EN to GND *without* turning the switch off. Check this voltage:
+    - EN to GND: 0V
 
-If SW doesn't drop to 0V and stay there when you short C1, make sure you're actually shorting C1 with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then you it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
+If EN doesn't drop to 0V and stay there after you remove the short, make sure you're actually shorting it with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then you it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
 
 # Step 2: Main Converter
 
@@ -115,7 +115,7 @@ Now we will add the power LEDs! If you haven't been checking the voltages with a
 
 Check to make sure the power LED turns on, either green or red. If you have the ability to change the input voltage, try sweeping it from 2V to 3V to see if the color changes. It should go from green to red at 2.3V (when voltage is dropping) and should start blinking once it gets below 2.1V.
 
-As a final test, short C1 to make sure power/LEDs shut off until the power switch is cycled.
+As a final test, short EN to GND to make sure power/LEDs shut off until the power switch is cycled.
 
 # Step 5: Final Power Staging
 
@@ -139,6 +139,8 @@ These parts manage the 5V supply going to the screen, and the gating to the audi
 Apply power, turn on the power switch, and measure these voltages:
 - VDD5 to GND: 5V
 - VAUD to GND: 2.5V
+
+*Note: initial revisions of the board may have the VAUD test point labelled as "BATT"*
 
 # Step 6a: LCD Connector
 
@@ -173,11 +175,11 @@ For this step, I would probably use a hot plate for all the components (dependin
 The biggest step so far - plugging in your screen kit and trying it out. It should boot to the GBA splash screen intro. Here are a few things to check if something goes wrong:
 
 - If your power LED turns off, that means something is tripping the undervoltage lockout. That might be because of a short circuit somewhere on the board. First thing to try would be taking your screen kit out and seeing if it still happens, to rule out any screen kit issues.
-- Make sure to check the soldering on both the CPU *and* the FFC connector (P2). The connector is usually a point of failure for many (including me). Make sure you also clean out any flux in the connector with isopropyl alcohol, it might be causing poor connection on the ribbon cable.
-- Speaking of the ribbon cable, make sure you've put it in the connector the proper way, inserted it in fully, and secured it with the bale.
-- If the screen turns on but there's a failure to boot to the splash screen, or the animation looks weird, or the colors are off, then you may have an issue with the RAM connection. Check pins 44-83 on the CPU (the right side pins and the right half of the top pins on the CPU) and all the RAM pins. Even one pin missing solder here can screw it up. This is one of my personal common points of failure.
-- If the screen turns on, and the GBA splash screen animates as intended, but the *entire* color tint is off (make sure it's not a touch-sensor-induced color palette swap with your screen kit), then check out pins 84-107 on the CPU and the pins on the FFC connector.
 - Make sure you have *all* the parts placed on the board up until this point. One example - if you forgot R36, then the screen will remain black when it's turned on.
+- Make sure you've put the ribbon cable in the connector the proper way (not upside-down), inserted it in fully, and secured it with the bale. Make sure you also clean out any flux in the connector with isopropyl alcohol, it might be causing poor connection on the ribbon cable.
+- Check the soldering on both the CPU *and* the FFC connector. The connector specifically is usually a point of failure for many (including me). 
+- If the screen turns on but there's a failure to boot to the splash screen, or the animation looks weird, or the colors are off, then you may have an issue with the RAM connection. Check pins 44-83 on the CPU (the right side pins and the right half of the top pins on the CPU) and all the RAM pins. Even one pin missing solder here can screw it up.
+- If the screen turns on, and the GBA splash screen animates as intended, but the *entire* color tint is off (make sure it's not a touch-sensor-induced color palette swap with your screen kit), then check out pins 84-107 on the CPU and the pins on the FFC connector.
 - If you're using an ITA kit, you'll need to adjust VR1 to make the screen look correct.
 
 ## Test 6c: Screen Test (GBC Mode)
@@ -235,7 +237,7 @@ You should make sure everything is working up until this point! Once you put the
 
 Time for the moment of truth - a full cartridge test. This is where you might discover some problems with your soldering on the CPU/RAM. Depending on the game, if you're missing a connection somewhere or have a solder bridge, the game may act strangely or lock up. I don't know exactly how every game will react, but here's an example I ran into:
 
-I usually use Pokemon Sapphire or Fire Red to test with. If I have a connection issue with the RAM or the CPU pins connecting to the RAM (the right side pins and the right half of the top row of pins), sometimes I'll get the Game Boy logo at start-up, but *not* the "Nintendo" text on the bottom. Then, the copyright information for the game will flash on screen instead of fading in, and then the game locks-up. Reflowing the RAM and CPU solder joints has always fixed this. It might also be worthwhile to reflow the cartridge connector pins on the CPU as well (the bottom row of pins).
+I usually use Pokemon Sapphire or FireRed to test with. If I have a connection issue with the RAM or the CPU pins connecting to the RAM (the right side pins and the right half of the top row of pins), sometimes I'll get the Game Boy logo at start-up, but *not* the "Nintendo" text on the bottom. Then, the copyright information for the game will flash on screen instead of fading in, and then the game locks-up. Reflowing the RAM and CPU solder joints has always fixed this. It might also be worthwhile to reflow the cartridge connector pins on the CPU as well (the bottom row of pins).
 
 Once you've got a game booting, if you have a flash cart, I recommend the [240p test suite ROM](https://github.com/pinobatch/240p-test-mini/releases) and/or Natalie the Nerd's [GBA test ROM](https://github.com/nataliethenerd/enhancedcontrolcheckerGBA/). To test the buttons, you can remove the kapton tape and use a button membrane to go over each button contact! Or...
 
