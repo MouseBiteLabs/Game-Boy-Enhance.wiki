@@ -13,51 +13,32 @@ Notes:
 
 Before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.)
 
-# Step 1: Lithium-Ion Battery Protection
+# Step 1: Lithium-Ion Battery Management System
 
-The first and most important step for this board is making sure you've set up the lithium-ion battery management circuitry correctly.
+The first and most important step for this board is making sure you've set up the lithium-ion battery management circuitry correctly. Do the back side parts before the front side parts.
 
-![image](https://github.com/user-attachments/assets/9cef802b-de0c-4823-b766-a1df8393c09d)
+![image](https://github.com/user-attachments/assets/367434de-3ff9-45cf-8c48-43a8bee10ccf)
 
-![image](https://github.com/user-attachments/assets/3e6b6df7-fb4f-4e57-b89a-513a1826e728)
-
-**Front side parts:**
-
-- C65
-- D1
-- Q4
-- R59, R60, R69
-- U13
+![image](https://github.com/user-attachments/assets/9917c5c7-8e5e-43a1-a662-2b1ab7512a45)
 
 **Back side parts:**
 
 - J1
-- C66
-
-Solder Q4 and D1 after U13
-
-# Test 1: Battery Checks
-
-Check BAT-POS to GND for voltage
-
-# Step 2: Battery Management System
-
-Do the backside parts first.
-
-![image](https://github.com/user-attachments/assets/1d41735c-66b5-4c6a-8ac2-5013abd508f3)
-
-![image](https://github.com/user-attachments/assets/f08840c1-5e62-431d-af67-26fba53dfa1a)
-
-**Back side parts:**
-- C22
+- C22, C66
 - F2
 - R28, R32, R33
 - U19
 
 **Front side parts:**
-- F1
 
-# Test 2
+- D1
+- F1
+- Q4*
+- R60
+
+*Note: Q4 used to be a FET package, but is no longer needed. But, pins 2 and 5 need to be shorted. So in place of the FET, a resistor array with two 0 ohm resistors fits well. It is only important that pins 2 and 5 of Q4 (the center pins) are shorted. If you want, all six pins on Q4 can be shorted without issue.
+
+# Test 1: Battery Checks
 
 Check VCC to GND for voltage
 
@@ -65,7 +46,7 @@ Check VCC to GND for voltage
 
 ![image](https://github.com/user-attachments/assets/63c36107-f2af-454b-a10d-ba1969f86310)
 
-![image](https://github.com/user-attachments/assets/15a8dbcb-16ae-4040-a4b1-cc102301e296)
+![image](https://github.com/user-attachments/assets/da4bc789-bcfb-4532-9f09-3f74c464d337)
 
 **Back side parts:**
 
@@ -83,7 +64,7 @@ Charge, check VCC
 
 # Step 4: Undervolt lockout, VDD2 Generation
 
-![image](https://github.com/user-attachments/assets/65948ea3-da73-435c-a192-6fc6d0f50afc)
+![image](https://github.com/user-attachments/assets/e17709d5-0cc7-4cfc-9f61-4e1b1d5222c7)
 
 ![image](https://github.com/user-attachments/assets/73116120-ddc6-4778-8648-0af80c603e5c)
 
@@ -110,7 +91,7 @@ Short C1, check EN, VDD2
 
 # Step 5: Main Converter
 
-![image](https://github.com/user-attachments/assets/2a9b0c08-8496-49f2-bd97-11b52edeecbb)
+![image](https://github.com/user-attachments/assets/200d7373-308d-4609-bffb-033d846a4fa1)
 
 ![image](https://github.com/user-attachments/assets/c2016316-e66a-472b-90f4-d19cab4081e3)
 
@@ -154,7 +135,7 @@ Test LEDs if possible (short R4, short R63)
 
 # Step 6b: CPU and RAM
 
-![image](https://github.com/user-attachments/assets/ce0a0e23-b42e-47b7-bcd4-9cc76184f60c)
+![image](https://github.com/user-attachments/assets/84ca4cf2-b5f9-47f2-b246-6a01a1a57e9e)
 
 **Front side parts:**
 
@@ -172,9 +153,9 @@ Test LEDs if possible (short R4, short R63)
 
 # Step 7: Audio Circuitry
 
-![image](https://github.com/user-attachments/assets/ccbd7b7b-26bc-47e6-be59-853e0187954d)
+![image](https://github.com/user-attachments/assets/68cf47cb-58c7-49e7-afd8-3ed42b77fcd6)
 
-![image](https://github.com/user-attachments/assets/da308804-c17c-44ae-8ae9-eb47344adeb9)
+![image](https://github.com/user-attachments/assets/dc3af614-bdaf-42bf-967e-358a7d242ce3)
 
 **Front side parts:**
 
@@ -197,7 +178,7 @@ Test
 
 # Step 8: Cart connector
 
-![image](https://github.com/user-attachments/assets/5593a106-c3cb-4497-831a-370d045d3a7d)
+![image](https://github.com/user-attachments/assets/9cc4f1ca-5667-4854-9dc7-8812855b98f6)
 
 **Front side parts:**
 
@@ -215,8 +196,9 @@ Step 8b: Tactile switches (optional)
 
 # Step 9a: the rest
 
-![image](https://github.com/user-attachments/assets/345903c1-6560-49f6-a6b0-d337970eceda)
-![image](https://github.com/user-attachments/assets/f16b660d-fa97-4ca2-ba69-bbeee45d1cc7)
+![image](https://github.com/user-attachments/assets/6832070b-0633-4974-97b3-83bb2d1fc7a4)
+
+![image](https://github.com/user-attachments/assets/0e491a46-cc41-4fa8-b87a-2f8b9d1c78b9)
 
 **Front side parts:**
 
@@ -236,8 +218,9 @@ Step 8b: Tactile switches (optional)
 
 # Step 9b: Optional the rest
 
-![image](https://github.com/user-attachments/assets/e9ac9815-35c3-4f20-99d1-c438243c1715)
-![image](https://github.com/user-attachments/assets/c93df4b6-56fe-4df0-b254-8745cceb88c0)
+![image](https://github.com/user-attachments/assets/0c16a807-a324-4902-b539-4aeaabda2b84)
+
+![image](https://github.com/user-attachments/assets/00057412-3fad-4e60-b988-06e91e632fc8)
 
 **Front side parts:**
 
