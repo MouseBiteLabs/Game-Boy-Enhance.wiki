@@ -53,7 +53,7 @@ The blinking low power LED circuit is similar, but with the lower threshold volt
 
 The capacitors C10 and C12 are there to dampen the voltage detection, similar to the bootloop circuit. The TPS3840 does have a built-in 100mV hysteresis, so the RC dampening is not as crucial here as it is for the bootloop circuit (also since we're not latching anything here), but the filter on the blinking LED circuit is heavier. The reason for this is as AAs drain, any load changes will have a larger impact on the output voltage (recall that the load applied to a battery will affect its operating voltage). So it is important to make sure the voltage doesn't shift *too* quickly when the batteries are low, otherwise you might get the power LED to flip between solid red and flashing red whenever, say, the audio is temporarily louder than usual. The graph below is one of the first tests I ran with AA batteries to pick the low power thresholds, and you can see that as the battery life gets low, the slope of the curve gets sharper. This is the reason for the heavier filter with C12.
 
-![image](https://github.com/user-attachments/assets/976ca309-2302-46e4-bff0-5776f1365418)
+![image](https://github.com/user-attachments/assets/9fac0f01-2747-45c3-9937-ea12bcc9b1b5)
 
 # Audio
 
