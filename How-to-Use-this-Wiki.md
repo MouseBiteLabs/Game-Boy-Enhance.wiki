@@ -11,6 +11,8 @@ Here's a breakdown of the differences between each board:
 | [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)) | Lithium-ion | LTC3527 |
 | AGBM-CPU-12  | Lithium-ion  | TPS63802       |
 
+*Note: At the time of writing, only the AGBM-01 is completed. AGBM-11 is near completion, the others will be released soon after.*
+
 My personal recommendation? Go with AAs. For the maximum battery size that fits in the GBA shell, the battery life you get out of it compared to AAs is roughly 1 to 2 hours less. You also need to cut the shell to use a Li-ion battery so you can put in a USB-C charging port. And, well, li-ion batteries can puff up and explode!
 
 The differences between the converters are minimal. The LTC chip is more convenient because you only need to solder one of them on (compared to two TPS chips), but the TPS chip is usually in stock more often. So you should check the parts website you're ordering from before picking a board to make sure your part is available.
@@ -23,6 +25,8 @@ The differences between the converters are minimal. The LTC chip is more conveni
 
 **Step 3**: If you plan to add any mods, review the [[Mod Compatibility]] page to make sure you can use it.
 
-**Step 4**: For your given AGBM-xx board, open the corresponding build/test instructions page linked on the side bar. If you're making a build with a lithium-ion battery, check out the [[Shell Cuts (for LiPo)]] and [[LiPo Wire Preparation]] pages as well.
+**Step 4**: This is where the magic happens - for your given AGBM-xx board, open the corresponding build/test instructions page linked on the side bar, and follow the guide.
+
+If you're making a build with a lithium-ion battery, check out the [[Shell Cuts (for LiPo)]] and [[LiPo Wire Preparation]] pages as well.
 
 **Step 5**: After you've assembled the circuit board, read the [[Feature Configurations]] page for configuring your board, and finish assembling the entire system.
