@@ -129,9 +129,10 @@ The display connections are fairly straightforward - just connect the same name 
 
 ## Potentiometer Setting (VR1)
 
-Did you know GBAs have a little dial potentiometer accessible from the back of the system with a screwdriver? It's true! What does this do, you ask? Well... to put it simply, it makes the screen look good (or bad). IPS kits don't use this pot (from what I can find anyway) so if you're using an IPS screen, you probably don't need to fiddle with this. But if you're using one of those ITA kits, you *will* need to include the pot. Otherwise your screen will look, well, bad. You can try adjusting it while testing outside a shell, or you can wait until you've assembled the GBA to mess with it from the back of the shell, like so:
+Did you know GBAs have a little dial potentiometer accessible from the back of the system with a screwdriver? It's true! What does this do, you ask? Well... to put it simply, it makes the screen look good (or bad). IPS kits don't use this pot (from what I can find anyway) so if you're using an IPS screen, you probably don't need to fiddle with this. But if you're using one of those ITA kits, you *will* need to include the pot. Otherwise your screen will look, well, bad. You can try adjusting it while testing outside a shell, or you can wait until you've assembled the GBA to mess with it from the back of the shell. The hole is under the sticker, so that might influence when you adjust it ;)
 
-[picture of hole]
+![image](https://github.com/user-attachments/assets/faee161b-9841-4d42-8071-9ed4903d4f82)
+*Image from IGN.*
 
 ## Sleep Mode
 
