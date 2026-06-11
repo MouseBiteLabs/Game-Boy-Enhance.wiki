@@ -4,8 +4,18 @@ However, I do know some people that could maybe help you out:
 
 ## CodyWick
 
+Location: USA
+
 Find him on [my discord](https://discord.gg/Y5aDvCcpbX).
 
 ## Jack Makes
 
+Location: USA
+
 KoFi: https://ko-fi.com/jackvmakes
+
+## ModdingMaurius
+
+Location: EU
+
+https://moddingmarius.com/
