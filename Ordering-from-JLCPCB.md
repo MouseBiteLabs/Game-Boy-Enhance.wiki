@@ -1,4 +1,4 @@
-When you order from JLCPCB, upload the Gerber files located in the repository folder of the board you want to make. The following should auto-populate after it's done uploading:
+When you order from JLCPCB, upload the Gerber files located in the repository folder of the board you want to make. The following should auto-populate after it's done uploading (the listed dimensions for any of the lithium-ion boards may be *slightly* different than this screenshot):
 
 ![image](https://github.com/user-attachments/assets/e28dfe2e-f6b2-4eb9-a0c5-f915844f5147)
 
