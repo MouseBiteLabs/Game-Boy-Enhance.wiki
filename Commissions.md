@@ -2,7 +2,7 @@ I personally **DO NOT** sell any assembled boards. Please do not ask me to do th
 
 ## CodyWick
 
-Find him on my discord.
+Find him on [my discord](https://discord.gg/Y5aDvCcpbX).
 
 ## Jack Makes
 
