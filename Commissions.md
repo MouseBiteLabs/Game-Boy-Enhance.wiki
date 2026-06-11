@@ -12,6 +12,8 @@ Find him on [my discord](https://discord.gg/Y5aDvCcpbX).
 
 Location: USA
 
+Instagram: https://www.instagram.com/jackv_makes
+
 KoFi: https://ko-fi.com/jackvmakes
 
 ## Modding Maurius
