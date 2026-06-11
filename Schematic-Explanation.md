@@ -67,15 +67,13 @@ Moving on.
 
 ## Single Point Ground
 
-The other thing of note here in this small screenshot is the net tie. I utilized what's known as a "single point ground" on this board. Very generally, I have two separate ground references on this board - one for the audio, and one for everything else. They are completely separated, except for at the single point - the net tie you see in the schematic. In this screenshot you can see how the audio ground is laid out as a separate region of the board, tied to the main ground closer to the battery terminal:
+The other thing of note here in this small screenshot is the net tie. I utilized what's known as a "single point ground" on this board. Very generally, I have two separate ground references on this board - one for the audio, and one for everything else. They are completely separated, except for at the single point - the net tie you see in the schematic. In this screenshot you can see how the audio ground is laid out as a separate region of the board. (Not highlighted is the direct path from the audio ground on the left side to the negative battery terminal, routed away from the rest of the ground path)
 
-[screenshot]
+![image](https://github.com/user-attachments/assets/a9833ab6-881f-4128-9fd0-ce96593287df)
 
 This grounding scheme has the major benefit of keeping any of the power converter noise and noise incurred by things like the screen kit on a separate ground path from the audio. This way the audio supply voltage can be as "clean" as possible and not be subject to interference from the other parts of the Game Boy. 
 
 This is only *one* part of the overall audio quality improvements, though. Even if your audio supply voltage is solid as a rock, if the audio signal you're receiving isn't, then you'll still hear that noise. And the GBA CPU is powered from the supplies referenced to the more noisy ground path. At first, I didn't think this would be as impactful because the audio coming from the CPU is a PWM signal - it's digital audio that you convert to analog. However, if your digital signal is powered from a noisy power source, that noise is superimposed on top of that digital signal. 
-
-[image of square wave oscillating slowly]
 
 In purely digital systems, that's not usually a problem. But in our case, to get an analog audio output from the digital signal, we have to apply a low pass filter to convert it to intelligible sound. And that low pass filter is going to also pass any audible-range noise that might be superimposed on the signal. When I first did this, even with the single point grounding scheme, I could still hear an approximately 60 Hz hum in the background. It wasn't as loud as a regular modded GBA, but it was noticeable enough that I wanted to tackle it. The 60 Hz hum, I suspect, comes from the CPU as it is still audible without a screen plugged in (some have pointed out to me that is approximately the refresh rate of the screen, so perhaps the CPU is pulling more power for a short period of time, periodically, that's causing a 60 Hz ripple to be induced on the supply).
 
@@ -132,6 +130,7 @@ The display connections are fairly straightforward - just connect the same name 
 Did you know GBAs have a little dial potentiometer accessible from the back of the system with a screwdriver? It's true! What does this do, you ask? Well... to put it simply, it makes the screen look good (or bad). IPS kits don't use this pot (from what I can find anyway) so if you're using an IPS screen, you probably don't need to fiddle with this. But if you're using one of those ITA kits, you *will* need to include the pot. Otherwise your screen will look, well, bad. You can try adjusting it while testing outside a shell, or you can wait until you've assembled the GBA to mess with it from the back of the shell. The hole is under the sticker, so that might influence when you adjust it ;)
 
 ![image](https://github.com/user-attachments/assets/faee161b-9841-4d42-8071-9ed4903d4f82)
+
 *Image from IGN.*
 
 ## Sleep Mode
