@@ -14,7 +14,7 @@ Location: USA
 
 KoFi: https://ko-fi.com/jackvmakes
 
-## ModdingMaurius
+## Modding Maurius
 
 Location: EU
 
