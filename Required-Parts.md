@@ -36,6 +36,8 @@ You *may* use parts from an existing GBA board if you want, but new replacements
 - VR1 - Contrast potentiometer
 - X1 - Crystal oscillator
 
+You **cannot** use the original power switch or volume wheel from a GBA on this board. There are modern replacements in the BOM.
+
 # 4. External Build Parts
 
 The following is the high-level BOM - basically, the "Game Boy" part. I won't get too detailed here - options are endless. As long as you select components that are compatible with original GBA circuit boards (should be most of them!) then the AGBM will be compatible. I suggest checking out the [Game Boy wiki for general information about modding](https://gbwiki.org/) - being familiar with the Game Boy modding scene will help you out in this project.
