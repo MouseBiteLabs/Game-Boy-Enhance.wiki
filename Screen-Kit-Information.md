@@ -20,7 +20,7 @@ My notes: There's some light bleed around the edge that can be seen through tran
 
 Power draw: ~380 mW to ~620 mW
 
-My notes: I think this one is my favorite. It's not as power hungry as the Hispeedido one, but still has a really vibrant screen. It also uses the higher quality FP shells. You can also customize the logo!
+My notes: I think this one is my favorite. It's not as power hungry as the Hispeedido one, but still has a really vibrant screen. It also uses the higher quality FP shells. You can also customize the logo! You can download the [Game Boy Enhance logo](https://github.com/MouseBiteLabs/Game-Boy-Enhance/blob/main/agbmlogo960x80.bmp) here if you wanna use it.
 
 # Hispeedido
 
