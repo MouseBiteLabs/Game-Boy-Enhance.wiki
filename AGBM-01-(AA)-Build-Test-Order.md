@@ -292,9 +292,9 @@ Here are the parts for the button combination circuitry that you might not want 
 - U15
 - Z70, Z71
 
-### JP1 - Soft Reset
+### RST - Soft Reset
 
-If you install the hotkey components, you need to bridge JP1 with solder to enable the soft reset functionality, which is activated by pressing L + R + Start + Up.
+If you install the hotkey components and want to be able to soft reset your system, you need to bridge JP1 (labeled as "RST", on the top right back side of the board) with solder to enable the functionality, which is activated by pressing L+R+Start+Up.
 
 ### The Z Components
 
