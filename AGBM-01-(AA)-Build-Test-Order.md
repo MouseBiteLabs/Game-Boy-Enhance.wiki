@@ -292,6 +292,10 @@ Here are the parts for the button combination circuitry that you might not want 
 - U15
 - Z70, Z71
 
+### JP1 - Soft Reset
+
+If you install the hotkey components, you need to bridge JP1 with solder to enable the soft reset functionality, which is activated by pressing L + R + Start + Up.
+
 ### The Z Components
 
 If you want L+R+Start+A and L+R+Start+B to replace touch inputs on screen kits, populate the Z components with the designated capacitors. If you want them to act as a regular button input, use the resistors/jumpers specified. See the <a href="https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/Feature-Configurations">Feature Configurations</a> page for more info.
