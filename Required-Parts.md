@@ -51,7 +51,7 @@ The following is the high-level BOM - basically, the "Game Boy" part. I won't ge
 - **Battery Tabs**: Only necessary if you're making an AA version of the AGBM.
 - **Stickers**: Completely optional, but it ties a build together. [Matthewmods on Etsy](https://www.etsy.com/shop/Matthewmods) has designed some nice AGBM-specific stickers for me, so that design should be available for purchase if you message him.
 
-![image](https://github.com/user-attachments/assets/38d7483b-f649-471f-8490-c8394d98b242)
+![image](https://github.com/user-attachments/assets/9e44baeb-2339-4c2c-9d14-7dabf309ad78)
 
 Buying from RGRS? Consider helping out some cool people with these referral links:
 
