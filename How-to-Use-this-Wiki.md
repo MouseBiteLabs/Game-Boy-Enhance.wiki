@@ -27,6 +27,9 @@ The differences between the converters are minimal. The LTC chip is more conveni
 
 **Step 4**: This is where the magic happens - for your given AGBM-xx board, open the corresponding build/test instructions page linked on the side bar, and follow the guide.
 
+- [AGBM-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-01-%28AA%29-Build-Test-Order)
+- [AGBM-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-11-%28LiPo%29-Build-Test-Order)
+
 If you're making a build with a lithium-ion battery, check out the [[Shell Cuts (for LiPo)]] and [[LiPo Wire Preparation]] pages as well.
 
 **Step 5**: After you've assembled the circuit board, read the [[Feature Configurations]] page for configuring your board, and finish assembling the entire system.
