@@ -4,12 +4,12 @@ Before you start, you need to have picked the board you want to make! That means
 
 Here's a breakdown of the differences between each board:
 
-| Board Number | Battery Type | Main Converter |
-| ------------ | ------------ | -------------- |
-| [AGBM-CPU-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)) | AA | LTC3527 | 
-| AGBM-CPU-02  | AA           | TPS63802       |
-| [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)) | Lithium-ion | LTC3527 |
-| AGBM-CPU-12  | Lithium-ion  | TPS63802       |
+| Board Number | Battery Type | Main Converter | Idle Consumption | Approx. Battery Energy |
+| ------------ | ------------ | -------------- | ---------------- | ---------------------- |
+| [AGBM-CPU-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)) | AA | LTC3527 | 170 mW | 6.24 Wh |
+| AGBM-CPU-02  | AA           | TPS63802       | ? | 6.24 Wh |
+| [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)) | Lithium-ion | LTC3527 | 160 mW | 5.37 Wh |
+| AGBM-CPU-12  | Lithium-ion  | TPS63802       | ? | 5.37 Wh |
 
 *Note: At the time of writing, only the AGBM-01 is completed. AGBM-11 is near completion, the others will be released soon after.*
 
