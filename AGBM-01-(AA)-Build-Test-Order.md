@@ -52,7 +52,7 @@ If you have a multimeter, you might want to test this out just to make sure all 
 - Momentarily short circuit EN to GND *without* turning the switch off. Check this voltage:
     - EN to GND: 0V
 
-If EN doesn't drop to 0V and stay there after you remove the short, make sure you're actually shorting it with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then you it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
+If EN doesn't drop to 0V and stay there after you remove the short, make sure you're actually shorting it with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
 
 # Step 2: Main Converter
 
@@ -76,7 +76,7 @@ Turn the switch on and make sure VOUT3 to GND measures 3.3V. If it doesn't, then
 
 # Step 3: VDD2 Generation
 
-This step will make the 2.5V supply and allow the 3.3V to connect to the CPU. The 5V supply will also be generated.
+This step will generate the 2.5V supply and allow the 3.3V to connect to the CPU. The 5V supply will also be generated.
 
 ![image](https://github.com/user-attachments/assets/06c9cd8d-1496-4c75-884f-c9cebe9b5d7e)
 
@@ -122,6 +122,7 @@ As a final test, short EN to GND to make sure power/LEDs shut off until the powe
 These parts manage the 5V supply going to the screen, and the gating to the audio supply voltage.
 
 ![image](https://github.com/user-attachments/assets/d61ff5cc-b0c3-465c-9cbb-696e9538e49c)
+
 ![image](https://github.com/user-attachments/assets/63a930c1-09a0-451d-b566-6ea070634cc4)
 
 **Top side parts:**
@@ -140,7 +141,7 @@ Apply power, turn on the power switch, and measure these voltages:
 - VDD5 to GND: 5V
 - VAUD to GND: 2.5V
 
-*Note: initial revisions of the board may have the VAUD test point labelled as "BATT"*
+*Note: initial revisions of the board (May of '26) have the VAUD test point labelled as "BATT"*
 
 # Step 6a: LCD Connector
 
@@ -216,7 +217,7 @@ I probably would populate the back side parts with a hotplate first, then hand s
 
 ## Test 7: Speaker and Headphone Check
 
-Connect power, turn the switch on, and listen for the start-up noise! That's all there is to it. Test the speaker, then also probably should plug in headphones to make sure both the left and right audio channels are working.
+Connect power, turn the switch on, and listen for the start-up noise! That's all there is to it. Test the speaker, then also you probably should plug in headphones to make sure both the left and right audio channels are working.
 
 # Step 8a: Cartridge connector components
 
