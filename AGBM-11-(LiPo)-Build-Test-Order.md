@@ -1,6 +1,6 @@
 # Under Construction
 
-This is the order I would recommend building the AGBM-11. Because Lithium-ion batteries are generally dangerous, **verifying you have built the board correctly is mandatory for safety purposes**. This will also make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide." If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
+This is the order I would recommend building the AGBM-11. Because Lithium-ion batteries are generally dangerous, **verifying you have built the board correctly is mandatory for safety purposes**. This will also make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide?" If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
 
 Required equipment:
 - Multimeter 
@@ -38,13 +38,15 @@ The first and most important step for this board is making sure you've set up th
 - Q4*
 - R60
 
-*Note: Q4 used to be a FET package, but is no longer needed. But, pins 2 and 5 need to be shorted. So in place of the FET, a resistor array with two 0 ohm resistors fits well. It is only important that pins 2 and 5 of Q4 (the center pins) are shorted. If you want, all six pins on Q4 can be shorted without issue.
+*Note: On board revisions from May 2026 (if your board does not have Q4, you can ignore this note): Q4 used to be a FET package, but is no longer needed. But, on boards that have Q4, pins 2 and 5 need to be shorted. So in place of the FET, a resistor array with two 0 ohm resistors fits well. It is only important that pins 2 and 5 of Q4 (the center pins) are shorted. If you want, all six pins on Q4 can be shorted without issue.
 
 # Test 1: Battery Checks
 
-Check VCC to GND for voltage
+Plug in your lithium-ion battery (did you follow the [[LiPo Wire Preparation]] guide?). Use a multimeter to check the VCC test point to GND for battery voltage (between 3V and 4.2V).
 
-# Step 3: Charge Circuit
+# Step 2: Charge Circuit
+
+Now to add charging capability to your board. Remember to unplug your battery before you start this step.
 
 ![image](https://github.com/user-attachments/assets/63c36107-f2af-454b-a10d-ba1969f86310)
 
@@ -60,11 +62,13 @@ Check VCC to GND for voltage
 
 - DL3
 
-# Test 3:
+# Test 2: Charging the Battery
 
-Charge, check VCC
+Plug your battery in, and then plug in a USB-C connector. You should see the charging LED turn on. Once again, measure VCC to GND with a meter and make sure it reads 5V.
 
-# Step 4: Undervolt lockout, VDD2 Generation
+# Step 3: Undervolt Lockout, VDD2 Generation
+
+This step adds a big chunk of the power stage - the 2.5V supply as well as the bootloop protection circuit. And as always, remember to unplug the battery.
 
 ![image](https://github.com/user-attachments/assets/e17709d5-0cc7-4cfc-9f61-4e1b1d5222c7)
 
@@ -83,21 +87,30 @@ Charge, check VCC
 - SW1
 - U8
 
-# Test 4: 2.5V Output
+# Test 3: Checking Undervolt Lockout, 2.5V Supply
 
-Plug in USB
+Plug in the USB port. You don't need the battery for testing anymore! Now perform the following steps:
 
-Turn on switch, check EN, VDD2
+- Turn switch on, check this voltage:
+   - SW to GND: 5V
+   - VDD2: 2.5V
+- Momentarily short circuit EN to GND without turning the switch off. Check this voltage:
+   - EN to GND: 0V
+   - VDD2: 0V
 
-Short C1, check EN, VDD2
+If EN doesn't drop to 0V and stay there after you remove the short, make sure you're actually shorting it with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
 
-# Step 5: Main Converter
+# Step 4: Main Converter, Power LEDs
+
+This will generate the 3.3V and 5V supplies. They turn on after the 2.5V supply is settled. I would solder the backside parts first, then the front parts.
+
+For soldering the main converter chip, U5, I usually use a hot plate, but hot air can also be used. *Do not attempt to hand solder this part - it will not work. This is not a challenge. You cannot do it and safely attach it to the board.*
+
+**NOTE:** Reminder to tape off the button contacts with kapton tape if using a hot plate.
 
 ![image](https://github.com/user-attachments/assets/200d7373-308d-4609-bffb-033d846a4fa1)
 
 ![image](https://github.com/user-attachments/assets/c2016316-e66a-472b-90f4-d19cab4081e3)
-
-This is another QFN part that's somewhat tricky to solder. For soldering this chip, I usually use a hot plate, but hot air can also be used. *Do not attempt to hand solder this part - it will not work. This is not a challenge. You cannot do it and safely attach it to the board.*
 
 **Front side parts**:
 - C23, C30, C59
@@ -108,24 +121,26 @@ This is another QFN part that's somewhat tricky to solder. For soldering this ch
 
 **Back side parts:**
 
-- C10, C12, C21,C37, C40, C41, C42, C44, C61, C68, C72
+- C10, C12, C21, C37, C40, C41, C42, C44, C61, C68, C72
 - D2
 - L1, L2
 - Q5
 - R7, R10, R13, R21, R22, R23, R25, R55, R58, R63, R64, R65, R66
 - U5, U11, U14, U17
 
-# Test 5: 3.3V and 5V Output
+# Test 4: Power Rails
 
-Check VDD5
+Connect the USB port, turn the power switch on, and check the following voltages:
 
-Check VDD3
+- VDD3 to GND: 3.3V
+- VOUT5 to GND: 5V
+- VAUD to GND: 2.5V
 
-Check VAUD
+Check to make sure the green power LED turns on. If you have the ability to change the input voltage, try sweeping it from 3V to 4V to see if the color changes. It should go from green to red at 3.5V (when voltage is dropping) and should start blinking once it gets below 3.2V.
 
-Test LEDs if possible (short R4, short R63)
+As a final test, short EN to GND to make sure power/LEDs shut off until the power switch is cycled.
 
-# Step 6: FFC Connector
+# Step 5: FFC Connector
 
 ![image](https://github.com/user-attachments/assets/ce818244-4661-48b6-ae2b-8179e333ec0a)
 
@@ -135,7 +150,7 @@ Test LEDs if possible (short R4, short R63)
 - R67
 - VR1
 
-# Step 6b: CPU and RAM
+# Step 5b: CPU and RAM
 
 ![image](https://github.com/user-attachments/assets/84ca4cf2-b5f9-47f2-b246-6a01a1a57e9e)
 
@@ -147,13 +162,13 @@ Test LEDs if possible (short R4, short R63)
 - U1, U2
 - X1
 
-# Test 6b: Screen test (GBC)
+# Test 5b: Screen test (GBC)
 
-# Step 6c: GBA mode
+# Step 5c: GBA mode
 
-# Test 6c: Screen test (GBA)
+# Test 5c: Screen test (GBA)
 
-# Step 7: Audio Circuitry
+# Step 6: Audio Circuitry
 
 ![image](https://github.com/user-attachments/assets/68cf47cb-58c7-49e7-afd8-3ed42b77fcd6)
 
@@ -174,11 +189,11 @@ Test LEDs if possible (short R4, short R63)
 - U6, U7, U9
 - VR2
 
-# Test 7: Audio Test
+# Test 6: Audio Test
 
 Test
 
-# Step 8: Cart connector
+# Step 7: Cart connector
 
 ![image](https://github.com/user-attachments/assets/9cc4f1ca-5667-4854-9dc7-8812855b98f6)
 
@@ -188,7 +203,7 @@ Test
 - P1
 - R2, R6, R38, R39, R40
 
-# Test 8:
+# Test 7:
 
 Test
 
@@ -196,7 +211,7 @@ Step 8b: Tactile switches (optional)
 
 - SW4 (x2), SW5 (x2), SW6 (x4)
 
-# Step 9a: the rest
+# Step 8a: the rest
 
 ![image](https://github.com/user-attachments/assets/6832070b-0633-4974-97b3-83bb2d1fc7a4)
 
@@ -218,7 +233,7 @@ Step 8b: Tactile switches (optional)
 - RA1
 - U12
 
-# Step 9b: Optional the rest
+# Step 8b: Optional the rest
 
 ![image](https://github.com/user-attachments/assets/0c16a807-a324-4902-b539-4aeaabda2b84)
 
