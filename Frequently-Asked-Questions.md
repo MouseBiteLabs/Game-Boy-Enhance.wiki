@@ -21,3 +21,9 @@ You might have noticed the dot code on the AGBM boards - this was taken directly
 ![image](https://github.com/user-attachments/assets/3ce53198-6fa5-4591-b50a-4588fa39e0b3)
 
 The number in the middle indicates the year. There are 12 columns - each correspond to the month of the year. The 3 rows indicate a third of the month. So, in this example, the dot in the middle of the fifth column indicates this is the revision from the second third of May in 2026.
+
+# What does AGBM stand for?
+
+The GBA's code name was AGB = Advance Game Boy.
+
+AGBM can be interpreted either as Advance Game Boy Modded, or Advance Game Bucket Mouse. :)
