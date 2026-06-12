@@ -4,6 +4,17 @@ Time = Battery Energy (mWh) / Power Consumption (mW)
 
 If the mWh rating is not directly reported, you can find the battery energy by taking the nominal voltage and multiplying it by the mAh rating.
 
+# Baseline Power Measurements
+
+For reference, here is the power consumption of various GBA boards with no game, no screen kit installed, and the audio muted. These measurements were made using a benchtop supply providing 2.4V (nominal output of 2x NiMH AA batteries) or 3.7V (nominal output of a lithium-ion battery) depending on the board. A Fluke 117 was used to measure the current. Power is then calculated by multiplying the voltage and current.
+
+| Board            | Idle Consumption |
+| --------------   | ---------------- | 
+| Stock GBA        |  134 mW          |
+| AGBM-11          |  160 mW          |
+| AGBM-01          |  170 mW          |
+| Funnyplaying GBA |  288 mW          | 
+
 # AGBM-01
 
 Summary Table:
