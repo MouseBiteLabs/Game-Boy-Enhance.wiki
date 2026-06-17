@@ -11,9 +11,10 @@ For reference, here is the power consumption of various GBA boards with no game,
 | Board            | Idle Consumption |
 | --------------   | ---------------- | 
 | Stock GBA        |  134 mW          |
+| AGBM-02          |  149 mW          |
 | AGBM-11          |  160 mW          |
 | AGBM-01          |  170 mW          |
-| Funnyplaying GBA* |  288 mW          | 
+| Funnyplaying GBA*|  288 mW          | 
 
 *Note: The FP GBA had the LEDs turned off.
 
