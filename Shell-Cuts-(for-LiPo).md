@@ -42,12 +42,18 @@ Cutting this hole into the shell is tricky and requires a lot of guess-and-check
 It's a lot of slow, procedural cutting. Be careful, as you don't want scratches in the plastic! The right side of the port requires a decent bit of plastic to be removed so don't be surprised if it takes a long time. It usually takes me at least an hour to get a good-looking hole cut (so I don't do it a lot).
 
 ![image](https://github.com/user-attachments/assets/fd1099e0-11e1-49ae-8460-06cc54e85799)
+![image](https://github.com/user-attachments/assets/37b4cdc6-a00c-4698-b4fa-8b78d1978b5d)
+
 
 You also want to make sure the USB-C port is sitting in the shell gently, and not flexing the rest of the circuit board when it will be screwed in. The bottom of the hole should be lined up approximately with the bottom of the curved section of the shell. The plastic on the top of the hole will stick out farther from the GBA than the plastic on the bottom. In this picture, the view is straight down from above, and the red shaded area shows the cut plastic.
 
 ![image](https://github.com/user-attachments/assets/547bc387-fffe-4e21-a5cf-5d0fe8d57757)
 
 ![image](https://github.com/user-attachments/assets/a6367e81-c3d0-4192-ad4c-a9c37521ffd6)
+
+And yet one more view of the hole:
+
+![image](https://github.com/user-attachments/assets/81ea69e6-1b56-45df-ac66-32200584a94a)
 
 # Battery Bay
 
