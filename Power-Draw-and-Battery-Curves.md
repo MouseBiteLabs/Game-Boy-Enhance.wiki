@@ -4,7 +4,7 @@ Time = Battery Energy (mWh) / Power Consumption (mW)
 
 If the mWh rating is not directly reported, you can find the battery energy by taking the nominal voltage and multiplying it by the mAh rating.
 
-# Baseline Power Measurements
+# Comparison Between Models
 
 For reference, here is the power consumption of various GBA boards with no game, no screen kit installed, and the audio muted. These measurements were made using a benchtop supply providing 2.4V (nominal output of 2x NiMH AA batteries) or 3.7V (nominal output of a lithium-ion battery) depending on the board. A Fluke 117 was used to measure the current. Power is then calculated by multiplying the voltage and current.
 
@@ -17,6 +17,12 @@ For reference, here is the power consumption of various GBA boards with no game,
 | Funnyplaying GBA*|  288 mW          | 
 
 *Note: The FP GBA had the LEDs turned off.
+
+This does not give the entire picture, though. I used the same set up (using 3.7V nominal for the lithium-ion models), but also installed the Funnyplaying GBA IPS Max kit, and measured steady state power draw (no game inserted, no audio) across every brightness level. While the stock GBA pulls the lowest amount of power at baseline without any screen installed, the AGBM is *more efficient* with loads past ~500mW. The Funnyplaying GBA replacement board is less efficient than the original, but that's likely because there's a microcontroller on-board to handle the LEDs. (Again - these tests were run with the LEDs off)
+
+![image](https://github.com/user-attachments/assets/8006e3e6-b2fe-4775-a95b-ee8d2fe69512)
+
+AGBM-01 is excluded because I didn't have a board handy for testing, but it uses the same converters as the AGBM-11 so power draws should be similar. The graph will be updated with AGBM-02 and -12 data once those boards are completed, because they use a different converter.
 
 # AGBM-01
 
