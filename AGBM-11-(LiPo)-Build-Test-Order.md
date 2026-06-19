@@ -11,7 +11,13 @@ Notes:
 - For each step, if you encounter problems, the very first troubleshooting things you should do is **check your soldering** and **check component orientations** (if it has an orientation). Also, make sure you actually put all of the marked parts on the board.
 - If you have success on one step, but after the next step you encounter issues, then you can be fairly confident it was one of the new parts you put on (or failed to put on properly) that's the culprit.
 
-# Step 0: Protect the Button Contacts
+# Step 0: Perform your Shell Cuts
+
+The very first thing you need to do is cut the holes in your shell. Why? Because it's much easier to do this with a depopulated board. [Follow the guide on the wiki and then come back here.](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/Shell-Cuts-(for-LiPo))
+
+When you return, you should have a blank circuit board with the USB-C port connected.
+
+# Step 1: Protect the Button Contacts
 
 Before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.)
 
@@ -54,7 +60,6 @@ Now to add charging capability to your board. Remember to unplug your battery be
 
 **Back side parts:**
 
-- P5
 - PTC1
 - R27, R61, R62
 
