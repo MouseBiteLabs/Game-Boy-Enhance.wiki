@@ -18,7 +18,7 @@ For reference, here is the power consumption of various GBA boards with no game,
 
 *Note: The FP GBA had the LEDs turned off.
 
-This does not give the entire picture, though. I used the same set up (using 3.7V nominal for the lithium-ion models), but also installed the Funnyplaying GBA IPS Max kit, and measured steady state power draw (no game inserted, no audio) across every brightness level. While the stock GBA pulls the lowest amount of power at baseline without any screen installed, the AGBM is *more efficient* with loads past ~500mW. The Funnyplaying GBA replacement board is less efficient than the original, but that's likely because there's a microcontroller on-board to handle the LEDs. (Again - these tests were run with the LEDs off)
+This does not give the entire picture, though. I used the same set up, but also installed the Funnyplaying GBA IPS Max kit, and measured steady state power draw (no game inserted, no audio) across every brightness level. While the stock GBA pulls the lowest amount of power at baseline without any screen installed, the AGBM is *more efficient* with loads past ~500mW. The Funnyplaying GBA replacement board is less efficient than the original, but that's likely because there's a microcontroller on-board to handle the LEDs. (Again - these tests were run with the LEDs off)
 
 ![image](https://github.com/user-attachments/assets/8006e3e6-b2fe-4775-a95b-ee8d2fe69512)
 
