@@ -48,7 +48,7 @@ You also want to make sure the USB-C port is sitting in the shell gently, and no
 
 ![image](https://github.com/user-attachments/assets/a6367e81-c3d0-4192-ad4c-a9c37521ffd6)
 
-And yet one more view of the hole:
+And yet one more view of the hole - notice how much cut plastic there is exposed on the left side compared to the right side:
 
 ![image](https://github.com/user-attachments/assets/81ea69e6-1b56-45df-ac66-32200584a94a)
 
