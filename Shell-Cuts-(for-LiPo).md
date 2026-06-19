@@ -12,6 +12,7 @@ TIP: You can tell if you've shaved off enough of the PCB by placing it in the sh
 
 - Hand drill set
 - File set
+- A junk GBA shell to practice on
 - Optional: Displex and microfiber cloth for polishing clear/translucent shells
 
 # Cuts for Board Fit
