@@ -4,10 +4,6 @@ Also be warned that cutting into the shell may leave marks or whitened parts of 
 
 (Remember: using an AA build does not require *any* shell cuts, gets you longer battery life with NiMH rechargeables, and won't be in danger of exploding!)
 
-TIP: You can tell if you've shaved off enough of the PCB by placing it in the shell and seeing if it fits nicely, and that all the circled mounting holes line up nicely. If not, then you've got some interference somewhere.
-
-[picture of mounting holes]
-
 # Recommended Equipment
 
 - Hand drill set
