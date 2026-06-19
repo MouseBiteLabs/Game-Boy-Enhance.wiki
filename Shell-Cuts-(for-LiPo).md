@@ -56,6 +56,10 @@ And yet one more view of the hole - notice how much cut plastic there is exposed
 
 There's a divider in the battery bay in some shells (OEM ones in particular) that are used to keep the AAs in place. Many aftermarket shells don't have this ridge. If you have it, you'll need to cut it out.
 
+![image](https://github.com/user-attachments/assets/8f25a120-316a-4f0a-b1f8-20226b2f1af1)
+
+Also, you'll need to take the connecting spring contacts out. Don't pull them out by force, you will risk bending or breaking the shell. Push on the metal piece with a small screwdriver from *inside* the shell. It's held in with some metal tabs, so just push those in and it should slide out a lot easier.
+
 # Polishing Shells
 
 Special thanks to users Riggles and White from the r/Gameboy discord server for this helpful information! This applies to shells that are "mirror clear" - completely translucent or transparent. If you want to clean up any errant scratches on the shell, or clean up around the hole, you can put some Displex on the shell and rub it in with a microfiber cloth.
