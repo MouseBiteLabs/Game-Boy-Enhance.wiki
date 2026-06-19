@@ -64,4 +64,7 @@ Also, you'll need to take the connecting spring contacts out. Don't pull them ou
 
 Special thanks to users Riggles and White from the r/Gameboy discord server for this helpful information! This applies to shells that are "mirror clear" - completely translucent or transparent. If you want to clean up any errant scratches on the shell, or clean up around the hole, you can put some Displex on the shell and rub it in with a microfiber cloth.
 
-Also, if you're very dedicated, you can make frosted clear shells into fully clear ones using displex and a cloth, but it will take a *long* time and a lot of effort. I have used a rotary tool with a cloth polishing head on a low speed, but BE CAREFUL, because if the tool heats up the plastic too much during polishing, you will get microcracking or even shell deformities that cannot be fixed.
+Also, if you're very dedicated, you can make frosted clear shells into fully clear ones using displex and a cloth, but it will take a *long* time and a lot of effort. I have used a rotary tool with a cloth polishing head on a low speed, but BE CAREFUL, because if the tool heats up the plastic too much during polishing, you will get microcracking or even shell deformities that cannot be fixed. Here's an example of what that looks like:
+
+![image](https://github.com/user-attachments/assets/8a572dc5-188a-4e13-9c17-8e0e4f84863e)
+
