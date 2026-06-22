@@ -52,6 +52,10 @@ And yet one more view of the hole - notice how much cut plastic there is exposed
 
 ![image](https://github.com/user-attachments/assets/81ea69e6-1b56-45df-ac66-32200584a94a)
 
+## Fitting the Circuit Board in the Shell
+
+I'm not sure where else to put this, but you should note that fitting the board into the shell is a bit tricky. When you're assembling the unit, you have to screw the PCB into the front half of the shell, and then fit the back shell with the USB-C hole in it. But bcause the hole for the USB-C is recessed into the shell, there is a ridge on the shell that will interfere with the USB-C port when coming in completely vertically. You will have to angle the board into the shell to make sure the port slides into the hole. This might require stressing and/or slightly bending the board by the USB-C port during assembly, which isn't great, but hopefully you won't have to open the Game Boy more than once! The alternative is to shave off some of the shell such that the ridge is gone, and the port can slide directly into the hole, but this would not look very good on a transparent shell.
+
 # Battery Bay
 
 There's a divider in the battery bay in some shells (OEM ones in particular) that are used to keep the AAs in place. Many aftermarket shells don't have this ridge. If you have it, you'll need to cut it out.
@@ -69,4 +73,3 @@ Also, if you're very dedicated, you can make frosted clear shells into fully cle
 While I can't convey to you what that *feels* like, I can show you what it looks like:
 
 ![image](https://github.com/user-attachments/assets/8a572dc5-188a-4e13-9c17-8e0e4f84863e)
-
