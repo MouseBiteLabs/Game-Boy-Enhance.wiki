@@ -123,7 +123,7 @@ These parts manage the 5V supply going to the screen, and the gating to the audi
 
 ![image](https://github.com/user-attachments/assets/d61ff5cc-b0c3-465c-9cbb-696e9538e49c)
 
-![image](https://github.com/user-attachments/assets/63a930c1-09a0-451d-b566-6ea070634cc4)
+![image](https://github.com/user-attachments/assets/44b49ef4-0ab6-4eac-8e09-4f1790e73f0b)
 
 **Top side parts:**
 
@@ -148,7 +148,7 @@ Apply power, turn on the power switch, and measure these voltages:
 
 This is just to make assembly easier. It won't be needed yet. As such, there's not really a test for it. Just put it on while the space is empty!
 
-![image](https://github.com/user-attachments/assets/4321db87-67d0-4a98-acb5-79e3d7c0e364)
+![image](https://github.com/user-attachments/assets/a641faf0-b370-4478-ba07-f9c296aa878a)
 
 **Back side parts:**
 
@@ -198,7 +198,7 @@ I probably would populate the back side parts with a hotplate first, then hand s
 
 ![image](https://github.com/user-attachments/assets/47b4a934-3f31-4be1-8920-6a7cd218bbce)
 
-![image](https://github.com/user-attachments/assets/86414156-cfb7-4177-961e-fbb1137b8187)
+![image](https://github.com/user-attachments/assets/7c6cd7fe-a815-43a6-bfaf-8cbe286ff202)
 
 **Back side parts:**
 
@@ -258,7 +258,9 @@ Once you've got a game booting, if you have a flash cart, I recommend the [240p 
 Last step is to add all the remaining parts. This will add the L/R buttons, link port functionality, and enable sleep mode capabilities (for the few games that use it).
 
 ![image](https://github.com/user-attachments/assets/fb5e4d3c-7c3a-4bd1-9358-b0fa813c87d8)
-![image](https://github.com/user-attachments/assets/767d0294-cc4b-476c-8c26-13fe5dd5a9f3)
+
+![image](https://github.com/user-attachments/assets/e23f19a5-94de-4e7a-9837-f058c1f6d81a)
+
 
 **Front side parts**:
 
