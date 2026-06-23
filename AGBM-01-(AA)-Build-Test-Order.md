@@ -273,7 +273,7 @@ Last step is to add all the remaining parts. This will add the L/R buttons, link
 - C11, C13, C14, C18, C19, C20, C63, C64, C69, C74, C75, C76, C77, C78
 - EM1, EM2
 - Q8
-- R35, R43, R77
+- R35, R43, R44
 - RA1
 - U12
 
