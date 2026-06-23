@@ -1,3 +1,13 @@
+# LED Brightness
+
+A nice feature of the AGBM is that you can select any color you want for the LEDs, given that they have a 0603 footprint size. Different LEDs and different colors have different brightnesses based on their current. Figuring out the brightness of an LED is mostly a guess-and-check endeavor. **To increase the brightness**, decrease the resistance; **to decrease brightness**, increase the resistance.
+
+* High Power LED Resistor: R25
+
+* Low Power LED Resistor: R10
+
+* Charging LED Resistor: R27
+
 # Hotkey Configuration
 
 The AGBM includes the ability to assign "hotkey" button presses to whatever functions a user might want. There are four combinations by pressing L, R, and Start, along with either A, B, Select, or Up. When the four buttons are pressed simultaneously, they will trigger whatever feature they are connected to.
