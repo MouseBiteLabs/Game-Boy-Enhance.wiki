@@ -144,7 +144,7 @@ Apply power, turn on the power switch, and measure these voltages:
 
 *Note: initial revisions of the board (May of '26) have the VAUD test point labelled as "BATT"*
 
-# Step 6a: LCD Connector
+# Step 6a: FCC Connector
 
 This is just to make assembly easier. It won't be needed yet. As such, there's not really a test for it. Just put it on while the space is empty!
 
