@@ -11,15 +11,15 @@ Notes:
 - For each step, if you encounter problems, the very first troubleshooting things you should do is **check your soldering** and **check component orientations** (if it has an orientation). Also, make sure you actually put all of the marked parts on the board.
 - If you have success on one step, but after the next step you encounter issues, then you can be fairly confident it was one of the new parts you put on (or failed to put on properly) that's the culprit.
 
-# Step 0: Perform your Shell Cuts
+# Step 0a: Perform your Shell Cuts
 
 The very first thing you need to do is cut the holes in your shell. Why? Because it's much easier to do this with a depopulated board. [Follow the guide on the wiki and then come back here.](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/Shell-Cuts-(for-LiPo))
 
 When you return, you should have a blank circuit board with the USB-C port connected.
 
-# Step 1: Protect the Button Contacts
+# Step 0b: Protect the Button Contacts
 
-Before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.)
+Also before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.)
 
 # Step 1: Lithium-Ion Battery Management System
 
@@ -44,11 +44,11 @@ The first and most important step for this board is making sure you've set up th
 - Q4*
 - R60
 
-*Note: On board revisions from May 2026 (if your board does not have Q4, you can ignore this note): Q4 used to be a FET package, but is no longer needed. But, on boards that have Q4, pins 2 and 5 need to be shorted. So in place of the FET, a resistor array with two 0 ohm resistors fits well. It is only important that pins 2 and 5 of Q4 (the center pins) are shorted. If you want, all six pins on Q4 can be shorted without issue.
+*Note: On board revisions from May 2026 (if your board does not have Q4, you can ignore this note): Q4 used to be a FET package, but is no longer needed. But, on boards that have Q4, pins 2 and 5 need to be shorted. So in place of the FET, [a resistor array with two 0 ohm resistors](https://www.digikey.com/short/hwt84n98) fits well, or simply a wire works too. It is only important that pins 2 and 5 of Q4 (the center pins) are shorted. If you want, all six pins on Q4 can be shorted without issue.
 
 # Test 1: Battery Checks
 
-Plug in your lithium-ion battery (did you follow the [[LiPo Wire Preparation]] guide?). Use a multimeter to check the VCC test point to GND for battery voltage (between 3V and 4.2V).
+Plug in your lithium-ion battery (did you follow the [[LiPo Wire Preparation]] guide?). Use a multimeter to check the VCC test point to GND for battery voltage (between 3V and 4.2V). If it's reading very low, then the battery might be in a protective state due to an undervolt or overcurrent. If that's the case, you can continue onto Step 2 so you can reset the protection device. But you still might want to double check your soldering.
 
 # Step 2: Charge Circuit
 
@@ -69,11 +69,11 @@ Now to add charging capability to your board. Remember to unplug your battery be
 
 # Test 2: Charging the Battery
 
-Plug your battery in, and then plug in a USB-C connector. You should see the charging LED turn on. Once again, measure VCC to GND with a meter and make sure it reads 5V.
+Plug your battery in, and then plug in a USB-C connector. You should see the charging LED turn on. Measure VCC to GND with a meter and make sure it reads 5V. Then unplug your charging cable, and verify the battery reads between 3V and 4.2V.
 
 # Step 3: Undervolt Lockout, VDD2 Generation
 
-This step adds a big chunk of the power stage - the 2.5V supply as well as the bootloop protection circuit. And as always, remember to unplug the battery.
+This step adds a big chunk of the power stage - the 2.5V supply as well as the bootloop protection circuit. And as always, remember to unplug the battery and USB port.
 
 ![image](https://github.com/user-attachments/assets/e17709d5-0cc7-4cfc-9f61-4e1b1d5222c7)
 
