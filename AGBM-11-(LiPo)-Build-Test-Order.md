@@ -46,7 +46,7 @@ The first and most important step for this board is making sure you've set up th
 
 *Note: On board revisions from May 2026 (if your board does not have Q4, you can ignore this note): Q4 used to be a FET package, but is no longer needed. But, on boards that have Q4, pins 2 and 5 need to be shorted. So in place of the FET, [a resistor array with two 0 ohm resistors](https://www.digikey.com/short/hwt84n98) fits well, or simply a wire works too. It is only important that pins 2 and 5 of Q4 (the center pins) are shorted. If you want, all six pins on Q4 can be shorted without issue.
 
-# Test 1: Battery Checks
+## Test 1: Battery Checks
 
 Plug in your lithium-ion battery (did you follow the [[LiPo Wire Preparation]] guide?). Use a multimeter to check the VCC test point to GND for battery voltage (between 3V and 4.2V). If it's reading very low, then the battery might be in a protective state due to an undervolt or overcurrent. If that's the case, you can continue onto Step 2 so you can reset the protection device. But you still might want to double check your soldering.
 
@@ -67,7 +67,7 @@ Now to add charging capability to your board. Remember to unplug your battery be
 
 - DL3
 
-# Test 2: Charging the Battery
+## Test 2: Charging the Battery
 
 Plug your battery in, and then plug in a USB-C connector. You should see the charging LED turn on. Measure VCC to GND with a meter and make sure it reads 5V. Then unplug your charging cable, and verify the battery reads between 3V and 4.2V.
 
@@ -92,7 +92,7 @@ This step adds a big chunk of the power stage - the 2.5V supply as well as the b
 - SW1
 - U8
 
-# Test 3: Checking Undervolt Lockout, 2.5V Supply
+## Test 3: Checking Undervolt Lockout, 2.5V Supply
 
 Plug in the USB port. You don't need the battery for testing anymore! Now perform the following steps:
 
@@ -133,7 +133,7 @@ For soldering the main converter chip, U5, I usually use a hot plate, but hot ai
 - R7, R10, R13, R21, R22, R23, R25, R55, R58, R63, R64, R65, R66
 - U5, U11, U14, U17
 
-# Test 4: Power Rails
+## Test 4: Power Rails
 
 Connect the USB port, turn the power switch on, and check the following voltages:
 
@@ -145,7 +145,7 @@ Check to make sure the green power LED turns on. If you have the ability to chan
 
 As a final test, short EN to GND to make sure power/LEDs shut off until the power switch is cycled.
 
-# Step 5: FFC Connector
+# Step 5a: FFC Connector
 
 This is just to make assembly easier. It won't be needed yet. As such, there's not really a test for it. Just put it on while the space is empty!
 
@@ -173,9 +173,9 @@ For this step, I would probably use a hot plate for all the components (dependin
 - U1, U2
 - X1
 
-# Test 5b: Screen test (GBA Mode)
+## Test 5b: Screen test (GBA Mode)
 
-The biggest step so far - plugging in your screen kit and trying it out. It should boot to the GBA splash screen intro. Here are a few things to check if something goes wrong:
+The biggest step so far - plugging in your screen kit and trying it out. Connect the USB cable, and turn the switch on. It should boot to the GBA splash screen intro. Here are a few things to check if something goes wrong:
 
 - If your power LED turns off, that means something is tripping the undervoltage lockout. That might be because of a short circuit somewhere on the board. First thing to try would be taking your screen kit out and seeing if it still happens, to rule out any screen kit issues.
 - Make sure you have *all* the parts placed on the board up until this point. One example - if you forgot R36, then the screen will remain black when it's turned on.
@@ -185,7 +185,7 @@ The biggest step so far - plugging in your screen kit and trying it out. It shou
 - If the screen turns on, and the GBA splash screen animates as intended, but the *entire* color tint is off (make sure it's not a touch-sensor-induced color palette swap with your screen kit), then check out pins 84-107 on the CPU and the pins on the FFC connector.
 - If you're using an ITA kit, you'll need to adjust VR1 to make the screen look correct.
 
-# Test 5c: Screen test (GBC Mode)
+## Test 5c: Screen test (GBC Mode)
 
 Same as last test, but this time it will boot into GBC mode. This mode has slightly different failure mechanisms than GBA mode, so it's worth running this now to help find errors earlier. In order to boot into GBC mode without the cartridge connector, you need to short circuit the C2 and S1 pins to apply 3.3V to IN35. This only needs to be done when the game first turns on. One thing I've done to activate GBC mode is to short the two points together with my conductive tweezers while I turn power on. Or, if you want to be a cooler person than me, you can solder a short wire - just make sure to get all the solder out of the holes afterwards to make soldering the cartridge connector easier.
 
@@ -216,7 +216,7 @@ I probably would populate the back side parts with a hotplate first, then hand s
 - U6, U7, U9
 - VR2
 
-# Test 6: Speaker and Headphone Test
+## Test 6: Speaker and Headphone Test
 
 Connect power, turn the switch on, and listen for the start-up noise! That's all there is to it. Test the speaker, then also you probably should plug in headphones to make sure both the left and right audio channels are working.
 
@@ -229,10 +229,13 @@ You should make sure everything is working up until this point! Once you put the
 **Front side parts:**
 
 - C7
-- P1
 - R2, R6, R38, R39, R40
 
-# Test 7: Playing a Game
+**Back side parts:**
+
+- P1
+
+## Test 7: Playing a Game
 
 Time for the moment of truth - a full cartridge test. This is where you might discover some problems with your soldering on the CPU/RAM. Depending on the game, if you're missing a connection somewhere or have a solder bridge, the game may act strangely or lock up. I don't know exactly how every game will react, but here's an example I ran into:
 
@@ -240,7 +243,7 @@ I usually use Pokemon Sapphire or FireRed to test with. If I have a connection i
 
 Once you've got a game booting, if you have a flash cart, I recommend the [240p test suite ROM](https://github.com/pinobatch/240p-test-mini/releases) and/or Natalie the Nerd's [GBA test ROM](https://github.com/nataliethenerd/enhancedcontrolcheckerGBA/). To test the buttons, you can remove the kapton tape and use a button membrane to go over each button contact! Or...
 
-Step 8b: Tactile switches (optional)
+# Step 7b: Tactile switches (optional)
 
 ...you can add the tactile buttons. I personally don't like these, but you might.
 
