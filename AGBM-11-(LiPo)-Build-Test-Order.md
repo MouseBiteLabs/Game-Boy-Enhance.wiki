@@ -67,7 +67,7 @@ Now to add charging capability to your board. Remember to unplug your battery be
 
 ## Test 2: Charging the Battery
 
-Plug your battery in, and then plug in a USB-C connector. You should see the charging LED turn on. Measure VCC to GND with a meter and make sure it reads 5V. Then unplug your charging cable, and verify the battery reads between 3V and 4.2V.
+Plug your battery in, and then plug in a USB-C connector. You should see the charging LED turn on. Measure VCC to GND with a meter and make sure it reads 5V. Then unplug your charging cable, and verify the battery reads between 3V and 4.2V by measuring VCC to GND again.
 
 # Step 3: Undervolt Lockout, VDD2 Generation
 
@@ -96,10 +96,10 @@ Plug in the USB port. You don't need the battery for testing anymore! Now perfor
 
 - Turn switch on, check this voltage:
    - SW to GND: 5V
-   - VDD2: 2.5V
+   - VDD2 to GND: 2.5V
 - Momentarily short circuit EN to GND without turning the switch off. Check this voltage:
    - EN to GND: 0V
-   - VDD2: 0V
+   - VDD2 to GND: 0V
 
 If EN doesn't drop to 0V and stay there after you remove the short, make sure you're actually shorting it with a good connection. If it still doesn't work, then at least you only have a few parts to check out. If you don't put the correct parts on for Q1 or Q3, then it won't work. Some 2N3904 and 2N3906 chips come with different pinouts than others, so make sure you purchased the correct ones. If you have your own, check the datasheets.
 
