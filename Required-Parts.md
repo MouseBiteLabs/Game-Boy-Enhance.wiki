@@ -6,7 +6,7 @@ You can get the circuit board you want through JLCPCB, PCBWay, other PCB manufac
 
 - [AGBM-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)#board-characteristics-and-order-information)
 - AGBM-02
-- AGBM-11
+- [AGBM-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)#board-characteristics-and-order-information)
 - AGBM-12
 
 # 2. Brand New Electronic Parts
@@ -15,7 +15,7 @@ For your given AGBM board, you should view the Bill of Materials (BOM) section t
 
 - [AGBM-01 BOM](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)#bill-of-materials-bom)
 - AGBM-02 BOM
-- AGBM-11 BOM
+- [AGBM-11 BOM](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)#bill-of-materials-bom)
 - AGBM-12 BOM
 
 # 3. Harvested Game Boy Advance Components
