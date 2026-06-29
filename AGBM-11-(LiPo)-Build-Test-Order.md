@@ -1,5 +1,3 @@
-# Under Construction
-
 This is the order I would recommend building the AGBM-11. Because Lithium-ion batteries are generally dangerous, **verifying you have built the board correctly is mandatory for safety purposes**. This will also make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide?" If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
 
 Required equipment:
@@ -25,9 +23,9 @@ Also before starting, I recommend taping off the eight contacts for the D-pad, A
 
 The first and most important step for this board is making sure you've set up the lithium-ion battery management circuitry correctly. Do the back side parts before the front side parts.
 
-![image](https://github.com/user-attachments/assets/367434de-3ff9-45cf-8c48-43a8bee10ccf)
+![image](https://github.com/user-attachments/assets/ebb669b9-8615-4628-8185-1cb0f9ebb326)
 
-![image](https://github.com/user-attachments/assets/9917c5c7-8e5e-43a1-a662-2b1ab7512a45)
+![image](https://github.com/user-attachments/assets/1be27593-28d1-4459-86e8-190ea27864cf)
 
 **Back side parts:**
 
@@ -54,9 +52,9 @@ Plug in your lithium-ion battery (did you follow the [[LiPo Wire Preparation]] g
 
 Now to add charging capability to your board. Remember to unplug your battery before you start this step.
 
-![image](https://github.com/user-attachments/assets/63c36107-f2af-454b-a10d-ba1969f86310)
+![image](https://github.com/user-attachments/assets/7661e319-0958-4789-86f3-fc0e5f3a0e11)
 
-![image](https://github.com/user-attachments/assets/da4bc789-bcfb-4532-9f09-3f74c464d337)
+![image](https://github.com/user-attachments/assets/50afc8a0-04d0-4ed4-93f2-6f149d9462a1)
 
 **Back side parts:**
 
