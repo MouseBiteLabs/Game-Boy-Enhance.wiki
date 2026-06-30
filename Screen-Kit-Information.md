@@ -35,13 +35,3 @@ My notes: I think this one is my favorite. It's not as power hungry as the Hispe
 Power draw: ~330 mW to ~740 mW (pixel mode 1)
 
 My notes: These kits look nice, but the shells that come with it are honestly not great. They don't fit together very well. I've purchased two shells and both feel the same way, so I don't think it's a one-off thing. Also, the clear shell I purchased became a bit yellowed, somehow, it might have been my fault but I'm not sure how it could have happened.
-
-# Cloud Game Store
-
-<img width="470" height="470" alt="image" src="https://github.com/user-attachments/assets/9d0d3d29-81e2-49ff-8122-eb662d25d387" />
-
-[Link](https://retrogamerepairshop.com/collections/gba-displays/products/gba-game-boy-advance-drop-in-ips-backlight-mod-kit?variant=37988813570220)
-
-Power draw: ???
-
-My notes: I have not used this one personally, but I have been told it works well with the AGBM.
