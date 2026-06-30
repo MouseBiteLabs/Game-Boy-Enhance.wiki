@@ -42,7 +42,7 @@ The first and most important step for this board is making sure you've set up th
 - Q4*
 - R60*
 
-*Note: On board revisions from May 2026 (if your board does not have Q4, you can ignore this note): Q4 used to be a FET package, but is no longer needed. But, on boards that have Q4, pins 2 and 5 need to be shorted. So in place of the FET, [a resistor array with two 0 ohm resistors](https://www.digikey.com/short/hwt84n98) fits well, or simply a wire works too. It is only important that pins 2 and 5 of Q4 (the center pins) are shorted. If you want, all six pins on Q4 can be shorted without issue. *Furthermore*, only on these board revisions, R60 must be shorted with a solder bridge or a 0 ohm resistor, which is in the BOM.
+*Note: On board revisions from May 2026 (if your board does not have Q4, you can ignore this note): Q4 used to be a FET package, but is no longer needed. But, on boards that have Q4, pins 2 and 5 need to be shorted. So in place of the FET, [a resistor array with two 0 ohm resistors](https://www.digikey.com/short/hwt84n98) fits well, or simply a wire works too. It is only important that pins 2 and 5 of Q4 (the center pins) are shorted. If you want, all six pins on Q4 can be shorted without issue. *Furthermore*, only on these board revisions, R60 must be shorted with a solder bridge or a 0 ohm resistor. Both of these parts are listed in the BOM on the main repository, and included in the prepared Digikey shopping cart.
 
 ## Test 1: Battery Checks
 
@@ -138,6 +138,8 @@ Connect the USB port, turn the power switch on, and check the following voltages
 - VDD3 to GND: 3.3V
 - VOUT5 to GND: 5V
 - VAUD to GND: 2.5V
+
+*Note: initial revisions of the board (middle May of '26) have the VAUD test point labelled as "BATT"*
 
 Check to make sure the green power LED turns on. If you have the ability to change the input voltage, try sweeping it from 3V to 4V to see if the color changes. It should go from green to red at 3.5V (when voltage is dropping) and should start blinking once it gets below 3.2V.
 
