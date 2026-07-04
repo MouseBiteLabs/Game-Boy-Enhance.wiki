@@ -25,3 +25,11 @@ At the top of the board, there are five pads - L, R, Sel, ZB, and ZA.
 
 - The L, R, and Sel pads are connected to their corresponding button inputs/test points (TP9, TP8, and TP2, respectively). These are common buttons used to interface with screen kits - solder a wire between these pads and the pads on the screen kit for more convenient wiring than using the test points.
 - ZB and ZA correspond to the hotkey configurations detailed above (L+R+Start+B or +A). As mentioned, they can be used to replace touch inputs by soldering capacitors for the Z components, or button inputs by soldering resistors/jumpers for the Z components.
+
+# New RAM Jumpers
+
+For AGBM-02 and AGBM-12, [new RAM chips](https://www.digikey.com/short/tw8cn4v1) can be used, part number CY62157EV30LL. **ONLY IF YOU ARE USING A NEW RAM CHIP**, you will need to add a solder bridge to JP2 and JP3 below. 
+
+**IF YOU ARE USING A DONOR'S RAM, DO NOT SOLDER JP2 and JP3.**
+
+![image](https://github.com/user-attachments/assets/5b38efe8-5fe6-4576-b5e0-a4382118e39c)
