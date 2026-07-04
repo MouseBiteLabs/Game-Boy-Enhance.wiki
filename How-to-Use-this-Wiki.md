@@ -4,14 +4,14 @@ Before you start, you need to have picked the board you want to make! That means
 
 Here's a breakdown of the differences between each board:
 
-| Board Number | Battery Type | Main Converter | Idle Consumption | Approx. Battery Energy |
-| ------------ | ------------ | -------------- | ---------------- | ---------------------- |
-| [AGBM-CPU-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)) | AA | LTC3527 | 170 mW | 6.24 Wh |
-| AGBM-CPU-02  | AA           | TPS63802       | ? | 6.24 Wh |
-| [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)) | Lithium-ion | LTC3527 | 160 mW | 5.37 Wh |
-| AGBM-CPU-12  | Lithium-ion  | TPS63802       | ? | 5.37 Wh |
+| Board Number                                                          | Battery Type | Main Converter | Idle Consumption | Approx. Battery Energy |
+| ----------------------------------------------------------------------------------------------------- | ----------- | -------- | ------ | ------- |
+| [AGBM-CPU-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)) | AA          | LTC3527  | 170 mW | 6.24 Wh |
+| [AGBM-CPU-02](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-02%20(AA%20Batteries)) | AA          | TPS63802 | ?      | 6.24 Wh |
+| [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion))    | Lithium-ion | LTC3527  | 160 mW | 5.37 Wh |
+| [AGBM-CPU-12](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-12%20(Lithium-ion))    | Lithium-ion | TPS63802 | ?      | 5.37 Wh |
 
-*Note: At the time of writing, only the AGBM-01 is completed. AGBM-11 is near completion, the others will be released soon after.*
+*Note: At the time of writing, only the AGBM-01 and AGBM-11 is completed.*
 
 My personal recommendation? Go with AAs. For the maximum battery size that fits in the GBA shell, the battery life you get out of it compared to AAs is roughly 1 to 2 hours less. You also need to cut the shell to use a Li-ion battery so you can put in a USB-C charging port. And, well, li-ion batteries can puff up and explode!
 
@@ -28,7 +28,9 @@ The differences between the converters are minimal. The LTC chip is more conveni
 **Step 4**: This is where the magic happens - for your given AGBM-xx board, open the corresponding build/test instructions page linked on the side bar, and follow the guide.
 
 - [AGBM-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-01-%28AA%29-Build-Test-Order)
+- [AGBM-02](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-02-%28AA%29-Build-Test-Order)
 - [AGBM-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-11-%28LiPo%29-Build-Test-Order)
+- [AGBM-12](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-12-%28LiPo%29-Build-Test-Order)
 
 If you're making a build with a lithium-ion battery, check out the [[Shell Cuts (for LiPo)]] and [[LiPo Wire Preparation]] pages as well.
 
