@@ -1,26 +1,26 @@
-Here's a checklist of all the components and parts you will need to complete an AGBM build. (Note: at the time of writing, only AGBM-01 is completed. The other models listed are placeholder text for future use.)
+Here's a checklist of all the components and parts you will need to complete an AGBM build. (Note: at the time of writing, only AGBM-01 and AGBM-11 are completed. The other models listed are placeholder text for future use.)
 
 # 1. AGBM Circuit Board
 
 You can get the circuit board you want through JLCPCB, PCBWay, other PCB manufacturers, or buying them directly from me (if I offer them for sale). 
 
 - [AGBM-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)#board-characteristics-and-order-information)
-- AGBM-02
+- [AGBM-02](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-02%20(AA%20Batteries)#board-characteristics-and-order-information)
 - [AGBM-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)#board-characteristics-and-order-information)
-- AGBM-12
+- [AGBM-12](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-12%20(Lithium-ion)#board-characteristics-and-order-information)
 
 # 2. Brand New Electronic Parts
 
 For your given AGBM board, you should view the Bill of Materials (BOM) section to gather all the necessary components. The vast majority of components must be bought brand new - most parts from existing GBAs cannot be used. You can typically get the new parts through sites like Digikey or Mouser. Some of them you may need to purchase from specific retro supply shops, or pull off of an existing GBA board - but these are few and far between. Those parts are listed in the BOM.
 
 - [AGBM-01 BOM](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)#bill-of-materials-bom)
-- AGBM-02 BOM
+- [AGBM-02 BOM](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-02%20(AA%20Batteries)#bill-of-materials-bom)
 - [AGBM-11 BOM](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion)#bill-of-materials-bom)
-- AGBM-12 BOM
+- [AGBM-12 BOM](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-12%20(Lithium-ion)#bill-of-materials-bom)
 
 # 3. Harvested Game Boy Advance Components
 
-The *only* parts that are required from an original GBA are the CPU and RAM. You must use a hot air rework station or some other method of removing the chips. 
+For the AGBM-01 and AGBM-11, the only parts that are required from an original GBA are the CPU and RAM. For the AGBM-02 and AGBM-12, you *only* need the CPU, but the RAM replacement is kind of expensive so I still recommend taking the RAM off of your donor. You must use a hot air rework station or some other method of removing the chips. 
 
 ![image](https://github.com/user-attachments/assets/04fc961c-2c3f-4a77-b514-93ac890ff363)
 
