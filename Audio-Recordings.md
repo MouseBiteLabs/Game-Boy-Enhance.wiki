@@ -1,4 +1,4 @@
-Here are a handful of recordings of Game Boy Advance systems to compare with the Game Boy Enhance.
+Here are a handful of recordings of Game Boy Advance systems to compare with the Game Boy Enhance. All of the AGBM models have identical sound, so only one recording is provided.
 
 # Stock GBA With IPS Mod
 
