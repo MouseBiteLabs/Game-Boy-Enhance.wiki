@@ -7,10 +7,12 @@
 
 # Quick Links
 [AGBM-01 Repository](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries))                                          
+[AGBM-02 Repository](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-02%20(AA%20Batteries))
 [AGBM-11 Repository](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion))
 
 # Assembly and Testing Guides
 [[AGBM-01 (AA) Build/Test Order]]                              
+[[AGBM-02 (AA) Build/Test Order]]
 [[AGBM-11 (LiPo) Build/Test Order]]                             
 [[Shell Cuts (for LiPo)]]                                 
 [[LiPo Wire Preparation]]                                 
