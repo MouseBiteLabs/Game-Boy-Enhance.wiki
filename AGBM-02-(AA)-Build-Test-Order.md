@@ -108,7 +108,7 @@ These parts manage the 3.3V supply going to the CPU, the 5V supply going to the 
 
 ![image](https://github.com/user-attachments/assets/bce91f92-ffb1-4a11-b491-0d1a26329a86)
 
-![image](https://github.com/user-attachments/assets/88e350db-6156-408d-887f-78d516b8e888)
+![image](https://github.com/user-attachments/assets/b27f4d15-6505-4a29-846d-ff9a2f247574)
 
 **Top side parts:**
 
@@ -129,11 +129,11 @@ Apply power, turn on the power switch, and measure these voltages:
 - VDD5 to GND: 5V
 - VAUD to GND: 2.5V
 
-# Step 6a: FCC Connector
+# Step 5a: FCC Connector
 
 This is just to make assembly easier. It won't be needed yet. As such, there's not really a test for it. Just put it on while the space is empty!
 
-![image](https://github.com/user-attachments/assets/a641faf0-b370-4478-ba07-f9c296aa878a)
+![image](https://github.com/user-attachments/assets/36d2df3a-a1a2-45b6-b8ed-047498c14ffe)
 
 **Back side parts:**
 
@@ -141,13 +141,13 @@ This is just to make assembly easier. It won't be needed yet. As such, there's n
 - R67
 - VR1
 
-# Step 6b: CPU and RAM
+# Step 5b: CPU and RAM
 
 Alright, this is what it's all been leading up to. If you've made it this far, the CPU and RAM shouldn't be all too hard. Just be careful and take your time. 
 
 For this step, I would probably use a hot plate for all the components (depending on the package style, I might leave off the crystal for hand soldering later just for convenience), and then go over the CPU and RAM pins with a soldering iron using a drag soldering technique.
 
-![image](https://github.com/user-attachments/assets/78c520b1-5f7d-465c-8872-e5536f69920d)
+![image](https://github.com/user-attachments/assets/3cd1e1d9-4a2b-482a-a335-47bf82af65b0)
 
 **Front side parts:**
 
@@ -157,7 +157,15 @@ For this step, I would probably use a hot plate for all the components (dependin
 - U1, U2
 - X1
 
-## Test 6b: Screen Test (GBA Mode)
+## New RAM Jumpers
+
+For AGBM-02, [new RAM chips](https://www.digikey.com/short/tw8cn4v1) can be used, part number CY62157EV30LL. **ONLY IF YOU ARE USING A NEW RAM CHIP**, you will need to add a solder bridge to JP2 and JP3 below. 
+
+**IF YOU ARE USING A DONOR'S RAM, DO NOT SOLDER JP2 and JP3.**
+
+![image](https://github.com/user-attachments/assets/5b38efe8-5fe6-4576-b5e0-a4382118e39c)
+
+## Test 5b: Screen Test (GBA Mode)
 
 The biggest step so far - plugging in your screen kit and trying it out. It should boot to the GBA splash screen intro. Here are a few things to check if something goes wrong:
 
@@ -169,7 +177,7 @@ The biggest step so far - plugging in your screen kit and trying it out. It shou
 - If the screen turns on, and the GBA splash screen animates as intended, but the *entire* color tint is off (make sure it's not a touch-sensor-induced color palette swap with your screen kit), then check out pins 84-107 on the CPU and the pins on the FFC connector.
 - If you're using an ITA kit, you'll need to adjust VR1 to make the screen look correct.
 
-## Test 6c: Screen Test (GBC Mode)
+## Test 5c: Screen Test (GBC Mode)
 
 Same as last test, but this time it will boot into GBC mode. This mode has slightly different failure mechanisms than GBA mode, so it's worth running this now to help find errors earlier. In order to boot into GBC mode without the cartridge connector, you need to short circuit the C2 and S1 pins to apply 3.3V to IN35. This only needs to be done when the game first turns on. One thing I've done to activate GBC mode is to short the two points together with my conductive tweezers while I turn power on. Or, if you want to be a cooler person than me, you can solder a short wire - just make sure to get all the solder out of the holes afterwards to make soldering the cartridge connector easier.
 
@@ -177,13 +185,13 @@ Same as last test, but this time it will boot into GBC mode. This mode has sligh
 
 Unfortunately, not *all* errors can be screened for with these two tests - a missing pin here or there might still give you the splash screen, but may still not boot into a game properly. You will have to wait until the step where we add the cartridge connector to truly check if everything is properly soldered. But successfully testing GBC and GBA booting will get you the majority of the way there.
 
-# Step 7: Audio
+# Step 6: Audio
 
 I probably would populate the back side parts with a hotplate first, then hand solder the top side parts.
 
-![image](https://github.com/user-attachments/assets/47b4a934-3f31-4be1-8920-6a7cd218bbce)
+![image](https://github.com/user-attachments/assets/06939460-6a25-4855-a0d3-38ecb0676bfe)
 
-![image](https://github.com/user-attachments/assets/7c6cd7fe-a815-43a6-bfaf-8cbe286ff202)
+![image](https://github.com/user-attachments/assets/d9333639-85d3-45b8-9726-e4e904ef9259)
 
 **Back side parts:**
 
@@ -201,15 +209,15 @@ I probably would populate the back side parts with a hotplate first, then hand s
 - R19, R20, R34, R37, R53
 - SP1
 
-## Test 7: Speaker and Headphone Check
+## Test 6: Speaker and Headphone Check
 
 Connect power, turn the switch on, and listen for the start-up noise! That's all there is to it. Test the speaker, then also you probably should plug in headphones to make sure both the left and right audio channels are working.
 
-# Step 8a: Cartridge connector components
+# Step 7a: Cartridge connector components
 
 You should make sure everything is working up until this point! Once you put the cart connector on, some parts get hard to access. There are only parts to add to the top side, other than the cart connector on the back (not pictured, I don't have a 3D model for it).
 
-![image](https://github.com/user-attachments/assets/9fbbb8d9-08fb-452b-864b-230fa162603f)
+![image](https://github.com/user-attachments/assets/c7459778-7711-4971-8e74-57edb18479f9)
 
 **Front side parts:**
 
@@ -220,7 +228,7 @@ You should make sure everything is working up until this point! Once you put the
 
 - P1
 
-## Test 8: Playing a Game
+## Test 7: Playing a Game
 
 Time for the moment of truth - a full cartridge test. This is where you might discover some problems with your soldering on the CPU/RAM. Depending on the game, if you're missing a connection somewhere or have a solder bridge, the game may act strangely or lock up. I don't know exactly how every game will react, but here's an example I ran into:
 
@@ -228,7 +236,7 @@ I usually use Pokemon Sapphire or FireRed to test with. If I have a connection i
 
 Once you've got a game booting, if you have a flash cart, I recommend the [240p test suite ROM](https://github.com/pinobatch/240p-test-mini/releases) and/or Natalie the Nerd's [GBA test ROM](https://github.com/nataliethenerd/enhancedcontrolcheckerGBA/). To test the buttons, you can remove the kapton tape and use a button membrane to go over each button contact! Or...
 
-# Step 8b: Adding Tactile Switches (Optional)
+# Step 7b: Adding Tactile Switches (Optional)
 
 ...you can add the tactile buttons. I personally don't like these, but you might.
 
@@ -238,14 +246,13 @@ Once you've got a game booting, if you have a flash cart, I recommend the [240p 
 - SW5 (x2)
 - SW6 (X4)
 
-# Step 9a: The Rest
+# Step 8a: The Rest
 
 Last step is to add all the remaining parts. This will add the L/R buttons, link port functionality, and enable sleep mode capabilities (for the few games that use it).
 
-![image](https://github.com/user-attachments/assets/fb5e4d3c-7c3a-4bd1-9358-b0fa813c87d8)
+![image](https://github.com/user-attachments/assets/84806b60-9087-4f1d-98bc-68c52c1e1a2f)
 
-![image](https://github.com/user-attachments/assets/e23f19a5-94de-4e7a-9837-f058c1f6d81a)
-
+![image](https://github.com/user-attachments/assets/c63781b2-aaf7-419f-9fad-ba93a8148990)
 
 **Front side parts**:
 
@@ -255,7 +262,7 @@ Last step is to add all the remaining parts. This will add the L/R buttons, link
 
 **Back side parts:**
 
-- C11, C13, C14, C18, C19, C20, C63, C64, C69, C74, C75, C76, C77, C78
+- C11, C13, C14, C18, C19, C20, C63, C64, C69, C73, C74, C75, C76, C77, C78, C79
 - EM1, EM2
 - Q8
 - R35, R43, R44
@@ -266,8 +273,8 @@ Last step is to add all the remaining parts. This will add the L/R buttons, link
 
 Here are the parts for the button combination circuitry that you might not want (but why not? it's cool):
 
-![image](https://github.com/user-attachments/assets/b41c24be-168b-4b70-b09b-cbd0954094b0)
-![image](https://github.com/user-attachments/assets/72ccc730-2a8c-4c52-989c-909da26ef893)
+![image](https://github.com/user-attachments/assets/703759c0-56e0-40d5-b473-f66983dc4862)
+![image](https://github.com/user-attachments/assets/2fea1ff0-9739-4df5-a941-5fc8a990ae26)
 
 **Front side parts (optional):**
 - C43
