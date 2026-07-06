@@ -157,6 +157,8 @@ For this step, I would probably use a hot plate for all the components (dependin
 - U1, U2
 - X1
 
+**NOTE:** Ensure the crystal oscillator, X1, sits flush on the board and is not raised up by any extra solder. If it's raised up too much, then you might have interference with the screen. The original crystal oscillator has more vertical clearance than the new component listed in the BOM, so you might want to use the donor crystal oscillator instead.
+
 ## New RAM Jumpers
 
 For AGBM-02, [new RAM chips](https://www.digikey.com/short/tw8cn4v1) can be used, part number CY62157EV30LL. **ONLY IF YOU ARE USING A NEW RAM CHIP**, you will need to add a solder bridge to JP2 and JP3 below. 
