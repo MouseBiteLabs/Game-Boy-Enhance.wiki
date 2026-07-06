@@ -172,6 +172,8 @@ For this step, I would probably use a hot plate for all the components (dependin
 - U1, U2
 - X1
 
+**NOTE:** Ensure the crystal oscillator, X1, sits flush on the board and is not raised up by any extra solder. If it's raised up too much, then you might have interference with the screen. The original crystal oscillator has more vertical clearance than the new component listed in the BOM, so you might want to use the donor crystal oscillator instead.
+
 ## Test 6b: Screen Test (GBA Mode)
 
 The biggest step so far - plugging in your screen kit and trying it out. It should boot to the GBA splash screen intro. Here are a few things to check if something goes wrong:
