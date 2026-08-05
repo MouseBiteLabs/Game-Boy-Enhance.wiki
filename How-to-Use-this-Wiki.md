@@ -7,7 +7,7 @@ Here's a breakdown of the differences between each board:
 | Board Number                                                          | Battery Type | Main Converter | Idle Consumption | Approx. Battery Energy |
 | ----------------------------------------------------------------------------------------------------- | ----------- | -------- | ------ | ------- |
 | [AGBM-CPU-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)) | AA          | LTC3527  | 170 mW | 6.24 Wh |
-| [AGBM-CPU-02](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-02%20(AA%20Batteries)) | AA          | TPS63802 | ?      | 6.24 Wh |
+| [AGBM-CPU-02](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-02%20(AA%20Batteries)) | AA          | TPS63802 | 141 mW | 6.24 Wh |
 | [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion))    | Lithium-ion | LTC3527  | 160 mW | 5.37 Wh |
 | [AGBM-CPU-12](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-12%20(Lithium-ion))    | Lithium-ion | TPS63802 | ?      | 5.37 Wh |
 
