@@ -6,7 +6,7 @@ If the mWh rating is not directly reported, you can find the battery energy by t
 
 # Comparison Between Models
 
-For reference, here is the power consumption of various GBA boards with no game, no screen kit installed, and the audio muted. These measurements were made using a benchtop supply providing 2.4V (nominal output of 2x NiMH AA batteries) or 3.7V (nominal output of a lithium-ion battery) depending on the board. A Fluke 117 was used to measure the current. Power is then calculated by multiplying the voltage and current.
+For reference, here is the power consumption of various GBA boards with no game, no screen kit installed, and the audio muted. These measurements were made using a benchtop supply providing 2.4V (nominal output of 2x NiMH AA batteries) or 3.7V (nominal output of a lithium-ion battery) depending on the board. A Fluke 117 was used to measure the current. Power is then calculated by multiplying the voltage and current. Keep in mind, these numbers *are not completely indicative of performance across all configurations*.
 
 | Board            | Idle Consumption |
 | --------------   | ---------------- | 
@@ -18,7 +18,7 @@ For reference, here is the power consumption of various GBA boards with no game,
 
 *Note: The FP GBA had the LEDs turned off.
 
-This does not give the entire picture, though. I used the same set up, but also installed the Funnyplaying GBA IPS Max kit, and measured steady state power draw (no game inserted, no audio) across every brightness level. While the stock GBA pulls the lowest amount of power at baseline without any screen installed, the AGBM is *more efficient* with loads past ~500mW. The Funnyplaying GBA replacement board is less efficient than the original, but that's likely because there's a microcontroller on-board to handle the LEDs. (Again - these tests were run with the LEDs off)
+The measurements in this table do not give the entire picture. I used the same set up, but also installed the Funnyplaying GBA IPS Max kit, and measured steady state power draw (no game inserted, no audio) across every brightness level. While the stock GBA pulls the lowest amount of power at baseline without any screen installed, the AGBM is *more efficient* with loads past ~500mW. The Funnyplaying GBA replacement board is less efficient than the original, but that's likely because there's a microcontroller on-board to handle the LEDs. (Again - these tests were run with the LEDs off)
 
 ![image](https://github.com/user-attachments/assets/5d196180-e6ce-4d47-8612-a1400a4a0d08)
 
@@ -28,7 +28,9 @@ The caveat to these findings is the *audio*. The AGBM has a higher maximum volum
 
 A point of comparison: running an OEM GBA at maximum brightness on an IPS Max screen running Pokemon FireRed with the volume maxed out takes about 840mW - for the AGBM at these settings with the higher maximum volume and clearer audio quality, that power draw is ~900mW.
 
-# AGBM-01
+# AGBM-01, AGBM-02
+
+**Note: All of the following measurements were performed with an AGBM-01.** The AGBM-02 was not as thoroughly analyzed, but a random sampling of configurations yields pretty similar power consumption measurements, so you can treat these results as close enough for AGBM-02.
 
 Summary Table:
 | Screen Kit     | Max Time | Min Time |
@@ -37,9 +39,7 @@ Summary Table:
 | FP ITA         | 15h30m   | 8h       |
 | Hispeedido IPS | 11h      | 5h20m    |
 
-The baseline power consumption for the AGBM-01 (no cartridge, no screen kit, audio muted) is ~170 mW (measured at 2.4V input).
-
-I tested a handful of these configurations myself with brand new eneloop pro batteries (battery curves seen below) and the times roughly line up with the calculated values. I found that many settings yielded battery life a bit longer than calculated, so you can consider these estimations to be somewhat conservative (depending on how old your batteries are and how many cycles they've seen). I did one test with alkaline AA batteries (Energizer) and the battery life was cut by roughly 50%.
+I tested a handful of these configurations on the AGBM-01 myself with brand new eneloop pro batteries (battery curves seen below) and the times roughly line up with the calculated values. I found that many settings yielded battery life a bit longer than calculated, so you can consider these estimations to be somewhat conservative (depending on how old your batteries are and how many cycles they've seen). I did one test with alkaline AA batteries (Energizer) and the battery life was cut by roughly 50%.
 
 The low battery LED turns on when the voltage passes 2.3V. This represents roughly 5 to 7% battery left. The LED begins blinking when the voltage passes 2.1V, which represents less than 1% battery life remaining. The Game Boy shuts off when the battery voltage hits 2.0V.
 
@@ -118,8 +118,6 @@ Summary Table:
 | FP IPS Max     | 10h      | 5h       |
 | FP ITA         | 13.5h    | 7h       |
 | Hispeedido IPS | 10h      | 5h       |
-
-The baseline power consumption for the AGBM-11 (no cartridge, no screen kit, audio muted) is ~160 mW (measured at 3.7V input).
 
 The low battery LED turns on when the voltage passes 3.5V. This represents roughly 20 to 5% battery left, depending on the load current. The LED begins blinking when the voltage passes 3.2V, which represents less than 1% battery life remaining. The Game Boy shuts off when the battery voltage hits 3.1V.
 
