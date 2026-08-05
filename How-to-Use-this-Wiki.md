@@ -11,7 +11,7 @@ Here's a breakdown of the differences between each board:
 | [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion))    | Lithium-ion | LTC3527  | 160 mW | 5.37 Wh |
 | [AGBM-CPU-12](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-12%20(Lithium-ion))    | Lithium-ion | TPS63802 | ?      | 5.37 Wh |
 
-*Note: At the time of writing, only the AGBM-01 and AGBM-11 is completed.*
+*Note: At the time of writing, the AGBM-12 is not complete.*
 
 My personal recommendation? Go with AAs. For the maximum battery size that fits in the GBA shell, the battery life you get out of it compared to AAs is roughly 1 to 2 hours less. You also need to cut the shell to use a Li-ion battery so you can put in a USB-C charging port. And, well, li-ion batteries can puff up and explode!
 
