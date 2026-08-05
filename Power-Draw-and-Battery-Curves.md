@@ -20,9 +20,9 @@ For reference, here is the power consumption of various GBA boards with no game,
 
 This does not give the entire picture, though. I used the same set up, but also installed the Funnyplaying GBA IPS Max kit, and measured steady state power draw (no game inserted, no audio) across every brightness level. While the stock GBA pulls the lowest amount of power at baseline without any screen installed, the AGBM is *more efficient* with loads past ~500mW. The Funnyplaying GBA replacement board is less efficient than the original, but that's likely because there's a microcontroller on-board to handle the LEDs. (Again - these tests were run with the LEDs off)
 
-![image](https://github.com/user-attachments/assets/8006e3e6-b2fe-4775-a95b-ee8d2fe69512)
+![image](https://github.com/user-attachments/assets/5d196180-e6ce-4d47-8612-a1400a4a0d08)
 
-AGBM-01 is excluded because I didn't have a board handy for testing, but it uses the same converters as the AGBM-11 so power draws should be similar. The graph will be updated with AGBM-02 and -12 data once those boards are completed, because they use a different converter.
+AGBM-01 is excluded because I didn't have a board handy for testing, but it uses the same converters as the AGBM-11 so power draws should be similar. The AGBM-02 trendline here is an approximation based on results from testing with a different screen kit, as I did not have an IPS MAX kit to test with when I completed the -02.
 
 The caveat to these findings is the *audio*. The AGBM has a higher maximum volume than the original GBA, and also uses a less efficient power supply (roughly 75% efficient) specifically for the audio compared to the original GBA, which drew power directly from the batteries (no conversion stage, so 100% efficient). Because a design goal of mine was to achieve the clearest possible audio with a higher volume level, this is a sacrifice I was willing to make, and it does bring down the total efficiency. It's important to note that the power draw from the audio is not catastrophically large, something like 50 to 100mW at max volume. The GBA's speaker with the quieter max volume only uses ~15mW!
 
