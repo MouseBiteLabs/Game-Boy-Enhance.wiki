@@ -16,6 +16,10 @@ The AGBM includes the ability to assign "hotkey" button presses to whatever func
 - A and B can be configured (independently) to either act as a normal button inputs for external mods, or can be set up to replace a touch input seen on many display kits. If you populate the designated Z components (Z57, Z58, Z70, Z71) with the labeled capacitors, then you can solder a wire from the touch control on the screen kit to the ZA or ZB holes/pads on the board. If instead the Z components are populated with resistors/jumpers, it can be used to interface with triggering external mods.
 - The test point labeled "LR" (near the RST pads) corresponds to pressing L + R + Start + Sel. This does not do anything unless a user solders a wire to the LR point to control an external mod. This is kind of included for people to tinker with; you'll probably not need to do anything with it.
 
+## Note about Touch Inputs
+
+Using ZA and ZB for replicating touch inputs can be *very* finicky. It seems to change based on a lot of factors, even from kits of the same type. The sensitivities of the touch controls seem to be variable, and because we don't have much insight into the touch controls on the kits themselves it's hard to work around. In some cases, I would recommend not using the touch controls at all, and instead rely on the button inputs to control the OSDs on the kits. Of the three units I've built at the time of writing, only one of them can reliably fake out the touch inputs - the other two builds, I have opted to not use ZA or ZB at all and removed the touch inputs from the ribbons.
+
 # Screen Kit Connections
 
 At the top of the board, there are five pads - L, R, Sel, ZB, and ZA.
