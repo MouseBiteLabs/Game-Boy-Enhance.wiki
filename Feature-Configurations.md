@@ -18,7 +18,7 @@ The AGBM includes the ability to assign "hotkey" button presses to whatever func
 
 ## Note about Touch Inputs
 
-Using ZA and ZB for replicating touch inputs can be *very* finicky. It seems to change based on a lot of factors, even from kits of the same type. The sensitivities of the touch controls seem to be variable, and because we don't have much insight into the touch controls on the kits themselves it's hard to work around. In some cases, I would recommend not using the touch controls at all, and instead rely on the button inputs to control the OSDs on the kits. Of the three units I've built at the time of writing, only one of them can reliably fake out the touch inputs - the other two builds, I have opted to not use ZA or ZB at all and removed the touch inputs from the ribbons.
+Using ZA and ZB for replicating touch inputs can be *very* finicky. It seems to change based on a lot of factors, even from kits of the same type. The sensitivities of the touch controls seem to be variable, and because we don't have much insight into the touch controls on the kits themselves, it's hard to work around (that, and I do not feel comfortable on giving instructions for modifying the kits' circuit boards). In some cases, I would recommend not using the touch controls at all, and instead rely on the button inputs to control the OSDs on the kits. Of the three units I've built at the time of writing, only one of them can reliably fake out the touch inputs - for the other two builds, I have opted to not use ZA or ZB at all and removed the touch inputs from the ribbons completely.
 
 # Screen Kit Connections
 
