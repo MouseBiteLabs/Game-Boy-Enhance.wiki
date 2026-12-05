@@ -32,5 +32,6 @@
 [[Commissions]]
        
 # External Links
+[Main Store}(https://mousebitelabs.store/)                                                                                                    
 [Etsy Store](https://mousebitelabs.etsy.com/)                                    
 [Discord Server](https://discord.gg/Y5aDvCcpbX)   
