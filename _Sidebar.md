@@ -14,6 +14,7 @@
 # Assembly and Testing Guides
 [[AGBM-01 (AA) Build/Test Order]]                              
 [[AGBM-02 (AA) Build/Test Order]]                                          
+[[AGBM-02 Pre-Assembled Build/Test Order]]
 [[AGBM-11 (LiPo) Build/Test Order]]                             
 [[AGBM-12 (LiPo) Build/Test Order]]                             
 [[Shell Cuts (for LiPo)]]                                 
