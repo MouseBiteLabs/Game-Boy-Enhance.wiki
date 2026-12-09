@@ -9,7 +9,7 @@ Here's a breakdown of the differences between each board:
 | [AGBM-CPU-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-01%20(AA%20Batteries)) | AA          | LTC3527  | 170 mW | 6.24 Wh |
 | [AGBM-CPU-02](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-02%20(AA%20Batteries)) | AA          | TPS63802 | 141 mW | 6.24 Wh |
 | [AGBM-CPU-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-11%20(Lithium-ion))    | Lithium-ion | LTC3527  | 160 mW | 5.37 Wh |
-| [AGBM-CPU-12](https://github.com/MouseBiteLabs/Game-Boy-Enhance/tree/main/AGBM-12%20(Lithium-ion))    | Lithium-ion | TPS63802 | ?      | 5.37 Wh |
+| AGBM-CPU-12    | Lithium-ion | TPS63802 | ?      | 5.37 Wh |
 
 *Note: At the time of writing, the AGBM-12 is not complete.*
 
@@ -30,7 +30,6 @@ The differences between the converters are minimal. The LTC chip is more conveni
 - [AGBM-01](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-01-%28AA%29-Build-Test-Order)
 - [AGBM-02](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-02-%28AA%29-Build-Test-Order)
 - [AGBM-11](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-11-%28LiPo%29-Build-Test-Order)
-- [AGBM-12](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/AGBM-12-%28LiPo%29-Build-Test-Order)
 
 If you're making a build with a lithium-ion battery, check out the [[Shell Cuts (for LiPo)]] and [[LiPo Wire Preparation]] pages as well.
 
