@@ -1,3 +1,12 @@
+# Tactile Buttons
+
+If you would like to add the clicky buttons like the SP had, you can solder them on top of the button pads. The part series is [SKRRA](https://www.digikey.com/en/products/filter/tactile-switches/197?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAG4B2aWehA9lANrhiNwCcIAuoQA4AuUIIAXwGEArIhCcoYLpMhgADPKFA), and when I use them I pick [SKRRABE010](https://www.digikey.com/en/products/detail/alps-alpine/SKRRABE010/18109112?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAG4B2aWehA9lANrhiNwCcIAuoQA4AuUIIAXwGEArIhCcoYLpMhgADPKFA) which feel the closest to the SP buttons in my opinion. The AE010 requires *less* force to push the button, and the CE010 requires *more* force, so you can experiment if you'd like.
+
+Please note the orientation of the buttons! The silkscreen will guide you as to what way the buttons need to be installed.
+
+![image](https://github.com/user-attachments/assets/03239875-e415-4eff-9d88-aa750709373c)
+
+
 # LED Brightness
 
 A nice feature of the AGBM is that you can select any color you want for the LEDs, given that they have a 0603 footprint size. Different LEDs and different colors have different brightnesses based on their current. Figuring out the brightness of an LED is mostly a guess-and-check endeavor. **To increase the brightness**, decrease the resistance; **to decrease brightness**, increase the resistance.
