@@ -242,11 +242,18 @@ Once you've got a game booting, if you have a flash cart, I recommend the [240p 
 
 ...you can add the tactile buttons. I personally don't like these, but you might.
 
+Tactile switches are basically the clicky buttons that the GBA SP had (pictured below). The AGBM has pads to optionally use them.
+
+![image](https://github.com/user-attachments/assets/98a4ab1a-78c4-4b22-86cc-0f7cef673e15)
+
+
 **Front side parts:**
 
 - SW4 (x2)
 - SW5 (x2)
 - SW6 (X4)
+
+
 
 # Step 8a: The Rest
 
