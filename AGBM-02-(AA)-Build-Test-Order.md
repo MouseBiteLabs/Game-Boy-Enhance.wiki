@@ -1,4 +1,5 @@
-### Did you purchase a pre-assembled AGBM from me or PCBWay? Use this guide instead: [[AGBM-02 Pre-Assembled Build/Test Order]]
+### Did you purchase a pre-assembled AGBM from me or PCBWay? Use this guide instead: 
+### [[AGBM-02 Pre-Assembled Build/Test Order]]
 
 This is the order I would recommend building the AGBM-02. I also *highly* suggest checking the circuit as you go. This will make troubleshooting MUCH EASIER! If you ask me why your AGBM is not working, my very first question will be "did you follow the build guide?" If the answer is no, I will direct you here (hello and welcome to anyone directed here in this manner).
 
