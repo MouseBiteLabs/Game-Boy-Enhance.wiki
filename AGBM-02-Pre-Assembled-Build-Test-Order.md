@@ -12,15 +12,15 @@ Notes:
 - For each step, if you encounter problems, the very first troubleshooting things you should do is **check your soldering** and **check component orientations** (if it has an orientation). Also, make sure you actually put all of the marked parts on the board.
 - If you have success on one step, but after the next step you encounter issues, then you can be fairly confident it was one of the new parts you put on (or failed to put on properly) that's the culprit.
 
-# Step 0: Test the Screen Kit
+# Step 0a: Test the Screen Kit
 
 Before you remove any components from your donor GBA, you might want to test out your screen kit with that original GBA (if possible) to make sure the screen kit works normally. This can save headaches later on if your system doesn't turn on after you solder your CPU and RAM - it might not be your fault!
 
-# Step 1: Protect the Button Contacts
+# Step 0b: Protect the Button Contacts
 
 Before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.) on the AGBM tape off the A/B/dpad/start/select button contacts with kapton tape to keep solder off of them.
 
-## Test 1: Test the Power Supplies
+## Step 1: Test the Power Supplies
 
 **NOTE: When turning the power switch on and off, make sure you are switching in the intended direction of the switch; avoid putting perpendicular pressure on the plastic tab, as it may fall off if you press on it too hard.**
 
