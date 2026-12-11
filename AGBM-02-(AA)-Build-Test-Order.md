@@ -244,7 +244,7 @@ Once you've got a game booting, if you have a flash cart, I recommend the [240p 
 
 ...you can add the tactile buttons. I personally don't like these, but you might.
 
-Tactile switches are basically the clicky buttons that the GBA SP had (pictured below). The AGBM has pads to optionally use them.
+Tactile switches are basically the clicky buttons that the GBA SP had (pictured below). The AGBM has pads to optionally use them. [Make sure you put them in the correct orientation!](https://github.com/MouseBiteLabs/Game-Boy-Enhance/wiki/Feature-Configurations#tactile-buttons)
 
 ![image](https://github.com/user-attachments/assets/c341af4f-559c-4d1c-810d-290259c0f709)
 
