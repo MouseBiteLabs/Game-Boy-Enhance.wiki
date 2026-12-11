@@ -92,6 +92,8 @@ This step adds a big chunk of the power stage - the 2.5V supply as well as the b
 
 ## Test 3: Checking Undervolt Lockout, 2.5V Supply
 
+**NOTE: When turning the power switch on and off, make sure you are switching in the intended direction of the switch; avoid putting perpendicular pressure on the plastic tab, as it may fall off if you press on it too hard.**
+
 Plug in the USB port. You don't need the battery for testing anymore! Now perform the following steps:
 
 - Turn switch on, check this voltage:
