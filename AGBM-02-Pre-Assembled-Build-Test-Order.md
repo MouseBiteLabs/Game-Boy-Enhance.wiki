@@ -42,7 +42,7 @@ The big step - solder these components on your board.
 
 ## Test 3a: Screen Test (GBA Mode)
 
-The moment of truth: plug in your screen kit and try it out. It should boot to the GBA splash screen intro. Here are a few things to check if something goes wrong:
+Plug in your screen kit and try it out. It should boot to the GBA splash screen intro. Here are a few things to check if something goes wrong:
 
 - If your power LED turns off, that means something is tripping the undervoltage lockout. That might be because of a short circuit somewhere on the board. First thing to try would be taking your screen kit out and seeing if it still happens, to rule out any screen kit issues.
 - Make sure you've put the ribbon cable in the connector the proper way (not upside-down), inserted it in fully, and secured it with the bale.
