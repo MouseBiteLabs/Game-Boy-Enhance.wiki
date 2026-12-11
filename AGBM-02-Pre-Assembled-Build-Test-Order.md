@@ -20,7 +20,7 @@ Before you remove any components from your donor GBA, you might want to test out
 
 Before starting, I recommend taping off the eight contacts for the D-pad, A, B, Start, and Select button contacts. Use kapton tape to keep solder off of the pads. (This isn't extremely necessary if you are adding tactile buttons instead, but still.) on the AGBM tape off the A/B/dpad/start/select button contacts with kapton tape to keep solder off of them.
 
-## Step 1: Test the Power Supplies
+# Step 1: Verify Power Supply Operation
 
 **NOTE: When turning the power switch on and off, make sure you are switching in the intended direction of the switch; avoid putting perpendicular pressure on the plastic tab, as it may fall off if you press on it too hard.**
 
