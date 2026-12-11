@@ -1,4 +1,4 @@
-If you ordered pre-assembled AGBM boards (without the CPU/RAM), then you won't be able to do as easy of in-depth testing. And even though you got them pre-assembled from a board manufacturer, *there still may be hidden errors that you will need to troubleshoot*. Here's the steps you should take when completing the board assembly to try to catch errors as early as possible.
+If you ordered pre-assembled AGBM boards (without the CPU/RAM), then you won't be able to do as easy of in-depth testing. And even though you got them pre-assembled from a board manufacturer, *there still may be hidden errors that you will need to troubleshoot*. It's less likely, but still possible!
 
 Recommended equipment:
 - Multimeter 
