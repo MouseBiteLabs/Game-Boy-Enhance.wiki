@@ -44,6 +44,8 @@ I recommend doing front side first, then back side parts.
 
 ## Test 1: Checking Undervolt Lockout
 
+**NOTE: When turning the power switch on and off, make sure you are switching in the intended direction of the switch; avoid putting perpendicular pressure on the plastic tab, as it may fall off if you press on it too hard.**
+
 If you have a multimeter, you might want to test this out just to make sure all the parts were correct (I have accidentally switched Q1 and Q3 more times than I care to admit)
 
 - Apply power to the BT terminals with SW1 off. Check these voltages:
